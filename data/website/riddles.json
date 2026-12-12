@@ -6466,7 +6466,7 @@
       "id": "riddle_perazim_725",
       "topic": "places-objects",
       "difficulty": "medium",
-      "question": "The waters had gone down enough for the ark to settle, but its windows were not ready to open for good. Which mountains held it first?",
+      "question": "The waters had gone down enough for the ark to settle, but other peaks were still hidden. Which mountains held it first?",
       "answer": "The mountains of Ararat",
       "reference": "Genesis 8:3–5",
       "explanation": "The ark came to rest on the mountains of Ararat while the waters were still receding."
@@ -6529,7 +6529,7 @@
       "id": "riddle_perazim_732",
       "topic": "places-objects",
       "difficulty": "easy",
-      "question": "The father and son went up together, but the offering they returned from the mountain without had four legs and horns. What was caught in a thicket?",
+      "question": "A father and son went up a mountain. Just when they needed a sacrifice, the father saw an animal caught by its horns. What was it?",
       "answer": "The ram offered in Isaac’s place",
       "reference": "Genesis 22:9–13",
       "explanation": "Abraham saw a ram caught by its horns and offered it instead of Isaac."
@@ -6943,8 +6943,8 @@
       "id": "riddle_perazim_778",
       "topic": "people",
       "difficulty": "medium",
-      "question": "Jonathan sent a boy out to collect arrows. Who was really meant to understand from where the arrows landed whether he could safely return?",
-      "answer": "David, listening for Jonathan’s signal",
+      "question": "Jonathan sent a boy for his arrows. David knew he should leave if the arrows had fallen in one particular place. Where?",
+      "answer": "Beyond the boy sent to fetch them",
       "reference": "1 Samuel 20:18–22; 1 Samuel 20:35–42",
       "explanation": "Jonathan arranged the signal with David and sent the unsuspecting boy to collect the arrows."
     },
@@ -7096,8 +7096,8 @@
       "id": "riddle_perazim_795",
       "topic": "stories",
       "difficulty": "medium",
-      "question": "A builder kept getting invitations to meet in a distant plain. His reason for refusing was simple: coming down would stop important work. Whose work was it?",
-      "answer": "Nehemiah’s rebuilding of Jerusalem’s wall",
+      "question": "A builder kept getting invitations to meet in a distant plain. Why did he refuse to come down?",
+      "answer": "Leaving would interrupt the work on the wall",
       "reference": "Nehemiah 6:1–4",
       "explanation": "Nehemiah refused to leave his work on the wall to meet his opponents."
     },
