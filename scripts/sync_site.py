@@ -121,8 +121,8 @@ PAGES = {
         title="Perazim Android App | Perazim Mission Church, Embu",
         desc="Official Perazim Android app release status and downloads from Perazim Mission Church.",
         nav="Perazim App", art="prodigal-son",
-        kicker="Perazim App · Android", h1="Make Scripture <em>part of your day.</em>",
-        lead="Start with today’s verse. Find the story you half remember. Go deeper when a word catches your attention.",
+        kicker="Perazim App · Android", h1="Make room <em>for the Word.</em>",
+        lead="A verse for the morning. A story you can’t quite place. A passage worth sitting with. Perazim gives each one a place in your day.",
         ctas=[("primary", "See Perazim in action", "#preview", False),
               ("secondary", "Android release status", "#download", False)],
     ),
@@ -411,9 +411,12 @@ def render_app_hero(key, cfg, ctas):
           <p class="app-launch-status"><span aria-hidden="true"></span> Public Android release in preparation</p>
         </div>
         <div class="app-launch-visual" aria-hidden="true">
-          <img class="app-launch-screen-secondary" src="{p}assets/app-preview/related-passages.webp" alt="" width="480" height="800" decoding="async">
-          <img class="app-launch-screen-primary" src="{p}assets/app-preview/daily-journey.webp" alt="" width="480" height="701" fetchpriority="high" decoding="async">
-          <span class="app-launch-caption">From the guest test build</span>
+          <span class="app-campaign-orbit" aria-hidden="true"></span>
+          <div class="app-campaign-device app-campaign-secondary"><img src="{p}assets/app-preview/related-passages.webp" alt="" width="480" height="800" decoding="async"></div>
+          <div class="app-campaign-device app-campaign-primary"><img src="{p}assets/app-preview/daily-journey.webp" alt="" width="480" height="701" fetchpriority="high" decoding="async"></div>
+          <span class="app-campaign-chip app-campaign-chip-one">01 · Daily Journey</span>
+          <span class="app-campaign-chip app-campaign-chip-two">02 · Story Search</span>
+          <span class="app-launch-caption">Real screens · Guest test build</span>
         </div>
       </div>
     </section>'''
