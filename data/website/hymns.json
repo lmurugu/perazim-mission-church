@@ -27,26 +27,26 @@
     {
       "id": "hymn_4",
       "title": "To God Be the Glory",
-      "writer": "Fanny Crosby",
-      "year": "1875",
+      "writer": "Fanny J. Crosby",
+      "year": "",
       "language": "en",
       "topic": "worship-praise",
-      "rights": "catalog-only",
+      "rights": "public-domain-text",
       "source_url": "https://hymnary.org/hymn/NCH1929/142",
-      "lyrics": "",
-      "provenance": ""
+      "lyrics": "1. To God be the glory, — great things He hath done,\nSo loved He the world that He gave us His Son,\nWho yielded His life an atonement for sin,\nAnd opened the Life-gate that we may go in.\n\nChorus:\nPraise the Lord, praise the Lord,\nLet the earth hear His voice!\nPraise the Lord, praise the Lord,\nLet the people rejoice!\nO come to the Father, thro' Jesus the Son,\nAnd give Him the glory, — great things He hath done.\n\n2. O perfect redemption, the purchase of blood,\nTo ev'ry believer the promise of God;\nThe vilest offender who truly believes,\nThat moment from Jesus forgiveness receives.\n\n3. Great things He hath taught us, great things He hath done,\nAnd great our rejoicing thro' Jesus the Son;\nBut purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see.",
+      "provenance": "The New Christian Hymnal (1929), no. 142; historical printing with two lines altered from the original"
     },
     {
       "id": "hymn_6",
       "title": "'Tis So Sweet to Trust in Jesus",
       "writer": "Louisa M. R. Stead",
-      "year": "1882",
+      "year": "",
       "language": "en",
       "topic": "grace-faith",
-      "rights": "catalog-only",
-      "source_url": "https://hymnary.org/hymn/CGH1923/84",
-      "lyrics": "",
-      "provenance": ""
+      "rights": "public-domain-text",
+      "source_url": "https://hymnary.org/hymn/RP1907/32",
+      "lyrics": "1 'Tis so sweet to trust in Jesus,\nJust to take Him at His Word;\nJust to rest upon His promise;\nJust to know, \"Thus saith the Lord.\"\n\nChorus:\nJesus, Jesus, how I trust Him;\nHow I've prov'd Him o'er and o'er;\nJesus, Jesus, Precious Jesus!\nO for grace to trust Him more.\n\n2 O, how sweet to trust in Jesus,\nJust to trust His cleansing blood,\nJust in simple faith to plunge me\n'Neath the healing cleansing flood.\n\n3 Yes, 'tis sweet to trust in Jesus,\nJust from sin and self to cease;\nJust from Jesus simply taking\nLife, and rest, and joy, and peace.\n\n4 I'm so glad I learn'd to trust Thee,\nPrecious Jesus, Savior, Friend;\nAnd I know that Thou art with me,\nWilt be with me to the end.",
+      "provenance": "Revival Praises (1907), no. 32"
     },
     {
       "id": "hymn_7",
@@ -1834,6 +1834,18 @@
       "lyrics": "Muumba anga na dunia,\nUliamuru yatengane\nMaji ya anga na dunia,\nNafasi iwe kati kati.\n\nKwa amri yako uliumba\nMaji ya inchi, yapunguze\nJoto la jua, lisichome\nDunia, ikaharibika.\n\nKwa pendo lako tunyeshee\nUmande, ndio neema yako;\nUburudishe roho zetu,\nZisituchome dhambi zetu.\n\nTuone nuru ya milele\nKwa nguvu za imani yetu;\nTushike njia ya uzima\nLinapotuzunguka giza.\n\nEe Baba, hayo tuombayo\nKwa Mwana wako tujalie;\nAmilikiye siku zote\nPamoja nawe, nae Roho. Amin.",
       "provenance": "Nyimbo Za Kanuni, Society of SS. Peter and Paul (London, 1925), no. 4, p. 7; online scan PDF p. 68. Original period spelling retained. The translator is not named in this edition.",
       "writer": ""
+    },
+    {
+      "id": "historic-i-surrender-all",
+      "title": "I Surrender All",
+      "writer": "Judson W. Van DeVenter",
+      "year": "",
+      "language": "en",
+      "topic": "grace-faith",
+      "rights": "public-domain-text",
+      "source_url": "https://hymnary.org/hymn/CSR1908/51",
+      "lyrics": "1 All to Jesus I surrender,\nAll to Him I freely give;\nI will ever love and trust Him,\nIn His presence daily live;\n\nChorus:\nI surrender all,\nI surrender all;\nAll to Thee, my blessed Saviour,\nI surrender all.\n\n2 All to Jesus I surrender,\nHumbly at His feet I bow;\nWorldly pleasures all forsaken,\nTake me, Jesus, take me now;\n\n3 All to Jesus I surrender,\nMake me, Saviour, wholly Thine;\nLet me feel the Holy Spirit,\nTruly know that Thou art mine;\n\n4 All to Jesus I surrender,\nNow I feel the sacred flame,\nO the joy of full salvation!\nGlory, glory to His name!",
+      "provenance": "Christ in Song, revised and enlarged (1908), no. 51"
     }
   ]
 }
