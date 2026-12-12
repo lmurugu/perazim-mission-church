@@ -20,8 +20,8 @@
     stories: [['❤️', 'Love this'], ['🙏', 'Encouraging'], ['💭', 'Made me think']],
     facts: [['💡', 'Learned something'], ['🤯', 'Surprised me'], ['🌍', 'Worth sharing']]
   };
-  const labels = { riddles: 'Bible riddle', hymns: 'Hymn', jokes: 'Christian joke', stories: 'Christian short story', facts: 'Mind-blowing fact' };
-  const notes = { riddles: 'Try this Bible riddle:', hymns: 'Sing along:', jokes: 'Read this Christian joke:', stories: 'Read this short story:', facts: 'Explore this fact:' };
+  const labels = { riddles: 'Riddle', hymns: 'Hymn', jokes: 'Christian joke', stories: 'Christian short story', facts: 'Mind-blowing fact' };
+  const notes = { riddles: 'Try this riddle:', hymns: 'Sing along:', jokes: 'Read this Christian joke:', stories: 'Read this short story:', facts: 'Explore this fact:' };
   const temporary = new Map();
 
   function button(emoji, label, iconOnly = false) {

@@ -18,7 +18,8 @@ CATEGORIES = {
         ("people","People of the Bible","A shepherd’s staff, a crown and a robe"),
         ("stories","Bible stories & events","The ark beneath a clearing storm"),
         ("places-objects","Places & objects","A clay lamp and a stone well"),
-        ("teachings","Parables & teachings","Mustard sprouts beside a sunny footpath")],
+        ("teachings","Parables & teachings","Mustard sprouts beside a sunny footpath"),
+        ("around-embu","Around Embu","A stepped hillside with rain falling on rooftops")],
     "stories": [
         ("kindness","Kindness","Gift with a warmly tied ribbon"),
         ("courage","Courage","A lantern lighting a mountain trail"),
@@ -96,6 +97,8 @@ def website_items(root,tab,base):
         return items
     payload=json.loads(path.read_text(encoding="utf-8"))
     rows=payload[tab]
+    if tab in {"riddles", "jokes", "stories", "facts"} and payload.get("edition") == "embu-editorial":
+        items=[]  # Public editorial selection; legacy Android data remains untouched.
     if not isinstance(rows,list):raise ValueError(f"{tab}: site entries must be a list")
     incoming_ids=set(); prior_id={}
     for i,item in enumerate(items): prior_id[item["id"]]=i
@@ -112,8 +115,12 @@ def website_items(root,tab,base):
             return all(isinstance(item.get(key), str) and item[key].strip() for key in keys)
         if tab == "stories":
             body = item.get("paragraphs")
-            if not required(("title", "summary", "takeaway", "reference")) or not isinstance(body,list) or len(body)<2 or not all(isinstance(t,str) and t.strip() for t in body) or len(" ".join(body).split())<55:
+            if not required(("title", "summary")) or not isinstance(body,list) or len(body)<2 or not all(isinstance(t,str) and t.strip() for t in body) or len(" ".join(body).split())<55:
                 raise ValueError(f"stories: incomplete narrative at {rid}")
+        if tab == "stories" and item.get("kind") == "adaptation" and (
+            not required(("credit","sourceLabel","licenseLabel")) or not safe_link(item.get("sourceUrl")) or not safe_link(item.get("licenseUrl"))
+        ):
+            raise ValueError(f"stories: missing adaptation credit, source or licence at {rid}")
         if tab == "facts" and (not required(("title", "fact", "sourceLabel")) or not safe_link(item.get("sourceUrl"))):
             raise ValueError(f"facts: missing content or source at {rid}")
         if tab=="hymns":
@@ -183,11 +190,22 @@ def rendered_card(tab,item):
     elif tab == "stories":
         filter_key="story"
         head=f'<span class="feed-title">{esc(item["title"])}</span><span class="feed-meta">{esc(item["summary"])}</span>'
-        story_kind = "Bible-inspired retelling" if item.get("kind") == "retelling" else "Original fiction"
+        story_kind = {"retelling":"Bible retelling", "adaptation":"Adapted story", "nonfiction":"True story"}.get(item.get("kind"), "Original fiction")
         paragraphs="".join(f"<p>{esc(part)}</p>" for part in item["paragraphs"])
-        body=(f'<div class="resource-detail collection-reading"><p class="resource-note">{story_kind}</p>{paragraphs}'
-              f'<div class="collection-reflection"><h4>Think about it</h4><p>{esc(item["takeaway"])}</p>'
-              f'<p><strong>Read together:</strong> {esc(item["reference"])}</p></div></div>')
+        body=f'<div class="resource-detail collection-reading"><p class="resource-note">{story_kind}</p>{paragraphs}'
+        if item.get("takeaway") or item.get("reference"):
+            body+='<div class="collection-reflection">'
+            if item.get("takeaway"):
+                body+=f'<h4>Talk about it</h4><p>{esc(item["takeaway"])}</p>'
+            if item.get("reference"):
+                body+=f'<p><strong>Read together:</strong> {esc(item["reference"])}</p>'
+            body+='</div>'
+        if safe_link(item.get("sourceUrl")):
+            body+=f'<p class="resource-reference">{esc(item.get("credit",""))} <a href="{esc(item["sourceUrl"])}">{esc(item.get("sourceLabel","Read the source"))}</a>'
+            if safe_link(item.get("licenseUrl")):
+                body+=f' · <a href="{esc(item["licenseUrl"])}">{esc(item.get("licenseLabel","Licence"))}</a>'
+            body+='</p>'
+        body+='</div>'
     elif tab == "facts":
         filter_key="fact"
         head=f'<span class="feed-title">{esc(item["title"])}</span>'
@@ -226,20 +244,22 @@ def html_library(tab,items):
         if links:
             controls += ['<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3>'
                          f'<ul>{links}</ul></section>']
-    if tab == "jokes":
-        picks = (
-            ("joke_perazim_short_20261213_008", "The paper bridge"),
-            ("joke_perazim_short_20261213_021", "Two extra chairs"),
-            ("joke_perazim_short_20261213_038", "Who gets the blanket?"),
-            ("joke_perazim_short_20261213_045", "The mixed-up signs"),
-        )
-        ids = {item["id"] for item in items}
-        links = "".join(f'<li><a href="#{rid}">{esc(label)}</a></li>' for rid, label in picks if rid in ids)
+    if tab in {"jokes", "riddles", "stories", "facts"}:
+        starter = {
+            "jokes": ("clean-jokes", "Try these first", "Pick one to tell after Sunday service."),
+            "riddles": ("start-here", "Can you solve one?", "Try it yourself or read the clue aloud to someone."),
+            "stories": ("start-here", "Three to read aloud", "Pick a true story, a local scene or a credited adaptation."),
+            "facts": ("start-here", "Start close to home", "Read the answer, then follow the source if you want to go deeper."),
+        }[tab]
+        picks = [(item["id"], item.get("featureLabel") or item.get("title") or item[text_key(tab)])
+                 for item in items if item.get("featured")][:4]
+        links = "".join(f'<li><a href="#{esc(rid)}">{esc(label)}</a></li>' for rid, label in picks)
         if links:
+            anchor, heading, blurb = starter
             controls.extend([
-                '<section class="hymn-featured" id="clean-jokes" aria-labelledby="short-jokes-title">',
-                '<h3 id="short-jokes-title">Start here: short, clean jokes</h3>',
-                '<p>Short setups, simple words and jokes the whole family can share.</p>',
+                f'<section class="hymn-featured editorial-picks" id="{anchor}" aria-labelledby="library-picks-title">',
+                f'<h3 id="library-picks-title">{esc(heading)}</h3>',
+                f'<p>{esc(blurb)}</p>',
                 f'<ul>{links}</ul></section>',
             ])
     browse_start=len(controls)
@@ -248,7 +268,9 @@ def html_library(tab,items):
         rows=used[key]
         if not rows: continue
         extension = "svg" if tab in {"stories","facts"} or (tab == "jokes" and key in JOKE_SVG_TOPICS) else "webp"
-        controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.{extension}" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
+        art_key = "places-objects" if tab == "riddles" and key == "around-embu" else key
+        if art_key != key: alt = categories(tab)[art_key][1]
+        controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{art_key}.{extension}" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
     if tab=="riddles":
         controls+=['</nav>',
                    '<section class="riddle-progress" aria-labelledby="riddle-progress-title" data-riddle-progress hidden>'

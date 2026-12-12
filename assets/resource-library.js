@@ -20,10 +20,15 @@
     const lyricsOnly=controls.querySelector("[data-library-lyrics-only]");
     const status=lib.querySelector("[data-library-count]"), empty=lib.querySelector("[data-library-empty]");
     const initialLimit=Number(lib.dataset.libraryLimit)||24;
+    function indexedText(el) {
+      // A search for the solution must not turn a clue into a giveaway.
+      const visibleClue = el.matches('[data-riddle-card]') ? el.querySelector('summary') : el;
+      return fold((visibleClue?.textContent||"")+" "+(el.dataset.libraryAliases||""));
+    }
     const suggestions=lib.querySelector("[data-library-suggestions]");
     const groups=[...lib.querySelectorAll("[data-resource-group]")].map(node => ({
       node, label:node.dataset.resourceGroup, more:node.querySelector("[data-library-more]"),
-      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:fold(el.textContent+" "+(el.dataset.libraryAliases||"")),lyrics:el.dataset.libraryLyrics==="true",key:el.dataset.filterKey,title:el.dataset.libraryTitle,titleWords:fold((el.dataset.libraryTitle||"")+" "+(el.dataset.libraryAliases||"")).split(" "),number:el.dataset.libraryNumber})),
+      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:indexedText(el),lyrics:el.dataset.libraryLyrics==="true",key:el.dataset.filterKey,title:el.dataset.libraryTitle,titleWords:fold((el.dataset.libraryTitle||"")+" "+(el.dataset.libraryAliases||"")).split(" "),number:el.dataset.libraryNumber})),
       limit:initialLimit
     }));
     let spotlight="";

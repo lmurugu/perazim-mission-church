@@ -1,940 +1,431 @@
 {
+  "edition": "embu-editorial",
   "stories": [
     {
-      "id": "story-kindness-01",
-      "title": "The Jumper on the Fence",
-      "topic": "kindness",
-      "summary": "A red school jumper ends up keeping someone warm.",
-      "paragraphs": [
-        "On the way to school in Embu, Kendi saw a red jumper hanging on a fence. She knew it belonged to Ali. He had left it there when the sun came out the day before.",
-        "Rain began to fall. Kendi could run straight to class or carry the wet jumper with her. She took it in and hung it near an open window. At lunch, Ali was cold. Kendi handed it back, almost dry."
-      ],
-      "takeaway": "Kindness can be as small as picking something up.",
-      "reference": "Luke 6:31",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-02",
-      "title": "The Extra Cup",
-      "topic": "kindness",
-      "summary": "A girl notices a tired visitor at a busy church picnic.",
-      "paragraphs": [
-        "Everyone at the church picnic was waiting for a cup of juice. Njeri reached the front just as a woman with a walking stick came through the gate. The woman looked around for a seat.",
-        "Njeri took her cup, found a chair and offered the woman the drink. They talked until Njeri's friend came over with a second cup. Njeri had missed the first round of games, but the woman taught her a hand-clap game the children played next."
-      ],
-      "takeaway": "Notice who has been left out, and make room for them.",
-      "reference": "Matthew 10:42",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-03",
-      "title": "The Folded Map",
-      "topic": "kindness",
-      "summary": "A boy helps a stranger find the hospital when his phone dies.",
-      "paragraphs": [
-        "Kamau was about to leave the market when a man asked how to get to the hospital. Kamau reached for his phone, but the screen went black. He could only remember some of the turns.",
-        "He asked the woman selling oranges for a piece of paper. Together they drew the roundabout, the church and the blue hospital gate. The man walked off holding the map. Later Kamau saw him across the road, waving the paper to say thank you."
-      ],
-      "takeaway": "You can help even when your first plan fails.",
-      "reference": "Galatians 6:10",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-04",
-      "title": "Shoes by the Door",
-      "topic": "kindness",
-      "summary": "A girl changes how she offers a pair of shoes.",
-      "paragraphs": [
-        "Taji had outgrown her football shoes. At first she planned to hold them up at school and ask who needed them. Then she thought about how she might feel if someone did that to her.",
-        "She washed the shoes and quietly asked her teacher to find someone who could use them. A week later a player on the other team ran past her in the shoes. Taji smiled, but she did not tell the other children where they had come from."
-      ],
-      "takeaway": "Give in a way that lets others keep their dignity.",
-      "reference": "Matthew 6:2–4",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-05",
-      "title": "The Bus Stop Choir",
-      "topic": "kindness",
-      "summary": "A song makes a long wait feel shorter for a worried child.",
-      "paragraphs": [
-        "The bus was late, and a little boy at the stop kept asking his father if they would miss his birthday party. Amina knew a song with actions, but she felt silly doing them where people could see.",
-        "She began with the smallest move, a clap on her knees. The boy copied her. His father joined in, playing the slowest drum in the world on a bag of flour. When the bus came, the boy asked if they could finish the song inside."
-      ],
-      "takeaway": "Small acts of joy can help when you cannot fix the whole problem.",
-      "reference": "Romans 12:15",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-06",
-      "title": "The Broken Blue Pencil",
-      "topic": "kindness",
-      "summary": "A class finds a way to finish two pictures with one pencil.",
-      "paragraphs": [
-        "Mwangi's assignment showed a river, but the only blue pencil in the group belonged to Sifa. She was worried one of the others would break it. Then she noticed Mwangi had drawn his river carefully and was about to leave it white.",
-        "Sifa snapped off a small dry piece of blue chalk from her own box and gave him her pencil. She used the chalk for the wide sky in her picture. Mwangi let her borrow his ruler for a straight line between sky and land."
-      ],
-      "takeaway": "Giving someone else a turn need not leave you with nothing.",
-      "reference": "Philippians 2:4",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-07",
-      "title": "A Light on the Stairs",
-      "topic": "kindness",
-      "summary": "Neighbors make the stairs safer for someone coming home after dark.",
-      "paragraphs": [
-        "The light above the stairs of their building had stopped working. Fatuma could find the steps in the dark, so she had walked past the broken light all week. One night she heard her neighbor miss a step and catch the rail.",
-        "The next evening she sat near the stairs with a torch until her neighbor came home. Her father helped her tell the owner what was broken. By Friday the light worked. They kept the torch by the door anyway, where anyone could borrow it."
-      ],
-      "takeaway": "Pay attention to what is hard for someone else.",
-      "reference": "Galatians 6:2",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-08",
-      "title": "The Big Piece of Paper",
-      "topic": "kindness",
-      "summary": "A notice reaches more people when children make it easier to read.",
-      "paragraphs": [
-        "Ivy made a sign for a free book swap. She wrote neatly, but the date was so small that her grandfather came on the wrong day. Her younger brother also said he could not tell where it was.",
-        "Ivy could have said they should look harder. Instead she put the date and the room number in big letters and drew an arrow from the front gate. At the swap, her grandfather arrived early with three books. His favorite went home with her brother."
-      ],
-      "takeaway": "Making things easier to understand can be an act of care.",
-      "reference": "1 Corinthians 14:8–9",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-09",
-      "title": "Behind the Last Desk",
-      "topic": "kindness",
-      "summary": "A forgotten seed tray gets a new place and a careful helper.",
-      "paragraphs": [
-        "After science class, Bala saw a tray behind the last desk. One name was written on it. The boy with that name had been away sick for three days, and his beans had not been watered.",
-        "Bala asked if he could move the tray into the light. He watered it a little and wrote down the day the first green shoot came up. When the boy returned, Bala showed him the date. The boy drew a tiny green star next to it."
-      ],
-      "takeaway": "Care for what matters to someone, even when they are not there.",
-      "reference": "Matthew 7:12",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-10",
-      "title": "Soup for the Rain",
-      "topic": "kindness",
-      "summary": "Two children turn a wet afternoon into a meal for their neighbors.",
-      "paragraphs": [
-        "Rain trapped Ezra and his aunt indoors. They were about to eat hot soup when someone knocked. Their neighbors had just carried groceries up the hill, and the paper bag had split in the rain.",
-        "Ezra and his aunt helped pick up what could be saved. Then Ezra looked at the soup and asked if they could add another bowl of water and a few carrots. They made enough to share. Everyone forgot to watch the rain, and the youngest neighbor asked for more carrots."
-      ],
-      "takeaway": "Sharing can turn an ordinary meal into a welcome.",
-      "reference": "Romans 12:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-11",
-      "title": "The Finished Kite",
-      "topic": "kindness",
-      "summary": "Two children find a way to fly a kite together after one hurts her hand.",
-      "paragraphs": [
-        "Tomi had just made a kite from paper and sticks. His neighbor Mia wanted to try it, but her hand was in a bandage. He started to say she should come back another day. Then he noticed she could still run.",
-        "He held the string while Mia ran with the kite. When it lifted, they talked about where to stand so the wind would pull it higher. Three weeks later Mia was able to hold the string again. She taught Tomi the trick she had worked out."
-      ],
-      "takeaway": "Find something people can do, not just something they cannot do.",
-      "reference": "1 Corinthians 12:21–26",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-kindness-12",
-      "title": "The Long Way Home",
-      "topic": "kindness",
-      "summary": "A quick trip for bread becomes a chance to help an older neighbor.",
-      "paragraphs": [
-        "Eshe knew the shortest path to the shop, and she wanted to be back before her show started. Near the road, she saw Mr. Juma trying to push his shopping trolley over a deep crack.",
-        "She asked if he wanted help. They went around the block where the road was smoother. Mr. Juma told Eshe about the tall trees that once grew there. She missed the start of her show, but now she knew why the street was called Fig Tree Lane."
-      ],
-      "takeaway": "Someone else's pace can teach you something you would miss alone.",
-      "reference": "Philippians 2:3–4",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-01",
-      "title": "One Raise of the Hand",
+      "id": "field-story-adapted-1",
+      "title": "What the Stream Remembered",
       "topic": "courage",
-      "summary": "An older pupil breaks a bad joke by asking one question.",
+      "summary": "Wangari Maathai came back to a country she knew and found that it had changed.",
       "paragraphs": [
-        "A group of boys was laughing at a new pupil's shoes. Musa laughed once, then saw the new boy look down at his feet. He wished he could undo the sound he had made.",
-        "Musa raised his hand to ask the teacher for a new seat partner. He sat with the boy and said, “I'm sorry I laughed.” At break they played football. The jokes stopped when Musa told the other boys to talk about the game instead."
+        "Books took Wangari away from the fields on the slopes of Mount Kenya. After school in Kenya, she went to study in the United States. She came home with a head full of questions and the memory of a country where one could walk home across clear streams.",
+        "The women she met were spending longer looking for firewood. It is hard to put a pot on the fire if there is nothing to burn. Wangari did not tell the women to wait for someone else to fix it. She showed them how to start trees from seed. They grew the trees themselves and could earn money from the young trees.",
+        "The Nobel Peace Prize came in 2004. By then a practice that started with hands in soil had spread far beyond one village. Maathai was the first African woman to receive that prize."
       ],
-      "takeaway": "Courage can start by admitting that you joined in.",
-      "reference": "Ephesians 4:29",
-      "kind": "original-fiction"
+      "kind": "adaptation",
+      "sourceTitle": "A Tiny Seed: The Story of Wangari Maathai",
+      "sourceAuthor": "Nicola Rijsdijk",
+      "sourceLabel": "A Tiny Seed: The Story of Wangari Maathai · Nicola Rijsdijk · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0110/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; follows the change from childhood to community tree-growing; no artwork or audio.",
+      "credit": "Condensed and rewritten; follows the change from childhood to community tree-growing; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0"
     },
     {
-      "id": "story-courage-02",
-      "title": "The Rope on the Ground",
+      "id": "field-story-adapted-2",
+      "title": "The Window Above Sakima",
+      "topic": "kindness",
+      "summary": "Sakima offers a song when a family has run out of things to say.",
+      "paragraphs": [
+        "When Sakima’s parents came home without putting on the kettle, he knew something was wrong. The man they worked for had not seen his son all day. Sakima was blind. From his seat by the door he could hear his four-year-old sister waiting for someone to speak.",
+        "His parents did not think a boy's song would be wanted at the big house. His sister took him there anyway. Under a high window, Sakima sang until the men in the yard stopped working. He finished and turned to go. Then the man came out to ask him to sing once more.",
+        "Just then two men brought the missing son in on a stretcher. There was work to do now, and people to call. Before he went inside, the father stopped beside Sakima. He had heard the whole song."
+      ],
+      "kind": "adaptation",
+      "sourceTitle": "Sakima’s song",
+      "sourceAuthor": "Ursula Nafula",
+      "sourceLabel": "Sakima’s song · Ursula Nafula · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0315/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; altered ending focuses on Sakima's gift rather than recovery of sight; no artwork or audio.",
+      "credit": "Condensed and rewritten; altered ending focuses on Sakima's gift rather than recovery of sight; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0",
+      "featured": true
+    },
+    {
+      "id": "field-story-adapted-3",
+      "title": "Grandmother's Market Day",
+      "topic": "family-community",
+      "summary": "Odongo and Apiyo find that village holidays are nothing like a break from work.",
+      "paragraphs": [
+        "The holiday was supposed to be a rest. At their grandmother Nyar-Kanyada’s home, Odongo and Apiyo fetched water and found eggs. Odongo left the gate open once. After that, he knew exactly how long it took to get a cow out of someone else’s field.",
+        "On market day, Nyar-Kanyada stood behind her stall with her grandchildren beside her. Apiyo called out the prices. Odongo packed the vegetables, sugar and soap. At the end they sat together over tea and counted the money.",
+        "When their father came to take them back to town, they asked their grandmother to come too. She chose to stay. At school they had to work out how to explain the best part of their holiday. They did not start with the day they had done the least."
+      ],
+      "kind": "adaptation",
+      "sourceTitle": "Holidays with grandmother",
+      "sourceAuthor": "Violet Otieno",
+      "sourceLabel": "Holidays with grandmother · Violet Otieno · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0243/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; uses market day as its centre and adds a new closing line; no artwork or audio.",
+      "credit": "Condensed and rewritten; uses market day as its centre and adds a new closing line; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0"
+    },
+    {
+      "id": "field-story-adapted-4",
+      "title": "Under the Blanket",
+      "topic": "honesty",
+      "summary": "The smell of ripe bananas gives away a child's discovery before market day.",
+      "paragraphs": [
+        "Grandma asked for her walking stick. When I opened her bedroom door, the smell told me why I had not seen the bananas since she took them down. They were growing yellow in a big basket under an old blanket.",
+        "The next day I went back and took one while she visited my mother. It tasted better than the bananas people handed me. A day later I went in again. Grandma coughed just as I was coming out. I put my hand over the four bananas hidden in my dress and walked past.",
+        "On market day she carried her basket out early. I stayed home. That evening Mum and Dad called me in, and Grandma was sitting with them. Nobody had to tell me there were five bananas missing."
+      ],
+      "kind": "adaptation",
+      "sourceTitle": "Grandma’s bananas",
+      "sourceAuthor": "Ursula Nafula",
+      "sourceLabel": "Grandma’s bananas · Ursula Nafula · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0294/",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Condensed and rewritten in first person with a quieter close; no artwork or audio.",
+      "credit": "Condensed and rewritten in first person with a quieter close; no artwork or audio.",
+      "licenseLabel": "CC BY 3.0"
+    },
+    {
+      "id": "field-story-adapted-5",
+      "title": "The Boy in the Book",
       "topic": "courage",
-      "summary": "A girl asks for help when the quickest route looks unsafe.",
+      "summary": "Magozwe takes a risk on school after seeing what a story can hold.",
       "paragraphs": [
-        "The rain made the stream rise. A loose rope still hung across the stepping stones, and a group of children wanted to cross. Two said they did it all the time. Leila saw that one stone had disappeared under the water.",
-        "She asked the group to wait and called to the woman on the bridge path. The woman showed them the longer road to school. Some friends complained about the extra walk. Later they stopped to look down from the safe bridge and saw the rope pull free."
+        "Magozwe could not read the book he found while looking through rubbish in Nairobi. It had a boy and an aeroplane in it. He could look at the pictures for as long as he liked without anyone telling him which part he had got wrong.",
+        "A man called Thomas brought him books and later offered to help him find a home where he could live and go to school. Magozwe had good reason to worry about a strange place. His uncle had hurt him. Thomas listened and kept visiting. In the end Magozwe chose the house with the green roof.",
+        "Learning to read was slow. Then one day Thomas found him in the yard with a book open. Magozwe was telling a story about a boy who grew up to teach. Asked what the boy was called, he gave Thomas his own name."
       ],
-      "takeaway": "Being brave can mean slowing everyone down.",
-      "reference": "Proverbs 22:3",
-      "kind": "original-fiction"
+      "kind": "adaptation",
+      "sourceTitle": "Magozwe",
+      "sourceAuthor": "Lesley Koyi",
+      "sourceLabel": "Magozwe · Lesley Koyi · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0262/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; retains the Nairobi setting and reading thread; no artwork or audio.",
+      "credit": "Condensed and rewritten; retains the Nairobi setting and reading thread; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0"
     },
     {
-      "id": "story-courage-03",
-      "title": "The Wrong Drumbeat",
-      "topic": "courage",
-      "summary": "A drummer gets back into a church song after a mistake.",
-      "paragraphs": [
-        "Ben had never played the drum in front of adults. At practice he could count in his head. On Sunday a small child waved at him and he played two beats too early. The singers went quiet for a moment.",
-        "Ben wanted to hide behind the drum. Instead he looked at the leader, took a breath and waited for her next nod. This time he came in on the right beat. After the service he waved back at the child, who had not noticed the bad beat at all."
-      ],
-      "takeaway": "A mistake does not have to be the end of what you are trying to do.",
-      "reference": "Joshua 1:9",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-04",
-      "title": "Not a Secret",
-      "topic": "courage",
-      "summary": "A child tells a trusted adult about messages that feel wrong.",
-      "paragraphs": [
-        "Someone in a game chat asked Zuri to keep their messages secret. At first she thought telling would show she was not old enough to play. When the messages kept coming, her stomach hurt whenever her tablet made a sound.",
-        "She put the tablet down and told her aunt. They blocked the account, saved the messages for help and told the game's safety team. Her aunt did not blame her. Zuri went outside to play cards and was glad nobody there needed her to keep a secret."
-      ],
-      "takeaway": "Tell a trusted adult when someone asks you to hide something that feels wrong.",
-      "reference": "Ephesians 5:11–13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-05",
-      "title": "The New Reading Page",
-      "topic": "courage",
-      "summary": "A girl has the courage to read at her own pace.",
-      "paragraphs": [
-        "Imani could read her church notice at home. In front of other people, the words seemed to tell her to hurry. During practice she read half of it in one breath and lost her place.",
-        "Her friend suggested she mark where to pause. On Sunday she took the paper up, stopped at each mark and looked up before the last line. It was the longest minute of her day. Later a grandmother told her she had heard every word clearly from the back."
-      ],
-      "takeaway": "You do not have to move fast to do something brave.",
-      "reference": "2 Timothy 1:7",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-06",
-      "title": "Two Routes to School",
-      "topic": "courage",
-      "summary": "A new pupil speaks up about taking a safer route.",
-      "paragraphs": [
-        "When Daniel moved to a new street, the children showed him a short path to school. One part crossed a road where bikes came round a corner quickly. The first morning he followed the others, although he could not see what was coming.",
-        "Next time he asked if anyone would go to the crossing with him. Only a quiet girl said yes. By Friday the two of them had found a way to reach the gate before the others. Three more children joined them the next week."
-      ],
-      "takeaway": "When you choose wisely, someone else may be glad to come along.",
-      "reference": "Proverbs 3:21–23",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-07",
-      "title": "My Own Turn",
-      "topic": "courage",
-      "summary": "A good player finds a way to speak without making an opponent an enemy.",
-      "paragraphs": [
-        "Amos was glad to be the fastest runner. At practice another runner kept calling the slow children names. Amos had ignored it before because he wanted the runner on his team for the race.",
-        "At the next practice Amos said, “Pick me for the team if you want, but don't talk to them like that.” The runner walked away. Later he came back and asked one of the younger children to time him. Amos began cheering for faster times, not just first place."
-      ],
-      "takeaway": "Speaking up can change what a team celebrates.",
-      "reference": "Proverbs 31:8–9",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-08",
-      "title": "The Stubborn Page",
-      "topic": "courage",
-      "summary": "Someone asks a question the whole group wanted to ask.",
-      "paragraphs": [
-        "The science teacher explained how a torch worked, then asked if anyone had a question. Tess could not work out why wrapping paper around the batteries made the torch go out. Everyone else was looking at the teacher as if they understood.",
-        "Tess held up the loose batteries and asked. Three pupils leaned forward. The teacher drew where the metal parts had to touch, then asked Tess to put them back. This time the torch lit. At break a friend said she had not understood either."
-      ],
-      "takeaway": "An honest question can give other people room to learn.",
-      "reference": "James 1:5",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-09",
-      "title": "Who Will Go First?",
-      "topic": "courage",
-      "summary": "A child gives a frightened group a small first step.",
-      "paragraphs": [
-        "The Sunday school class went to visit an old man who could no longer get to church. At the door, the teacher said someone could read him a verse. A week earlier, everyone had wanted to go first. Now nobody moved.",
-        "Nyota looked at the man sitting by the window. She said her name and asked if he wanted to hear her read. He nodded. When she finished, he asked if the others had stories too. Each child found something to share."
-      ],
-      "takeaway": "A little courage can open a door for the people behind you.",
-      "reference": "1 Thessalonians 5:11",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-10",
-      "title": "The Final Lap",
-      "topic": "courage",
-      "summary": "A runner learns to ask a coach for help before finishing a race.",
-      "paragraphs": [
-        "At the start of his last lap, Peter felt a sharp pain in his foot. He had told his cousins he would finish first. One of them was already shouting from the side of the field.",
-        "Peter slowed down and called his coach instead of running harder. His coach helped him off the track. Peter watched the end of the race from a chair with his foot up. The next race was a month away; this time he had a chance to heal and run in it."
-      ],
-      "takeaway": "It can take courage to stop when people expect you to keep going.",
-      "reference": "Proverbs 4:26",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-11",
-      "title": "The Guest and the Gate",
-      "topic": "courage",
-      "summary": "A child finds the words to welcome someone who speaks a different language.",
-      "paragraphs": [
-        "A new family came to a church meal. Pendo saw a child her age standing next to the gate. She had never heard the language he spoke. She nearly went back to her own group.",
-        "Instead she waved and pointed to the table with fruit, then waited to see whether he wanted to come. He pointed to the football field. They found a ball and began kicking it softly back and forth. Soon two other children came over and showed them how to pass it between cones."
-      ],
-      "takeaway": "A warm welcome does not have to begin with perfect words.",
-      "reference": "Romans 15:7",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-courage-12",
-      "title": "The Unfinished Wall",
-      "topic": "courage",
-      "summary": "A team leader asks for help when a big project turns out to need more hands.",
-      "paragraphs": [
-        "The children had promised to paint a wall before their school event. Nala drew a plan for the wall. On the last day, two people were sick and half the wall was still gray. She did not want to tell the teacher they could not finish.",
-        "She took the teacher outside and showed her what remained. Together they chose to finish the part with the welcome words and leave the rest for later. On the day, visitors stood under the painted words to take pictures. Nobody asked why the wall had not changed color all the way down."
-      ],
-      "takeaway": "Courage is being honest about the help you need.",
-      "reference": "Ecclesiastes 4:9–10",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-01",
-      "title": "A Second Paddle",
-      "topic": "forgiveness",
-      "summary": "A broken canoe paddle no longer has to come between two friends.",
-      "paragraphs": [
-        "Tana had promised not to stand on the old paddle. She stood on it anyway when her cousin went to get a life jacket. The wood snapped. He did not speak to her as they walked home beside the lake.",
-        "At home Tana told him what she had done without trying to make it sound like an accident. She offered to help sand a new paddle with her uncle. Her cousin stayed angry that evening, but the next morning he came to hold the wood steady."
-      ],
-      "takeaway": "A real apology does not rush the other person to feel better.",
-      "reference": "Colossians 3:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-02",
-      "title": "The Wrong Notebook",
-      "topic": "forgiveness",
-      "summary": "A girl learns that fixing a mistake means more than saying sorry.",
-      "paragraphs": [
-        "Selam took a yellow notebook home from school. She thought it was hers. When she opened it, she saw Dina's name, but she drew a picture on the last page anyway. Dina needed that page to finish a story.",
-        "The next morning Selam brought a clean piece of paper and said what she had done. Dina wanted to leave the picture where it was. She wrote her story on the clean page, then asked Selam to draw next to it on purpose."
-      ],
-      "takeaway": "Offer to repair what you hurt. Let the other person choose what helps.",
-      "reference": "Matthew 5:23–24",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-03",
-      "title": "The Cloth Football",
-      "topic": "forgiveness",
-      "summary": "A boy forgives a friend who gave away a game they had made together.",
-      "paragraphs": [
-        "Obi and his friend made a football from old cloth. One day his friend gave it away to another group without asking. Obi went home and told everyone it had been stolen. By the time his friend heard, he was upset too.",
-        "They met the next day. Obi owned up to the story he had told, and his friend apologized for giving away their ball. They agreed not to ask for it back. When they made another, they tied two names to it and agreed to ask each other before lending it."
-      ],
-      "takeaway": "Forgiveness and a clear agreement can make a friendship stronger.",
-      "reference": "Ephesians 4:31–32",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-04",
-      "title": "Four Uneven Buns",
-      "topic": "forgiveness",
-      "summary": "Two sisters find a way to make peace over a tray of bread.",
-      "paragraphs": [
-        "Ada and Neema made buns for a church sale. Ada picked out the round ones and told Neema the small ones should stay home. Neema went away and said she would not help at the sale.",
-        "Ada cut a bun in half. It tasted good, even though it sat at an angle. She took some to her sister and said, “I didn't need to make fun of your buns.” At the sale, a customer bought the smallest one for a child who could not finish a big one."
-      ],
-      "takeaway": "A kind apology matters more than proving who was right.",
-      "reference": "Proverbs 15:1",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-05",
-      "title": "The Drawing on the Wall",
-      "topic": "forgiveness",
-      "summary": "A young artist takes responsibility for a mark by the front door.",
-      "paragraphs": [
-        "Fadhili drew a lion in chalk by the church door. The caretaker told him to wash the wall. A friend made the lion much bigger in marker, then left. Fadhili was still there when the caretaker came back.",
-        "This time Fadhili told the whole story, including the chalk lion he had started. The caretaker saved a photo of the lion, then showed him how to clean the wall. A few days later the friend came back to help. Fadhili did not call him names. They asked for a large sheet of paper for the next lion."
-      ],
-      "takeaway": "You can forgive someone without pretending the harm was fine.",
-      "reference": "Luke 17:3–4",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-06",
-      "title": "Two Names on a Card",
-      "topic": "forgiveness",
-      "summary": "A girl apologizes for leaving a teammate's name off a project.",
-      "paragraphs": [
-        "The teacher put a good mark on a model house. Only Hana's name was on the card. She had built the walls, but her partner had made the roof that kept falling in. The roof now worked because he had made it three times.",
-        "Hana asked the teacher if they could put both names on the card. She apologized to her partner before asking him to check the model with her. He did not answer right away. The next morning he brought two little chairs to put inside."
-      ],
-      "takeaway": "Give people credit for the work others might not see.",
-      "reference": "Romans 12:10",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-07",
-      "title": "The Door That Stayed Open",
-      "topic": "forgiveness",
-      "summary": "A family finds a safe way to be kind after a hurtful visit.",
-      "paragraphs": [
-        "A boy who came to play with Naomi had shouted at her little sister. The next week he asked to come back. Naomi was still angry, but she wanted him to be welcome if he could play without being cruel.",
-        "She asked her father to stay nearby and told the boy what had gone wrong. He said he was sorry, and they agreed to stop the game if anyone began shouting. They played outside near the kitchen door. Later Naomi's sister asked to be on his team."
-      ],
-      "takeaway": "Forgiveness does not mean you have to give up safe rules.",
-      "reference": "Romans 12:18",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-08",
-      "title": "The Unsaved Voice Note",
-      "topic": "forgiveness",
-      "summary": "A boy puts down his phone before making an argument worse.",
-      "paragraphs": [
-        "Jabali was ready to send a voice message about something rude his friend had said at school. He recorded it twice, each time louder. When his little sister heard him, she asked why he was practicing to make someone cry.",
-        "He deleted the message and talked to his friend after class. It turned out the rude words had been about a game, not Jabali, though they had still hurt him. His friend said he should have been clearer. Jabali was glad only the two of them needed to talk about it."
-      ],
-      "takeaway": "Stopping before you send angry words gives you another choice.",
-      "reference": "James 1:19–20",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-09",
-      "title": "The Ring in the Sand",
-      "topic": "forgiveness",
-      "summary": "Two friends make peace while looking for a lost ring.",
-      "paragraphs": [
-        "Nia left her little ring on a stone before playing in the sand. It was gone when she came back. She told her friend Soli he must have taken it because he had been sitting nearby. He got up and went home.",
-        "Later a younger child found it in his own shoe. He had dropped sand into it near the stone. Nia brought the ring to Soli and told him she was sorry. She also told everyone else she had been wrong. The next day Soli sat beside her again."
-      ],
-      "takeaway": "If you hurt someone in front of others, repair it in front of them too.",
-      "reference": "Proverbs 18:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-10",
-      "title": "What the Rat Ate",
-      "topic": "forgiveness",
-      "summary": "A child makes peace after blaming a brother for a missing snack.",
-      "paragraphs": [
-        "Someone had opened the paper wrapping on a piece of sweet bread. Mary spoke sharply to her brother before checking. Later she saw tiny teeth marks and found a trail of crumbs leading up the shelf where a rat had got in.",
-        "She told her brother she had been wrong and helped him move all the food into tins. He said he was glad she believed him now. The next morning they baked flat bread together and dared each other to put the crumbs where the rat could no longer get them."
-      ],
-      "takeaway": "Say clearly what you got wrong. Do not hide it in an excuse.",
-      "reference": "Proverbs 28:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-11",
-      "title": "One New Tile",
-      "topic": "forgiveness",
-      "summary": "A family holds a quiet talk about a broken step.",
-      "paragraphs": [
-        "Ezra stepped on a loose tile and it cracked. His uncle shouted because he thought Ezra had jumped on it after being warned. Ezra wanted to shout back, but he went inside to wait until both of them were calmer.",
-        "Then he told his uncle what had happened. The uncle checked the other tiles, saw they were loose too, and said he was sorry for shouting. Ezra helped him block off the step until it was fixed. For the next job, they checked all the tiles together before anyone walked on them."
-      ],
-      "takeaway": "When we listen again, we sometimes learn that our first story was wrong.",
-      "reference": "James 1:19",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-forgiveness-12",
-      "title": "The Jacket with Two Buttons",
-      "topic": "forgiveness",
-      "summary": "A child chooses what to do when a friend finally returns a missing jacket.",
-      "paragraphs": [
-        "Roni lent her new jacket to a friend for a day. When it came back weeks later, two buttons were missing. The friend looked down and said she had been afraid to bring it back because she had lost them.",
-        "Roni told her that she was hurt by the waiting as well as the buttons. They found two buttons in a tin, one brown and one green. Roni asked her grandmother to show both girls how to sew them on. Next time her friend borrowed something, she brought it back before dinner."
-      ],
-      "takeaway": "Forgiveness can make room for a better way to do things next time.",
-      "reference": "Colossians 3:12–13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-01",
-      "title": "The Small Chair",
+      "id": "field-story-adapted-6",
+      "title": "Still Green",
       "topic": "prayer-trust",
-      "summary": "A child learns that a prayer can be short and still be real.",
+      "summary": "Khalai goes to school with a few words for the plants along her way.",
       "paragraphs": [
-        "At church, Sifa heard adults pray with long words. When her mother asked her to pray at home, Sifa said she did not know how to sound like them. Her mother pulled up a small chair in the kitchen and sat next to her.",
-        "Sifa thought of her friend who was home sick. “God, please help her,” she said. Then she thanked God for the bread they could smell in the oven. The next evening Sifa pulled up the chair herself. She had something new she wanted to say."
+        "At the gate Khalai checked the oranges. Green. She asked the tree if it planned on changing its mind today, then went to school. There was a strip of grass on her way that looked as if it had been waiting a long time for water. She had something to say to it too.",
+        "At school she looked at the tree in the yard. Its branches were still too small to hide a whole class from the sun. She asked it to spread out. There were books she would like to read under it.",
+        "On the way home she stopped at the orange tree. It had not changed its mind. She leaned in close: ‘Tomorrow, then.’"
       ],
-      "takeaway": "You do not need big words to talk to God.",
-      "reference": "Matthew 6:7–8",
-      "kind": "original-fiction"
+      "kind": "adaptation",
+      "sourceTitle": "Khalai talks to plants",
+      "sourceAuthor": "Ursula Nafula",
+      "sourceLabel": "Khalai talks to plants · Ursula Nafula · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0089/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; focuses on the orange tree and the school shade; no artwork or audio.",
+      "credit": "Condensed and rewritten; focuses on the orange tree and the school shade; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0"
     },
     {
-      "id": "story-prayer-trust-02",
-      "title": "Before the Results",
-      "topic": "prayer-trust",
-      "summary": "A pupil prays about her worry and finds something useful to do while waiting.",
+      "id": "field-story-adapted-7",
+      "title": "Tom's Empty Tray",
+      "topic": "courage",
+      "summary": "Tom learns who will buy from him when people say his stall should not be there.",
       "paragraphs": [
-        "Mali was waiting for the school to announce the names of the children chosen for a trip. Each time she passed the noticeboard, she checked for a new piece of paper. By lunch she was too worried to play.",
-        "Mali went to a quiet spot, told God what she wanted and asked for help with the wait. Then she helped her friend count seeds for a class job. She did not make the first list, but when someone could not go, the teacher asked her. Either way, she had got through the waiting."
+        "Tom carried a tray of bananas to the market. He knew how ripe they were. What he could not tell was why people kept stopping just short of buying. One man said it aloud: the people here were used to buying fruit from women.",
+        "Tom stayed at his stall. A woman picked up a bunch and looked at the fruit instead of at the seller. She paid. By the time Tom counted the last coins, he had room on the tray for soap, sugar and bread.",
+        "He put the tray back on his head for the walk home. It carried nothing that anybody could mistake for a banana."
       ],
-      "takeaway": "Prayer gives us a place to bring worry even when the answer is not sure.",
-      "reference": "Philippians 4:6–7",
-      "kind": "original-fiction"
+      "kind": "adaptation",
+      "sourceTitle": "Tom the banana seller",
+      "sourceAuthor": "Humphreys Odunga",
+      "sourceLabel": "Tom the banana seller · Humphreys Odunga · African Storybook / Storybooks Kenya",
+      "sourceUrl": "https://global-asp.github.io/storybooks-kenya/stories/en/0296/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Condensed and rewritten; keeps the market premise and gives the closing image a new line; no artwork or audio.",
+      "credit": "Condensed and rewritten; keeps the market premise and gives the closing image a new line; no artwork or audio.",
+      "licenseLabel": "CC BY 4.0"
     },
     {
-      "id": "story-prayer-trust-03",
-      "title": "A Jar for the Dry Week",
-      "topic": "prayer-trust",
-      "summary": "A farmer's family prays for rain and plans how to use the water they have.",
+      "id": "field-story-nonfiction-1",
+      "title": "The Office That Became a Museum",
+      "topic": "family-community",
+      "summary": "A building once used for colonial rule changes hands and purpose in Meru.",
       "paragraphs": [
-        "Rain had not fallen for many days. In the morning Kito asked God to help their garden grow. Then he went outside and began pouring water all over the dry ground. His mother showed him how little came out of their tank.",
-        "They watered the roots first and covered the soil with dry leaves. Rain did not come that day. At the end of the week they still had water, and the bean plants were strong enough to keep growing. Kito prayed again while he planted two more."
+        "In 1916, under British colonial rule, a building in Meru housed the district commissioner's office. It was a place set up for an official to govern from. The rooms and walls outlasted the job they were built for.",
+        "In 1974, the Meru Municipal and County Councils and the National Museums of Kenya turned the building into a museum. A place that used to belong to an office now had a different reason to open its doors: to show visitors what people in Meru had made, used and kept.",
+        "The old building stands beside a history it once could not have told on its own. It is still in use. It no longer tells visitors to wait for the district commissioner."
       ],
-      "takeaway": "You can pray for what you need and care for what you have now.",
+      "kind": "nonfiction",
+      "sourceUrl": "https://nmk.go.ke/meru-museum/",
+      "sourceLabel": "National Museums of Kenya — Meru Museum"
+    },
+    {
+      "id": "field-story-nonfiction-3",
+      "title": "Two Rivers in Mwea",
+      "topic": "kindness",
+      "summary": "Where the Tana and Thiba meet, a dry landscape opens up into a wildlife reserve.",
+      "paragraphs": [
+        "On a map of Embu, the names Tana and Thiba are printed apart until the two rivers meet. Along that meeting place lies Mwea National Reserve, in a part of the county that does not get rain all year. Water changes what can live close by.",
+        "Kenya set aside the reserve in 1976. In 1996, the Kenya Wildlife Service and the Mbeere County Council agreed to manage it together. The animals do not know which part of the reserve is anybody's job. The people who look after it have to work that out.",
+        "The two rivers keep their own names on the map. For the animals that come to drink, there is only one meeting place."
+      ],
+      "kind": "nonfiction",
+      "sourceUrl": "https://kws.go.ke/park/mwea-national-reserve/",
+      "sourceLabel": "Kenya Wildlife Service — Mwea National Reserve"
+    },
+    {
+      "id": "field-story-nonfiction-4",
+      "title": "The Library That Came to Embu",
+      "topic": "family-community",
+      "summary": "Embu was among the first Kenyan towns to get a branch of the new national library service.",
+      "paragraphs": [
+        "Kenya's national library service began putting branches in provincial headquarters before it had a long list of branches to point to. An official history lists Nairobi with the year 1969. Embu follows just a year later, in 1970.",
+        "To get a sense of how early that was, read down the same list. Kakamega came later. Eldoret came later still. Embu was already on it. The service's records describe a job wider than lending books: it also helped people learning in and out of school.",
+        "The history gives Embu one short line. A whole town had a new place to go and read."
+      ],
+      "kind": "nonfiction",
+      "sourceUrl": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/ba988b0e-4f9e-4541-b09b-022f1edabb05/content#page=21",
+      "sourceLabel": "Parliament of Kenya Library — Kenya National Library Service history",
+      "featured": true
+    },
+    {
+      "id": "field-story-fiction-01",
+      "title": "One Kilo Short",
+      "topic": "honesty",
+      "summary": "At the coffee collection point in Runyenjes, a father's thumb stops a good-looking number.",
+      "paragraphs": [
+        "The arrow on the scale went past every number Lucy had thought about on the walk. The sack of coffee cherries was hers and Dad's: his climbing and her fingers stained red. It was the first time he had let her read the weight aloud.",
+        "“Thirty-one,” she said. While they poured the coffee into a bin, the clerk reached for the usual weight to subtract for the sack. Dad passed him the empty sack instead. It had soaked up the rain on the way in. Once the clerk weighed it, there was a kilo less coffee to pay for.",
+        "On the way home, Lucy said nobody would have seen the extra kilo. Dad took a red cherry that had fallen into the seam of his jacket. He dropped it into her hand. ‘No,’ he said. ‘But we did.’"
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://kirurumwe.com/about-us",
+      "sourceLabel": "Kirurumwe Farmers’ Cooperative Society — Makengi, Runyenjes coffee context",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional.",
+      "featured": true
+    },
+    {
+      "id": "field-story-fiction-02",
+      "title": "Market Rope",
+      "topic": "family-community",
+      "summary": "A goat that will not cross the road holds up three people with places to be.",
+      "paragraphs": [
+        "At Ishiara market, a goat stood with all four feet on the edge of the road. It was taller than the girl holding its rope. One man pulled the rope, another clapped, and a woman with a bag of greens told them both to stop making the road such a frightening place.",
+        "The girl, Wanja, stopped pulling. She turned so she was facing the same way as the goat and walked slowly toward the shade on the other side. The woman held back the people behind them long enough to make a gap. The goat took one step. Then it walked across as if this had been its plan all along.",
+        "‘You could have done that sooner,’ Wanja told it. The goat took a bite out of the woman's greens. The woman said, ‘That part, too.’"
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://embu.go.ke/county-overview",
+      "sourceLabel": "Embu County — Ishiara market context",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
+    },
+    {
+      "id": "field-story-fiction-03",
+      "title": "The Song Before the Rain",
+      "topic": "prayer-trust",
+      "summary": "A choir has to decide whether to use a church hall with a leaking roof.",
+      "paragraphs": [
+        "‘The bucket goes where the altos go,’ said Auntie Joy. That was the new arrangement for the church hall in Kiritiri. An old brown mark had reached the second ceiling board. The children looked at the mark, then at the adults coming in from the road.",
+        "They dragged the benches under the covered entrance. Nobody said it would not rain. The leader prayed quietly for the people still coming and set the first note. Even before the rain stopped, people at the entrance could hear every word across the yard.",
+        "After the service, Joy asked the girl who had set down the bucket to help make a list for the roof repair. The girl borrowed the church pen and wrote the first job: find out where the water gets in."
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://embu.go.ke/county-overview",
+      "sourceLabel": "Embu County — Kiritiri locale",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
+    },
+    {
+      "id": "field-story-fiction-04",
+      "title": "The One That Stayed on the Page",
+      "topic": "kindness",
+      "summary": "A book borrowed at the Embu library comes back with a message the next reader can keep.",
+      "paragraphs": [
+        "The librarian in Embu put a loose drawing on a shelf for the child who had left it. The drawing showed a girl standing by a bus with one hand full of flowers. Under it someone had written, ‘I will do the other hand when Mum comes back.’",
+        "Misheck found the drawing when he returned his own book. He wanted to finish the hand. The librarian said they could make an envelope first and write where it had been found. Misheck copied the girl and the bus onto another page. He drew both hands and a plant that she could carry on her own. The librarian slipped both pictures into the envelope.",
+        "A week later the envelope was gone. The librarian had left Misheck a slip of paper in its place. It said, ‘She took both drawings.’"
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://hansardna.parliament.go.ke/server/api/core/bitstreams/33a2ca05-24ea-4561-9fb8-97f742e2f399/content#page=3",
+      "sourceLabel": "Kenya National Assembly Hansard — Embu library context",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
+    },
+    {
+      "id": "field-story-fiction-05",
+      "title": "The Avocado Jury",
+      "topic": "forgiveness",
+      "summary": "A dispute over a stolen avocado reaches the people who actually saw it happen.",
+      "paragraphs": [
+        "Edwin wanted one avocado left on the tree in the yard until Sunday. He told his brother Sam not to touch it. On Saturday the avocado was gone. By the time Sam came home, a trial had already begun on the back step. Edwin had called their aunt to be the judge.",
+        "A neighbour had seen the grey cat knock the ripe fruit down. A second neighbour found it split open in the runnel and threw it out. Nobody had thought of telling the boys. Edwin asked his aunt if she could call the trial off. She said he could tell Sam himself.",
+        "They ate plain toast on Sunday. Sam handed Edwin the corner with the most butter."
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://embu.go.ke/county-overview",
+      "sourceLabel": "Embu County — avocados listed among food crops",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
+    },
+    {
+      "id": "field-story-fiction-06",
+      "title": "Sound Check at the Gate",
+      "topic": "courage",
+      "summary": "A girl who knows the song from the road gets a turn at the microphone.",
+      "paragraphs": [
+        "The girl at the church gate had got the children through three songs by giving them the first note from outside. From the hall, their teacher thought the voice belonged to someone in the first row. It was Wairimu, who had come to find her brother after football.",
+        "The next Sunday, Wairimu brought him early. When the teacher asked her to come in, she shook her head. ‘I don't know the words on your screen.’ He asked if she could teach him how her family sang the tune without them. They tried it facing the gate where there was no screen to look at.",
+        "At the end, the teacher had learned most of it. Wairimu let him start the last verse on his own."
+      ],
+      "kind": "fiction",
+      "reference": "1 Corinthians 12:14–22"
+    },
+    {
+      "id": "field-story-fiction-07",
+      "title": "Like the River, Only Slower",
+      "topic": "prayer-trust",
+      "summary": "A river map gives a father and daughter something to talk about while waiting for difficult news.",
+      "paragraphs": [
+        "Dad had brought an old map of the Tana to the hospital waiting room. Edith could see the line for the river going through Masinga. Dad had folded the map at the bend so many times that a short stretch of the river was wearing through.",
+        "She asked if he could fix it. He tipped his head toward the room where they were waiting to hear about her grandmother. ‘The map, yes,’ he said. She held the edges flat while he put some tape across the back. Then they prayed. Nobody had come out of the room yet.",
+        "When the nurse arrived, Dad set the map down without folding it. Edith slipped the tape back into his shirt pocket."
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://www.kengen.co.ke/our-business/energy-generation/hydro/",
+      "sourceLabel": "KenGen — Masinga and Tana context",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional.",
+      "reference": "Romans 12:15"
+    },
+    {
+      "id": "field-story-fiction-09",
+      "title": "Room for the Sign",
+      "topic": "courage",
+      "summary": "A child makes an accessible church sign when the adults are worried about space.",
+      "paragraphs": [
+        "There was enough room on the noticeboard for one more piece of paper. Rina's father wanted to use it for the order of Sunday's service. Rina had drawn a sign for the ramp behind the building. People had been wheeling around to the front and meeting a step.",
+        "‘Where will the service go?’ he asked. Rina walked with him to the step and let him lift one end of a folding chair up it. Then she showed him how easy it was to push the chair around the back by the ramp.",
+        "That Sunday the order of service was on the door. The new sign was on the gate, before anyone had to choose which way to go."
+      ],
+      "kind": "fiction"
+    },
+    {
+      "id": "field-story-fiction-10",
+      "title": "Green Gram, Red Ribbon",
+      "topic": "family-community",
+      "summary": "Two cousins divide a tiny seed supply before a Mbeere planting.",
+      "paragraphs": [
+        "Akinyi's cousin came back with a green gram seed bag small enough to fit in his hand. Their grandmother said half was for his family and half for theirs. The children poured it into two cups, where one extra seed could tip the count.",
+        "The older boy wanted to keep the extra seed. Akinyi said he could have it, but he left it lying between the cups. Their grandmother tied a red ribbon to a stick to mark that seed and asked where the third garden should go. They planted it by the rear door, where both families passed on the way to the tap.",
+        "When there was finally a pod, the children dried it. They found six seeds inside."
+      ],
+      "kind": "fiction",
+      "sourceUrl": "https://embu.go.ke/county-overview",
+      "sourceLabel": "Embu County — green grams among local food crops",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
+    },
+    {
+      "id": "field-story-fiction-11",
+      "title": "The Name on the Sunday Board",
+      "topic": "forgiveness",
+      "summary": "Joel sees someone else’s name on a notice about the ball he left in the rain.",
+      "paragraphs": [
+        "The Sunday school basketball had been left out in the rain. Everyone saw Amani bring it in wet. Nobody saw him find it outside after practice. The boy who had left it there, Joel, walked past the ball and told Amani the teacher was looking for him.",
+        "When Joel saw the notice asking Amani to see the teacher, he wiped off Amani's name. Then he wrote his own, which made the board look much worse. He went in to explain before anyone else could change it again.",
+        "At the next practice Joel carried the ball in with his shirt tucked over it. Amani held the door. Neither of them said anything about the weather."
+      ],
+      "kind": "fiction"
+    },
+    {
+      "id": "field-story-fiction-13",
+      "title": "The Quiet Part of the Prayer",
+      "topic": "prayer-trust",
+      "summary": "A family cannot agree on what to ask for until the youngest child notices who is missing.",
+      "paragraphs": [
+        "In the church kitchen each member of the family took a turn saying what to pray for. One wanted the rain to stop. One wanted it to fall on the garden while leaving the roof alone. Then Biko, who was five, asked who would pray for their neighbour who was changing houses that day.",
+        "The table went quiet. They had promised to help carry her things before the rain came. She had knocked twice that morning, but the family had been busy putting basins under their own leaks. Biko's mother asked him to say a short prayer. He asked God to help them find the neighbour at home.",
+        "She was. The rain stopped while they were halfway through carrying a mattress, then started again."
+      ],
+      "kind": "fiction",
       "reference": "James 2:14–17",
-      "kind": "original-fiction"
+      "takeaway": "What could Biko’s family do before the rain stopped?"
     },
     {
-      "id": "story-prayer-trust-04",
-      "title": "The Bench by the Ward",
-      "topic": "prayer-trust",
-      "summary": "Two cousins pray while a family member waits for an operation.",
-      "paragraphs": [
-        "Rosa and Zawadi sat on a bench in the hospital. Their grandfather was waiting for an operation. Rosa wanted to pray but did not know what would happen. Zawadi said they could ask God to be close to him and help the people caring for him.",
-        "They prayed quietly. When the nurse came, Rosa asked if she could leave Grandpa a picture for later. The nurse took the picture to his bed. In the evening the family heard he was awake. Grandpa said he had noticed the giant purple sun first."
-      ],
-      "takeaway": "Tell God what you are afraid of, and look for a small way to help.",
-      "reference": "Psalm 56:3",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-05",
-      "title": "Thank You for the Onion",
-      "topic": "prayer-trust",
-      "summary": "A simple dinner teaches a child to notice everyday gifts.",
-      "paragraphs": [
-        "On market day, Rehema wanted rice and chicken for dinner. Her father had only enough for onions and beans. Rehema sat at the table with her arms crossed. When it was her turn to pray, she could not think what to say.",
-        "Then she remembered her father had carried the beans all the way home in the heat. She thanked God for him and for the food. At the first bite she tasted the onion, sweet from cooking. The meal was still not what she had hoped for. She asked for more anyway."
-      ],
-      "takeaway": "Giving thanks helps you notice what is already good.",
-      "reference": "1 Thessalonians 5:18",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-06",
-      "title": "The Empty List",
-      "topic": "prayer-trust",
-      "summary": "A group discovers that prayer is not just for the people they can easily name.",
-      "paragraphs": [
-        "The youth group made a list of people to pray for. Jesse saw it had only names from his class and church. He asked how they could pray for people whose names they did not know.",
-        "They thought of new pupils, drivers on the road and children who did not have a safe place to stay. That week Jesse greeted a girl who had just joined his class. He learned her name was Agnes. He wrote it on the list after asking if she wanted to be included."
-      ],
-      "takeaway": "Praying for strangers can help you pay attention to people you would usually pass by.",
-      "reference": "1 Timothy 2:1",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-07",
-      "title": "The Quiet Train",
-      "topic": "prayer-trust",
-      "summary": "A child learns to ask for help and pray after getting separated.",
-      "paragraphs": [
-        "Somi and her father got off at a busy station. When people moved between them, she could not see him. She wanted to run back onto the train, but she remembered he had told her to stay near a worker if they were ever apart.",
-        "Somi said a quick prayer while she walked to the man wearing a station badge. He stayed beside her and asked a coworker to call her father's name on the speaker. Soon her father came running along the platform. Next time they picked a place to meet before stepping off."
-      ],
-      "takeaway": "Prayer can help you remember a wise next step when you are scared.",
-      "reference": "Psalm 46:1",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-08",
-      "title": "A Bell at Dawn",
-      "topic": "prayer-trust",
-      "summary": "A child makes time to pray before a day of sports.",
-      "paragraphs": [
-        "Nuru woke before the bell at camp. His football match was in the afternoon, and the other children had been talking about winning since supper. He put his shoes on and went outside to listen to the birds.",
-        "He prayed first for his team, then for the other team and the people who would watch. In the match he played hard, but when a girl on the other team fell he called the coach and stayed with her. Afterward he remembered that he had prayed for her too, before he knew her name."
-      ],
-      "takeaway": "Prayer can change what you notice about people you compete with.",
-      "reference": "Matthew 5:44",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-09",
-      "title": "The Other Half of the Hill",
-      "topic": "prayer-trust",
-      "summary": "A child misses her old home after a move and starts to see room for new friendships.",
-      "paragraphs": [
-        "When Asha moved to a new town, she asked God to bring her old friends back every night. One day she told her mother that her prayers felt as if they were going nowhere. Her mother asked if she could walk with her before supper.",
-        "They took the path to the top of the hill. On the far side they saw a group of children sharing a skipping rope. Asha asked to have a turn. That night she still prayed for her old friends. She also prayed for the names she had learned on the hill."
-      ],
-      "takeaway": "You can miss what you had and still be ready for something new.",
-      "reference": "Psalm 62:8",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-10",
-      "title": "The Locked Church Door",
-      "topic": "prayer-trust",
-      "summary": "A child learns that prayer does not need a special building.",
-      "paragraphs": [
-        "On the way home from school, Lina wanted to go into the church to pray about a hard day. The door was locked. She sat on a low wall beside the gate. At first she felt as if she had missed her chance.",
-        "An older girl who went to the church came by and listened. She said they could talk to God on the wall if Lina wanted. They prayed while the buses went past. Before leaving, Lina wrote the name of someone she needed to speak to the next day."
-      ],
-      "takeaway": "You can pray wherever you are.",
-      "reference": "John 4:21–24",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-11",
-      "title": "The Borrowed Alarm",
-      "topic": "prayer-trust",
-      "summary": "A prayer habit begins with an older brother who keeps sleeping in.",
-      "paragraphs": [
-        "Eli wanted to pray in the morning, but when his alarm rang he always turned it off and went back to sleep. His younger brother got up for breakfast on the first call. Eli asked if he would knock on the door before going to the kitchen.",
-        "The first two mornings, Eli prayed mostly about being tired. On the third he thought of a friend who was having a hard time and prayed for him. After a week his brother no longer needed to knock. Eli still had mornings when a short prayer was all he could manage."
-      ],
-      "takeaway": "Small habits can make time for God without making every day the same.",
-      "reference": "Psalm 5:3",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-prayer-trust-12",
-      "title": "The Store with No Blue Paint",
-      "topic": "prayer-trust",
-      "summary": "A child prays about staying calm when a hard-worked plan must change.",
-      "paragraphs": [
-        "Nora wanted blue paint to finish her poster. She had saved money for it, but the shop had no blue left. She felt close to tears because the poster had to be ready before school. On the walk home she asked God to help her stop shouting at people who could not fix it.",
-        "At home she found a piece of blue paper from last year's work. She cut it into waves and used a dark pencil around the edges. Her poster looked different from her plan. She liked how the waves stood out, and her sister asked to help make one too."
-      ],
-      "takeaway": "Trusting God can make room for a different answer from the one we expected.",
-      "reference": "Proverbs 3:5–6",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-01",
-      "title": "The Extra Coins",
+      "id": "field-story-fiction-14",
+      "title": "Scooter at the Edge of the Picture",
       "topic": "honesty",
-      "summary": "A child takes money back to a market seller who gave too much change.",
+      "summary": "A child has to change an award-winning drawing or explain what it really shows.",
       "paragraphs": [
-        "Yara bought tomatoes from a stall in the market. When she counted her change, she had enough to buy the sweet she had wanted all week. Then she counted again. The seller had given her too many coins.",
-        "She walked back through the crowd and laid the coins on the wooden table. The seller was surprised. Yara still had no sweet, but she helped carry the tomatoes home. At supper her father asked why the bag was so warm. “It took a longer way home,” she said."
+        "Jessel drew the water at Mwea with three wide marks of blue. He drew a long-legged bird on the bank and left out the plastic bottle he remembered lying near it. He could still see the bottle in his head. It was tucked under the edge of an old red scooter somebody had left beside the car.",
+        "The teacher chose his picture to hang at church and asked for a line about why he had drawn it. Jessel made one small change first. He put the bottle back, where anyone looking at the bird would see it. He left in the scooter's red wheel, too.",
+        "His teacher asked what the bottle was doing there. Jessel looked at the picture. ‘That's what I wondered,’ he said."
       ],
-      "takeaway": "Do not keep what you know is not yours.",
-      "reference": "Proverbs 11:1",
-      "kind": "original-fiction"
+      "kind": "fiction",
+      "sourceUrl": "https://kws.go.ke/park/mwea-national-reserve/",
+      "sourceLabel": "KWS — Mwea habitat context; depicted characters and scene are fictional",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
     },
     {
-      "id": "story-honesty-02",
-      "title": "The Card on the Floor",
-      "topic": "honesty",
-      "summary": "A pupil tells the teacher about an answer she saw before a quiz.",
+      "id": "field-story-fiction-15",
+      "title": "A Chair in the Workshop",
+      "topic": "courage",
+      "summary": "A mother takes her first turn with a machine she can already repair.",
       "paragraphs": [
-        "Before a quick quiz, a loose card fell from the teacher's desk. Lela picked it up and saw three answers on the back. She thought she could write those first and nobody would know how she got them.",
-        "At the start she raised her hand and told the teacher what happened. The teacher gave her a different set of questions. Lela only got seven right. When she took the paper home, she was glad she could explain all seven, including the one she had almost guessed."
+        "Every Tuesday, Patricia waited for the man in the back room to check the old sewing machine before she could sit down. She had put a new belt on it at home. She could take the pedal off and put it back. When anybody asked what she did there, she said she watched.",
+        "One Tuesday the man did not come. A customer waited for an edge to be sewn on a school skirt. Patricia took the seat and set her foot lightly on the pedal. When the customer came back for the skirt, she asked who had done the quick work.",
+        "Patricia did not point at the back room. She turned the skirt over and showed the woman where she had doubled the stitches."
       ],
-      "takeaway": "A fair result is better than an easy result you cannot honestly claim.",
-      "reference": "Proverbs 10:9",
-      "kind": "original-fiction"
+      "kind": "fiction"
     },
     {
-      "id": "story-honesty-03",
-      "title": "The Photo with the Wide Smile",
-      "topic": "honesty",
-      "summary": "A team chooses not to show a false picture of a fundraiser.",
-      "paragraphs": [
-        "The reading club took photos of its book table to ask for gifts. The prettiest picture showed a stack of books borrowed from the teacher. People might think all the books were gifts the club could give away. Tari wanted to post the picture anyway because donations were slow.",
-        "Her friend asked what words they could add to make the photo clear. In the end they took a new picture with only their own books. They wrote exactly how many more they needed. A neighbor brought six books because she knew just what would help."
-      ],
-      "takeaway": "A true picture can help people make a real choice.",
-      "reference": "2 Corinthians 8:21",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-04",
-      "title": "The Basket under the Table",
-      "topic": "honesty",
-      "summary": "A helper speaks up when a craft-sale price is wrong.",
-      "paragraphs": [
-        "The class had made baskets in two sizes. Malik noticed that someone had put the larger price on the smaller ones the day of the sale. A man had already paid too much for his basket and was starting to leave.",
-        "Malik ran after him with the change. The man came back to look at the larger baskets and bought one for his wife, at the right price. Before they opened the next day, Malik and a friend read every price out loud while another child checked the list."
-      ],
-      "takeaway": "When you spot a mistake, you can help set it right.",
-      "reference": "Leviticus 19:35–36",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-05",
-      "title": "Three Goals Not Four",
-      "topic": "honesty",
-      "summary": "A player chooses a fair score even when the crowd will not notice.",
-      "paragraphs": [
-        "Ishara's team needed one more goal to win. She kicked the ball and saw it pass outside the post. The referee had turned to keep a younger child away from the field. People behind the other goal began cheering as if she had scored.",
-        "Ishara ran over and told the referee where the ball went. Her team looked cross for a moment. They played on and the match ended in a draw. When the coach read out the score later, Ishara's team did not need to look away."
-      ],
-      "takeaway": "A fair game matters more than a win that did not happen.",
-      "reference": "Proverbs 12:22",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-06",
-      "title": "A Crack in the Window",
-      "topic": "honesty",
-      "summary": "A child owns up to breaking a window and helps protect others from it.",
-      "paragraphs": [
-        "A stone kicked up from Jona's shoe and cracked the shed window. He had been running where his grandmother told him to walk. He could have gone inside and let the next person find it.",
-        "Instead he told her what happened. She asked him to stand out of the way while she covered the crack. Later, she explained that telling her had kept little children from putting their hands on the glass. Jona helped sweep the path and went back to tell his cousin why they were not using the shed."
-      ],
-      "takeaway": "Telling the truth quickly can stop a small problem from growing.",
-      "reference": "Proverbs 28:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-07",
-      "title": "The Wrong Day in the Letter",
-      "topic": "honesty",
-      "summary": "A child corrects a note rather than letting her father take the blame.",
-      "paragraphs": [
-        "Zawadi wrote a note to say she had missed school because her father had taken her to the dentist. As she wrote, she knew they had gone the day before. On the day she missed school, she had stayed in bed after her alarm rang.",
-        "She folded the note, then unfolded it and wrote a new one. Her teacher helped her find a way to catch up. At home she asked her father to show her how to set a second alarm. A week later she was early enough to help open the classroom."
-      ],
-      "takeaway": "The truth can lead to help with the real problem.",
-      "reference": "Ephesians 4:25",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-08",
-      "title": "Half a Cake",
-      "topic": "honesty",
-      "summary": "A boy explains what was missing before the room starts blaming someone else.",
-      "paragraphs": [
-        "Kofe had promised to leave a cake for the Sunday school class. He cut himself a piece while nobody was there. His friend took a piece too. By the time the teacher came in, only half was left. Someone said a visitor must have found the cake first.",
-        "Kofe said he had cut it before class. His friend told the truth too. They helped make small plates so everyone got a little, then brought fruit the next time. When a visitor arrived early the following week, Kofe asked him to cut the cake with them."
-      ],
-      "takeaway": "Tell the truth before someone else carries your blame.",
-      "reference": "Proverbs 19:5",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-09",
-      "title": "A Bookmark for the Truth",
-      "topic": "honesty",
-      "summary": "A reader admits he has not finished the book and asks to start again.",
-      "paragraphs": [
-        "Ravi told the reading group he had finished the book everyone had borrowed. He had only read the first two chapters. When a younger child asked which part was funniest, Ravi looked down at the picture on the cover and made up a scene.",
-        "Before they left, Ravi said he had made it up. The child said they could find the funniest part together. They read a chapter at the gate while their families talked nearby. Ravi put the bookmark where they really stopped, and the next week he told the club what he actually liked."
-      ],
-      "takeaway": "You do not need to know everything to be welcome.",
-      "reference": "James 5:16",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-10",
-      "title": "The Payment That Didn't Go Through",
-      "topic": "honesty",
-      "summary": "A girl tells the shop owner that she has not paid yet.",
-      "paragraphs": [
-        "At a shop, Benta tried to pay with her mother's phone. The screen said the payment was taking longer than usual. The owner looked at the queue and told her to go. Benta could see that the payment had not gone through yet.",
-        "She stood to the side until the message came back. It said the payment had failed. The owner helped her try again when the queue was shorter. Benta showed him the new message before leaving. The next time she came in, he asked her to help another person understand the same message."
-      ],
-      "takeaway": "Being honest means saying what really happened, even when leaving would be easier.",
-      "reference": "Luke 16:10",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-11",
-      "title": "A Row of Green Beans",
-      "topic": "honesty",
-      "summary": "A child shares the truth about whose garden grew best.",
-      "paragraphs": [
-        "The school planned to give a prize for the best vegetables in the garden. Sanyu's row had not grown well. On the morning of the visit, she put a few long beans from her friend's row beside hers. The friend saw her but said nothing.",
-        "When a teacher asked how she had grown them, Sanyu told her which beans were not hers. The friend still won. After the visit Sanyu asked him to show her how much water to use. For the next planting they traded seeds, not labels."
-      ],
-      "takeaway": "Give praise to the person who earned it.",
-      "reference": "Romans 12:10",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-honesty-12",
-      "title": "The Button on the Recorder",
-      "topic": "honesty",
-      "summary": "A pupil respects a friend's words instead of sharing a recording for laughs.",
-      "paragraphs": [
-        "Chi recorded a short story while a friend practiced beside him. Later he noticed the recorder had saved the friend's wrong words at the end. It sounded funny, and he nearly sent it to their group chat.",
-        "He asked the friend first. The friend said part of the story was about his family and should stay private. Chi deleted that part. They made a new recording only of the story they meant to share. When the group listened, the friend was glad he could laugh at the right part with everyone else."
-      ],
-      "takeaway": "Be clear with people about what you record and what you share.",
-      "reference": "Proverbs 11:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-01",
-      "title": "A Seat for the Story",
+      "id": "field-story-fiction-17",
+      "title": "Names on the Shelf",
       "topic": "family-community",
-      "summary": "A child records a grandparent's story before the family moves.",
+      "summary": "When a class visits Meru Museum, one pupil finds herself thinking about a much smaller display at home.",
       "paragraphs": [
-        "On her last afternoon in Meru, Saada was packing books. Her grandfather sat by the door and asked if she remembered the little bridge they used to cross. Saada said yes, but she had never heard who built it.",
-        "She put down her box and asked Grandpa to tell her. They wrote the story together on the back of a map. Months later, cousins from the old street came to visit. Saada pulled out the map and told them why each family had brought one stone to the bridge."
+        "The children came out of Meru Museum into the bright road. Near the bus, Rehema stood still while people said what they had liked. She had liked the little labels that told you what an object did. She wished that someone had thought to write one before Grandad's cooking spoon disappeared.",
+        "At home she took his other spoon off its hook and put it on the table. Her mother told her the spoon was for stirring thick food, not for eating. Grandad had burnt a dark streak on the back by dropping it into the fire. Rehema wrote that down last.",
+        "They put the spoon back where it belonged. The label went beside the hook, not on the spoon."
       ],
-      "takeaway": "Family stories can help you notice work that happened before you were born.",
-      "reference": "Psalm 78:4",
-      "kind": "original-fiction"
+      "kind": "fiction",
+      "sourceUrl": "https://nmk.go.ke/meru-museum/",
+      "sourceLabel": "National Museums of Kenya — Meru Museum setting",
+      "sourcePurpose": "Local setting only; events and characters are fictional.",
+      "credit": "Setting reference only. The characters and events are fictional."
     },
     {
-      "id": "story-family-community-02",
-      "title": "The Water Line",
-      "topic": "family-community",
-      "summary": "Neighbors take turns at a water tap when no one knows when the supply will return.",
+      "id": "story_embu_grace_two_jobs",
+      "topic": "courage",
+      "kind": "nonfiction",
+      "title": "A teacher by day, a mayor by evening",
+      "summary": "Before Grace Onyango sat in Parliament, she had two very different jobs in Kisumu.",
       "paragraphs": [
-        "A note said water might run for only half an hour. At the shared tap, adults had lined up with buckets. Eli saw two younger children at the back with a jar they could barely lift.",
-        "He asked if everyone could fill one bucket first, then go round again. One neighbor helped carry the children's jar home. Another put a small stool by the tap so they could reach the handle. When the water came on again two days later, nobody needed to ask what order to go in."
+        "By day, Grace Onyango taught in the same primary school she had once attended. By evening, according to a tribute in Kenya’s National Assembly, she was working as mayor of Kisumu. If you met her in town, you might have known her as your teacher, your mayor, or both.",
+        "She became mayor in 1965. Four years later, voters elected her to the National Assembly, the first woman elected to Kenya’s Parliament. Years of standing at the front of a classroom had led to a very different seat: in Parliament, she was also the first woman to sit in the Speaker’s chair as temporary deputy speaker."
       ],
-      "takeaway": "A fair plan can make a crowded place friendlier.",
-      "reference": "Acts 4:32–35",
-      "kind": "original-fiction"
+      "sourceUrl": "https://parliament.go.ke/sites/default/files/2023-03/Hansard%20Report%20-%20Tuesday%2C%2014th%20March%20%202023%20%28P%29.pdf#page=13",
+      "sourceLabel": "Kenya National Assembly, Hansard, 14 March 2023"
     },
     {
-      "id": "story-family-community-03",
-      "title": "The Drum Made from a Tin",
-      "topic": "family-community",
-      "summary": "A child finds a place in a group without buying an instrument.",
+      "id": "story_embu_vienna_clock",
+      "topic": "courage",
+      "kind": "nonfiction",
+      "title": "The finish that didn’t count as a record",
+      "summary": "Eliud Kipchoge beat two hours in Vienna. The time counted for something different.",
       "paragraphs": [
-        "A youth music group was starting, and everybody was asked to bring something they could play. Chao had no drums, but she liked the sound of her fingers on an empty cooking tin. She took it along, wrapped in a dish towel.",
-        "At first she tried to hide it behind her seat. Then the teacher asked her to tap a slow beat for a song. The group joined in. Afterward they made three more instruments from empty containers. The song sounded different from the one they had planned, but everyone had played."
+        "Eliud Kipchoge’s time in Vienna would not be accepted as a world record, even if he ran faster than anyone ever had. He was running in a specially arranged time trial, not an ordinary marathon. Fresh groups of pacemakers came in to help keep him on pace, something runners cannot do in a record-eligible race.",
+        "He ran it anyway. The clock showed 1:59:40.2 when he finished. In 2022, under the ordinary rules in Berlin, he ran 2:01:09 and set an official world record. The quicker time and the record were from different days. One belonged in the record book; the other had shown, for the first time, that someone could cover the distance in under two hours."
       ],
-      "takeaway": "Give each person a real part in the work.",
-      "reference": "1 Corinthians 12:14–20",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-04",
-      "title": "The Spare Key",
-      "topic": "family-community",
-      "summary": "A family solves an old problem by listening to their youngest child.",
-      "paragraphs": [
-        "At breakfast Tari heard two grown-ups argue about who had lost the house key. This happened most Fridays. She had watched them use three different hooks and the top of the fridge. She asked if she could choose a new place for it.",
-        "Tari put a low bowl by the front door and drew a key on a piece of card beside it. The adults used the bowl for a week. On Friday they found the key, but not the card. Tari's little brother had taken the card to school to show how the family fixed the problem."
-      ],
-      "takeaway": "Good ideas can come from the smallest person in the room.",
-      "reference": "1 Timothy 4:12",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-05",
-      "title": "A Library in a Box",
-      "topic": "family-community",
-      "summary": "A group of neighbors starts sharing books on a small doorstep.",
-      "paragraphs": [
-        "On Saturdays, Esi read outside while she waited for a delivery. Her friends sometimes stopped to read the backs of the books she had already finished. One asked if she would lend him a story she liked but wanted to keep safe.",
-        "They asked Esi's mother to help make a book box from a container with a lid. A label inside said how to borrow and return a book. In a month, new books had come in and some had gone back out twice. The first story Esi lent came back with a paper bookmark made just for her."
-      ],
-      "takeaway": "A small gift can grow when people share it and care for it.",
-      "reference": "Hebrews 13:16",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-06",
-      "title": "The Saturday Sewing Line",
-      "topic": "family-community",
-      "summary": "A church room becomes a place where people can fix clothes together.",
-      "paragraphs": [
-        "The church asked people to bring school clothes with holes in them. On the first Saturday they had five shirts, a broken zip and only one woman who could sew. Rami thought the job would stay small because people were afraid they would ruin something.",
-        "The woman showed Rami how to put a thread through a large needle. He practiced on cloth nobody needed. Soon people at other tables were asking him to show them too. The next week a man brought more needles. There was still a line of clothes, but now there was a line of helpers too."
-      ],
-      "takeaway": "Teach someone what you know so they can help the next person.",
-      "reference": "Galatians 6:2",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-07",
-      "title": "The Last Mango Tree",
-      "topic": "family-community",
-      "summary": "Two families find a fair way to share a tree by their fence.",
-      "paragraphs": [
-        "A mango tree grew between two gardens. When its fruit got ripe, both families wanted to pick the ones on the best branch. One morning Nyaga saw a mango lying across the fence and made up his mind to climb over for it.",
-        "His sister asked if they could speak to the neighbors first. The neighbors brought a basket and someone with a long hook to pick the fruit safely. Every family got a share. They put the soft fruit in one more bowl and took it to the elderly woman who had planted the tree long ago."
-      ],
-      "takeaway": "Ask before taking. A good plan can make enough to share.",
-      "reference": "Philippians 2:4",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-08",
-      "title": "The Walk to Rehearsal",
-      "topic": "family-community",
-      "summary": "An older sister changes her plans so a younger brother can finish something he started.",
-      "paragraphs": [
-        "Lina had promised to walk her brother Micah to practice for his first play. She wanted to join a game at the park, and some friends invited her on the way. Micah offered to sit by the gate and wait.",
-        "Lina thought about how worried he had been before his first practice. She walked him to the meeting room. While she waited, the teacher asked her to hold a cardboard door in place. In the play, Micah knocked on that door and said his only line loud enough for Lina to hear from outside."
-      ],
-      "takeaway": "Keeping a promise says, “You matter to me.”",
-      "reference": "Matthew 5:37",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-09",
-      "title": "An Empty Chair at Breakfast",
-      "topic": "family-community",
-      "summary": "A family welcomes someone without knowing who will show up.",
-      "paragraphs": [
-        "After their aunt moved away, there was an empty chair at Binti's breakfast table. Her father suggested that once a month they invite someone who might like a meal with them. Binti wanted to invite only a friend she already knew.",
-        "They chose the woman who had just opened a small shop nearby. She brought bread shaped like birds. After breakfast she asked if Binti could help make signs with the names of the things in her shop. One sign was for birds made from bread. The following month, Binti asked the shop owner who else might like to share their breakfast."
-      ],
-      "takeaway": "Making room for someone new can change both people's days.",
-      "reference": "Romans 12:13",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-10",
-      "title": "The Fold in the Road",
-      "topic": "family-community",
-      "summary": "Families on one street find a way to help during roadworks.",
-      "paragraphs": [
-        "The workers closed a street by the church for repairs. Someone started a rumor that shops nearby were closing too. Vera's parents ran one of those shops, and that afternoon nobody came for milk. Vera could see the workers were leaving a path open for people on foot.",
-        "She asked the workers where it was safe to walk, and drew a little map. The other shop owners made copies and put them in their windows. In a few days people were coming back. When the road reopened, the shops kept one copy as a reminder that they had helped each other."
-      ],
-      "takeaway": "When a problem affects many people, share the facts and work on it together.",
-      "reference": "Ephesians 4:25",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-11",
-      "title": "The Picture with a Space",
-      "topic": "family-community",
-      "summary": "A child adds a new kind of family to the pictures on a classroom wall.",
-      "paragraphs": [
-        "The class made pictures of the people who took care of them. Some pictures showed two parents, others one parent. Jun lived with his grandmother, so he started with her. He left one side of the page empty.",
-        "His teacher asked who else he could draw. Jun thought of his aunt who called each Sunday and the neighbor who opened the gate every morning. He drew both and added his grandmother's cat at the bottom. When the pictures went up, another child put a hand up and asked if he could add the people who took turns caring for him too."
-      ],
-      "takeaway": "The people who care for us do not all have to live in the same house.",
-      "reference": "Psalm 68:5–6",
-      "kind": "original-fiction"
-    },
-    {
-      "id": "story-family-community-12",
-      "title": "The Song with Two Beginnings",
-      "topic": "family-community",
-      "summary": "Two generations find a way to sing the same song together.",
-      "paragraphs": [
-        "The older singers liked to start a church song slowly. The children had learned it faster at school. When both groups began at once, they made two different songs. A boy called Ken was too small to lead, but he was tall enough to put an idea on the music stand.",
-        "He wrote, “Let one group start. Let the other join in at the second line.” They tried it and heard something they had not been able to hear before: the soft voices behind them. The next week, two girls from the children's group gave the starting note."
-      ],
-      "takeaway": "We can keep what we love and still listen to the way other people do things.",
-      "reference": "Colossians 3:16",
-      "kind": "original-fiction"
+      "sourceUrl": "https://worldathletics.org/news/press-releases/ratified-record-kipchoge-marathon-tebogo-jamaica",
+      "sourceLabel": "World Athletics on Vienna and the ratified Berlin record"
     }
   ]
 }
