@@ -126,3 +126,17 @@
     el.textContent = String(new Date().getFullYear());
   });
 })();
+
+// Load item actions only on resource collections and individual hymn pages.
+(function () {
+  'use strict';
+  if (!document.querySelector('[data-resource-library], .lyric-heading')) return;
+  const url = new URL('resource-actions.js?v=1', document.currentScript.src).href;
+  function loadActions() {
+    const script = document.createElement('script');
+    script.src = url;
+    document.head.append(script);
+  }
+  if (document.readyState === 'complete') loadActions();
+  else document.addEventListener('DOMContentLoaded', loadActions, { once: true });
+})();
