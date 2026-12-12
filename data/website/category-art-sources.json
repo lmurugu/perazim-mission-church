@@ -1,0 +1,62 @@
+[
+  {
+    "asset": "assets/resources/hymns-worship-praise.webp",
+    "generation": "exec-5817b893-73d3-4463-865e-9b50c747a0c1.png",
+    "sha256": "23175727bc1893683886fabca191ddeb28c778c534a6db3004de0c179ebdf2d9"
+  },
+  {
+    "asset": "assets/resources/hymns-prayer-peace.webp",
+    "generation": "exec-5817b893-73d3-4463-865e-9b50c747a0c1.png",
+    "sha256": "58de2355bda6c9c9f707da7b2d2f9d95adf1d3e7c52ffff283c444fcf428fdec"
+  },
+  {
+    "asset": "assets/resources/hymns-seasons.webp",
+    "generation": "exec-5817b893-73d3-4463-865e-9b50c747a0c1.png",
+    "sha256": "ad43bba5108e99690ce51de1f4efbb6541a418d1dab86c6078e258f6a35d3582"
+  },
+  {
+    "asset": "assets/resources/hymns-grace-faith.webp",
+    "generation": "exec-5817b893-73d3-4463-865e-9b50c747a0c1.png",
+    "sha256": "848f871c764363474fcadc462cd02d53181aac640fac6b1eb95368e526ff6e73"
+  },
+  {
+    "asset": "assets/resources/riddles-people.webp",
+    "generation": "exec-71664913-5635-44a2-8e46-1160c029fa77.png",
+    "sha256": "8a2f9ad5c3bbb463e071eb50afe52944251a01501a46885dfa373992edf0a053"
+  },
+  {
+    "asset": "assets/resources/riddles-stories.webp",
+    "generation": "exec-71664913-5635-44a2-8e46-1160c029fa77.png",
+    "sha256": "f0bb303f7915921764d04404b93d4663a951416b6cf5001ed36e0a702401c50e"
+  },
+  {
+    "asset": "assets/resources/riddles-places-objects.webp",
+    "generation": "exec-71664913-5635-44a2-8e46-1160c029fa77.png",
+    "sha256": "1f7fd71a442426c14694df870a343ee16504c9a24efaf12bd638ac559898db4b"
+  },
+  {
+    "asset": "assets/resources/riddles-teachings.webp",
+    "generation": "exec-71664913-5635-44a2-8e46-1160c029fa77.png",
+    "sha256": "83f5482d12677dbca9697d02286a9ff67f46522a42ec0caeb64dc3a9014e504a"
+  },
+  {
+    "asset": "assets/resources/jokes-church-life.webp",
+    "generation": "exec-6330db0f-24cb-4646-9814-703f65c424f0.png",
+    "sha256": "13a9f86e7dc1f1fe3f3bc6aff9dc323706564c0728ea12b2766da536b4f5a492"
+  },
+  {
+    "asset": "assets/resources/jokes-bible-wordplay.webp",
+    "generation": "exec-6330db0f-24cb-4646-9814-703f65c424f0.png",
+    "sha256": "d10f8f9db08180fbe9ef9078e1688afffea97f356ff5689c5fa04c2050c7618f"
+  },
+  {
+    "asset": "assets/resources/jokes-family-classroom.webp",
+    "generation": "exec-6330db0f-24cb-4646-9814-703f65c424f0.png",
+    "sha256": "f57c78a7b30c59ace32a774b678bc457803557caf852666c0fd691c463102d97"
+  },
+  {
+    "asset": "assets/resources/jokes-music-worship.webp",
+    "generation": "exec-6330db0f-24cb-4646-9814-703f65c424f0.png",
+    "sha256": "fee3541c67c936ee5243e31409f5d6b7cc690e1a485ffb9895ba0ff7d3146cf9"
+  }
+]

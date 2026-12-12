@@ -1,0 +1,704 @@
+{
+  "jokes": [
+    {
+      "id": "joke_perazim_001",
+      "topic": "church-life",
+      "text": "The church calendar marked Saturday as a working bee.",
+      "punchline": "By noon, the only thing buzzing was the group chat asking who had the spanners.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_002",
+      "topic": "church-life",
+      "text": "An usher put RESERVED signs on all the seats nobody ever chooses.",
+      "punchline": "For the first time, the front row looked like the most exclusive part of church.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_003",
+      "topic": "church-life",
+      "text": "A committee formed to shorten church announcements.",
+      "punchline": "Its first announcement was the names of everyone on the committee.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_004",
+      "topic": "church-life",
+      "text": "Our new church clock can run for a whole year on one battery.",
+      "punchline": "It won't hear the end of it from the old clock. That one has been stuck on five minutes to go for three years.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_005",
+      "topic": "church-life",
+      "text": "The grounds team planted herbs next to the church path with little labels.",
+      "punchline": "On Sunday the usher pointed down and said, “This is not quite what we meant by a single file of thyme.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_006",
+      "topic": "church-life",
+      "text": "For the potluck I was put down for a side.",
+      "punchline": "I picked the side closest to the chapati.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_007",
+      "topic": "church-life",
+      "text": "We tried a self-service welcome table. The sign said, “Make a name badge.”",
+      "punchline": "One visitor wrote “New Here.” For six months we called him “Mr. Here.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_008",
+      "topic": "church-life",
+      "text": "I volunteered to collect the hymn books after service.",
+      "punchline": "I didn't realize the job included a small claims court for who was still using page 273.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_009",
+      "topic": "church-life",
+      "text": "The person in charge of refreshments asked what our youth group needed for the retreat.",
+      "punchline": "We wrote “quiet time” and then drew an arrow to the kettle.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_010",
+      "topic": "church-life",
+      "text": "We started letting people reserve a cup at fellowship by leaving a teaspoon in it.",
+      "punchline": "It's the first church project that has stayed within its stirring committee.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_011",
+      "topic": "church-life",
+      "text": "We met first thing to plan a service for early risers.",
+      "punchline": "Everyone contributed, except the early risers. They had already met and gone home.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_012",
+      "topic": "church-life",
+      "text": "They asked the church photographer to capture an honest picture of hospitality.",
+      "punchline": "It's now a close-up of four hands trying to give the last mandazi to one another.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_013",
+      "topic": "church-life",
+      "text": "I had to write a reminder for volunteers whose jobs were upstairs.",
+      "punchline": "The heading said, “A higher calling, with handrails.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_014",
+      "topic": "church-life",
+      "text": "The sound team asked for a little space around the equipment.",
+      "punchline": "The builders gave them a cupboard and called it surround sound.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_015",
+      "topic": "church-life",
+      "text": "Our bulletin said, “Anyone with a missing item, see the usher.”",
+      "punchline": "The usher said he'd check as soon as someone brought him his glasses.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_016",
+      "topic": "church-life",
+      "text": "We started a garden at church. Everyone volunteered for different jobs.",
+      "punchline": "The committee voted unanimously to water it, but the rain declined to join the committee.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_017",
+      "topic": "bible-wordplay",
+      "text": "If Luke and Acts were letters sent together, what would you put on the second envelope?",
+      "punchline": "“To Theophilus. Yes, you again.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_018",
+      "topic": "bible-wordplay",
+      "text": "What note would Nehemiah leave on a brick he'd laid the day before?",
+      "punchline": "“Don't worry. I've got your back, as soon as they bring the next row.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_019",
+      "topic": "bible-wordplay",
+      "text": "What would the keeper of the Jordan river crossing put on his timesheet after Joshua passed?",
+      "punchline": "“No ferry service today. Customers found their own dry route.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_020",
+      "topic": "bible-wordplay",
+      "text": "What title would you give Martha's cookbook for very busy hosts?",
+      "punchline": "“Everything Ready Except the Host.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_021",
+      "topic": "bible-wordplay",
+      "text": "What does a bookmark say when you leave it in Romans for a month?",
+      "punchline": "“I thought we'd moved in. Should I put my name on the mailbox?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_022",
+      "topic": "bible-wordplay",
+      "text": "What question did the librarian ask the volunteer shelving Numbers between Psalms and Proverbs?",
+      "punchline": "“Alphabetical, numerical, or just wherever they'll fit?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_023",
+      "topic": "bible-wordplay",
+      "text": "If ancient Nineveh had a neighborhood calendar, what would it say after Jonah arrived?",
+      "punchline": "“Change of plans. Bring sackcloth, not snacks.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_024",
+      "topic": "bible-wordplay",
+      "text": "After Joshua's men circled Jericho for days, what would their step counter have said?",
+      "punchline": "“Would you like to save this route as a favorite?” “Not likely.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_025",
+      "topic": "bible-wordplay",
+      "text": "Why might the boy with the loaves and fish hesitate to claim all the leftovers as his?",
+      "punchline": "He would need a sandwich box for each of the twelve baskets.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_026",
+      "topic": "bible-wordplay",
+      "text": "What would the potter in Jeremiah put on a mug that went back onto the wheel?",
+      "punchline": "“Formerly a vase. Taking a new direction.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_027",
+      "topic": "bible-wordplay",
+      "text": "What would Gideon's pitcher put on its résumé?",
+      "punchline": "“Works well under pressure. Surprisingly good at shedding light.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_028",
+      "topic": "bible-wordplay",
+      "text": "What could Ruth have put in the comments on a very old grain-delivery form?",
+      "punchline": "“Left it at the door for Naomi. Recipient insists I come in and eat.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_029",
+      "topic": "bible-wordplay",
+      "text": "How did the study group know they'd really spent a long time in Hebrews?",
+      "punchline": "Someone put the Sunday school receipt in the page as a bookmark. When they found it again, the ink had become a Dead Sea Scroll.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_030",
+      "topic": "bible-wordplay",
+      "text": "What would a courier charge for delivering Paul's letters in the rain?",
+      "punchline": "Same rate as usual, but he'd insist on a dry run with just the envelope first.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_031",
+      "topic": "bible-wordplay",
+      "text": "What warning should a seller put on a lamp modeled after the one in the parable of the ten bridesmaids?",
+      "punchline": "“Batteries not included. Neither is oil. Please learn from our source material.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_032",
+      "topic": "bible-wordplay",
+      "text": "What question did the teacher ask when Psalm 119 was printed on a single sheet of paper?",
+      "punchline": "“Is that the lesson, or the eye exam?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_033",
+      "topic": "family-classroom",
+      "text": "“Why did you draw the Good Samaritan with a helmet?” asked the teacher.",
+      "punchline": "“Where I live,” the girl said, “if somebody helps you get home, they usually arrive on a boda boda.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_034",
+      "topic": "family-classroom",
+      "text": "The Sunday school teacher asked for an everyday example of patience.",
+      "punchline": "A boy asked, “Can I answer after the bread comes out of the oven, so I can offer proof?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_035",
+      "topic": "family-classroom",
+      "text": "The class was asked to return next week ready to act out the Parable of the Sower.",
+      "punchline": "One child brought seeds. Another brought soil. The third brought a note from a bird, apologizing in advance.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_036",
+      "topic": "family-classroom",
+      "text": "I told my nephew that helping quietly can be a gift.",
+      "punchline": "He whispered all the way through moving the chairs, then asked if the chair legs had to pass the lesson too.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_037",
+      "topic": "family-classroom",
+      "text": "The memory verse team practiced with missing words.",
+      "punchline": "The littlest reader said, “I know the one that's missing. It's the one you all shout at me.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_038",
+      "topic": "family-classroom",
+      "text": "The teacher wanted a word for somebody who always does what they say.",
+      "punchline": "A child suggested, “My auntie. When she says she'll turn the car around, she is not making a metaphor.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_039",
+      "topic": "family-classroom",
+      "text": "Our class made paper boats for the story of the storm.",
+      "punchline": "By cleanup all the boys insisted theirs were evidence of a second miracle: surviving the art cupboard.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_040",
+      "topic": "family-classroom",
+      "text": "The Sunday school class put on a puppet show about kindness.",
+      "punchline": "The puppets shared everything, including one arm that had to wave for three different characters.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_041",
+      "topic": "family-classroom",
+      "text": "We set up a box asking children to write what they were thankful for.",
+      "punchline": "One slip said, “That you said ‘one thing’ and not ‘one page.’”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_042",
+      "topic": "family-classroom",
+      "text": "I explained that a food drive needs stuff with a long shelf life.",
+      "punchline": "My daughter brought the biscuits in the top cupboard. “Nobody short has eaten them,” she said.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_043",
+      "topic": "family-classroom",
+      "text": "The class was asked to make a bookmark that made the Bible easier to get back to.",
+      "punchline": "One boy glued his dad's car keys to his. “We definitely have to come back,” he said.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_044",
+      "topic": "family-classroom",
+      "text": "We asked the children to come forward for the closing song, but to walk, not run.",
+      "punchline": "They arrived in slow motion, with one child quietly providing dramatic music.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_045",
+      "topic": "family-classroom",
+      "text": "Our family agreed to turn off all screens for Sunday lunch.",
+      "punchline": "My nephew moved his reflection out of the serving spoon, just to be safe.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_046",
+      "topic": "family-classroom",
+      "text": "What happened when the kid in charge of a class's “be still” poster ran out of letters?",
+      "punchline": "He left the last word blank. “It's working already,” he said.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_047",
+      "topic": "family-classroom",
+      "text": "Dad said to bring something small to share at church.",
+      "punchline": "My son brought the smallest grape he could find and asked for the knife.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_048",
+      "topic": "family-classroom",
+      "text": "Our kids made a Proverbs-themed paper chain. Everyone wrote a piece of advice.",
+      "punchline": "One link said, “Never write on the link you already glued.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_049",
+      "topic": "music-worship",
+      "text": "We asked the drummer to play a little softer so we could hear the room.",
+      "punchline": "At last we discovered the room was singing a different verse.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_050",
+      "topic": "music-worship",
+      "text": "The projectionist asked the choir to sign off on the slides.",
+      "punchline": "They all agreed, but the alto wanted to know if she could sign them a third below.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_051",
+      "topic": "music-worship",
+      "text": "The choir director told us to take one collective breath.",
+      "punchline": "The front row took it so seriously the back row asked if there would be any left.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_052",
+      "topic": "music-worship",
+      "text": "I brought a music stand with a loose screw to rehearsal.",
+      "punchline": "Every time I got to a high note, the song sheet lowered its expectations.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_053",
+      "topic": "music-worship",
+      "text": "The pianist apologized for overlooking the choir's extra repeat.",
+      "punchline": "“I did hear you,” she said. “I just trusted you to find your own way home.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_054",
+      "topic": "music-worship",
+      "text": "On paper, the choir and congregation were singing one hymn.",
+      "punchline": "In practice, the congregation was already on verse four and kindly singing harmony to our verse three.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_055",
+      "topic": "music-worship",
+      "text": "What did the bass singer write on his water bottle?",
+      "punchline": "“Not for mixing. Already the lowest dilution.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_056",
+      "topic": "music-worship",
+      "text": "The keyboardist offered to play something quiet during the announcements.",
+      "punchline": "The announcer said, “Don't tempt the congregation to applaud every time I pause.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_057",
+      "topic": "music-worship",
+      "text": "The choir got foldable chairs for outdoor practice.",
+      "punchline": "We planned to improve our dynamics. The chairs added their own percussion every time we sat down.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_058",
+      "topic": "music-worship",
+      "text": "Who brought a ruler to the rehearsal?",
+      "punchline": "The person who decided “just a small change to the arrangement” needed measuring.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_059",
+      "topic": "music-worship",
+      "text": "The choir director told me not to race the other singers.",
+      "punchline": "I said I was only catching up with the hand signals I'd missed earlier.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_060",
+      "topic": "music-worship",
+      "text": "During sound check, one microphone said absolutely nothing.",
+      "punchline": "The sound operator taped a note to it: “Best listener on the worship team.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_061",
+      "topic": "music-worship",
+      "text": "There was a big gap in the front of the choir.",
+      "punchline": "The director called it a rest and asked the back row not to sing through it.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_062",
+      "topic": "music-worship",
+      "text": "The worship team made a promise not to change key at the last minute.",
+      "punchline": "They kept it. Nobody said anything about the last second.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_063",
+      "topic": "music-worship",
+      "text": "At rehearsal someone asked whether we should sing in unison.",
+      "punchline": "“We should,” said the choir director. “But first let's all say yes at the same time.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_064",
+      "topic": "music-worship",
+      "text": "We practiced outdoors until the birds joined our choir.",
+      "punchline": "The director called them guest singers. They treated the whole piece as a solo.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_065",
+      "topic": "family-classroom",
+      "text": "Mum asked the family to name somebody we could serve this week.",
+      "punchline": "My son said, “I nominated the neighbor. Also I've seen his biscuits, so I'm available every day.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_066",
+      "topic": "family-classroom",
+      "text": "I told my niece that we were reading about a mustard seed and asked what comes after planting.",
+      "punchline": "She said, “Putting the pot far away from the dog. Our last science project still owes me an apology.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_067",
+      "topic": "family-classroom",
+      "text": "During family devotions we picked one person to pray for by name.",
+      "punchline": "My daughter prayed for the person who invented erasers, then handed me a spelling test as background information.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_068",
+      "topic": "family-classroom",
+      "text": "For Christmas, my nephew played a camel in the nativity.",
+      "punchline": "His contract covered walking slowly, staring at strangers, and being paid in carrots before the interval.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_069",
+      "topic": "family-classroom",
+      "text": "My daughter measured a cubit using her elbow and hand for an ark activity.",
+      "punchline": "The lesson then had three scales: her cubit, mine, and the enormous one she got by asking Grandpa to stretch.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_070",
+      "topic": "family-classroom",
+      "text": "The children were told that Palm Sunday doesn't mean everyone has to carry a whole tree.",
+      "punchline": "One boy said, “Then my mum would like her houseplant back.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_071",
+      "topic": "family-classroom",
+      "text": "My little cousin asked if the family could read a shorter Psalm at bedtime.",
+      "punchline": "His dad picked Psalm 117. His mum said, “And there goes your most sophisticated plan to stay up late.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_072",
+      "topic": "family-classroom",
+      "text": "The Bible club planned a nature walk about the lilies of the field.",
+      "punchline": "After five minutes the children had spotted three motorbikes, a lost shoe, and one small flower desperately trying to stay relevant.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_073",
+      "topic": "family-classroom",
+      "text": "When I told my son hospitality starts at home, he ran straight into the kitchen.",
+      "punchline": "He returned with two biscuits: one for me, one “to make sure yours is properly welcomed.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_074",
+      "topic": "family-classroom",
+      "text": "We asked the children to sort the food pantry donations by category.",
+      "punchline": "They made one special pile marked “Good peanut butter” and another marked “We're sure this one means well.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_075",
+      "topic": "family-classroom",
+      "text": "Our family put Bible reading on a shared calendar.",
+      "punchline": "The child with the most enthusiasm asked whether “12 chapters” counted as a recurring meeting with snacks.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_076",
+      "topic": "family-classroom",
+      "text": "The Sunday school class was going to paint a sunrise for Easter morning.",
+      "punchline": "Our youngest painted the lamp above the kitchen sink. “In our house the first person up turns this on,” she said.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_077",
+      "topic": "family-classroom",
+      "text": "We wrote thank-you notes to the people who do jobs nobody notices.",
+      "punchline": "One child asked, “Can I start with whoever empties my pockets before the washing machine gets there?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_078",
+      "topic": "family-classroom",
+      "text": "I asked the family whether anyone had a prayer request for school tomorrow.",
+      "punchline": "My son said, “The other two in my group project. They still have time to discover we are a group.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_079",
+      "topic": "family-classroom",
+      "text": "Mum suggested the children give somebody a compliment over Sunday lunch.",
+      "punchline": "My nephew said, “This is the best cabbage we have ever agreed to eat.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_080",
+      "topic": "family-classroom",
+      "text": "The children's teacher said a memory verse would sound better slowly and clearly.",
+      "punchline": "One boy offered to read it on Wednesday, a syllable at a time.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_081",
+      "topic": "bible-wordplay",
+      "text": "What would Philip's travel app report between the desert road and Azotus?",
+      "punchline": "“We couldn't record that last leg. Will you still rate the trip?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_082",
+      "topic": "bible-wordplay",
+      "text": "How could you tell a dictionary editor had been working through the book of Acts?",
+      "punchline": "He changed “fast” from an adverb to a lunch-hour appointment.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_083",
+      "topic": "bible-wordplay",
+      "text": "What would the soil by the edge of the path say to the sower?",
+      "punchline": "“Before you spend any more on seed, ask the birds who owns this franchise.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_084",
+      "topic": "bible-wordplay",
+      "text": "If the woman in Luke's parable had used a noisy vacuum while searching for a coin, what would she have heard?",
+      "punchline": "One small clink followed by the longest five minutes anybody ever spent looking for a vacuum bag.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_085",
+      "topic": "bible-wordplay",
+      "text": "How would a sleep tracker describe Jacob's night at Bethel?",
+      "punchline": "“Pillow comfort: one star. Dreams: unexpected traffic in both directions.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_086",
+      "topic": "bible-wordplay",
+      "text": "What would a printer call the old church's Bible reading schedule?",
+      "punchline": "“A long run, but not one of those jobs you can do in reverse order.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_087",
+      "topic": "bible-wordplay",
+      "text": "What might the person who made the tablet for Zechariah have said when Zechariah started talking again?",
+      "punchline": "“We were about to offer you the annual plan.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_088",
+      "topic": "bible-wordplay",
+      "text": "If Joseph had been an accountant, what would he have put on the cover of Egypt's grain ledger?",
+      "punchline": "“Seven good years are not an excuse to stop opening the spreadsheet.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_089",
+      "topic": "bible-wordplay",
+      "text": "How might a receipt from Lydia's store have ended?",
+      "punchline": "“Returns are welcome. So are travelers. Please distinguish the two when you knock.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_090",
+      "topic": "bible-wordplay",
+      "text": "What did the navigator say after finally reaching the Last Supper in a Bible table of contents?",
+      "punchline": "“Turn right after the genealogy. You have passed it three times.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_091",
+      "topic": "bible-wordplay",
+      "text": "What would a sports commentator say at the scene of Paul's shipwreck?",
+      "punchline": "“All aboard are safe, and the plank has had a surprisingly good showing.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_092",
+      "topic": "bible-wordplay",
+      "text": "Our Bible study recorder labeled the Day of Pentecost audio “several languages.”",
+      "punchline": "The transcription app labeled it “one speaker, several disagreements.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_093",
+      "topic": "bible-wordplay",
+      "text": "What would the servant carrying the best robe in the parable write on his shift report?",
+      "punchline": "“Customer arrived without an appointment. Family waived the deposit.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_094",
+      "topic": "bible-wordplay",
+      "text": "During a spelling game I said “Micah” had five letters and my team challenged me.",
+      "punchline": "They were thinking of the prophet's chapters. We needed a second round called “What Are We Counting?”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_095",
+      "topic": "bible-wordplay",
+      "text": "How do you file a complaint with the owner in the parable of the vineyard?",
+      "punchline": "First check the time. The person next to you in the queue might have just clocked in.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_096",
+      "topic": "bible-wordplay",
+      "text": "What's the danger of reading the last book of the Bible and assembling shelves at the same time?",
+      "punchline": "You could lose count of the seals and put the hinges on the wrong side.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_097",
+      "topic": "music-worship",
+      "text": "The choir sent us sheet music with a note saying, “Page two repeats.”",
+      "punchline": "It was a very efficient way to admit they'd attached page two twice.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_098",
+      "topic": "music-worship",
+      "text": "The rehearsal met next to the church kitchen for the first time.",
+      "punchline": "We sang in time until the cook called “two more minutes” and the drummer took it as a tempo.",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_099",
+      "topic": "church-life",
+      "text": "The man handing out lanyards asked me whether I was on the welcome team or the setup team.",
+      "punchline": "I carried a stack of chairs in one hand and three guests' coats in the other. He handed me one that said “Probably.”",
+      "rights": "perazim-original"
+    },
+    {
+      "id": "joke_perazim_100",
+      "topic": "church-life",
+      "text": "Prayer breakfast moved to a room with automatic lights.",
+      "punchline": "Halfway through the silent prayer an usher became the first person to volunteer for an interpretive dance.",
+      "rights": "perazim-original"
+    }
+  ]
+}

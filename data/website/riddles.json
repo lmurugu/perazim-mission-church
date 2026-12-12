@@ -1,0 +1,904 @@
+{
+  "riddles": [
+    {
+      "id": "riddle_perazim_001",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "My brothers put me in a pit, but years later they bowed to me in the land that bought me. Who am I?",
+      "answer": "Joseph",
+      "explanation": "Joseph was sold and taken to Egypt, where his brothers later came to buy grain.",
+      "reference": "Genesis 37:23–28; Genesis 42:6"
+    },
+    {
+      "id": "riddle_perazim_002",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "I went to gather grain behind strangers and came home carrying an unexpected measure of kindness. Who am I?",
+      "answer": "Ruth",
+      "explanation": "Ruth gleaned in Boaz's field and took grain back to Naomi.",
+      "reference": "Ruth 2:1–18"
+    },
+    {
+      "id": "riddle_perazim_003",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "I kept watch when my little brother was hidden by the river, then offered to fetch the very woman who had put him there. Who am I?",
+      "answer": "Moses’ sister",
+      "explanation": "The baby's sister offered to find a nurse; she brought his own mother.",
+      "reference": "Exodus 2:3–9"
+    },
+    {
+      "id": "riddle_perazim_004",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "My first victory over a giant began when I left behind armor that did not fit my way of fighting. Who am I?",
+      "answer": "David",
+      "explanation": "David removed Saul's armor and went out with his sling.",
+      "reference": "1 Samuel 17:38–50"
+    },
+    {
+      "id": "riddle_perazim_005",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "I made a bargain from a roof, and the line at my window became the signal for my family's safety. Who am I?",
+      "answer": "Rahab",
+      "explanation": "Rahab hid the spies and tied a scarlet cord at the window.",
+      "reference": "Joshua 2:6–21; Joshua 6:22–25"
+    },
+    {
+      "id": "riddle_perazim_006",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "One turned-up sound in the night sent me to the wrong room three times before I knew who wanted me. Who am I?",
+      "answer": "Samuel",
+      "explanation": "Samuel mistook God's voice for Eli's until Eli told him how to answer.",
+      "reference": "1 Samuel 3:3–10"
+    },
+    {
+      "id": "riddle_perazim_007",
+      "topic": "people",
+      "difficulty": "hard",
+      "question": "At home I carried a cup. Far from that court I had an entire city's walls on my mind. Who am I?",
+      "answer": "Nehemiah",
+      "explanation": "Nehemiah served as cupbearer and asked the king to let him rebuild Jerusalem.",
+      "reference": "Nehemiah 1:3–4,11; Nehemiah 2:1–8"
+    },
+    {
+      "id": "riddle_perazim_008",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "I asked for a tablet; after I wrote one name on it, my own voice returned. Who am I?",
+      "answer": "Zechariah, father of John",
+      "explanation": "He wrote that the child was to be named John and immediately regained his speech.",
+      "reference": "Luke 1:59–64"
+    },
+    {
+      "id": "riddle_perazim_009",
+      "topic": "people",
+      "difficulty": "hard",
+      "question": "My sewing work spoke for me when I could not; then the man called to my room asked me to get up. Who am I?",
+      "answer": "Tabitha (Dorcas)",
+      "explanation": "The widows showed Peter the clothing she had made, and she was restored to life.",
+      "reference": "Acts 9:36–41"
+    },
+    {
+      "id": "riddle_perazim_010",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "I sold purple goods, but it was my open home that welcomed the travelers who brought the gospel. Who am I?",
+      "answer": "Lydia",
+      "explanation": "Lydia heard Paul by the river and offered the travelers a place to stay.",
+      "reference": "Acts 16:13–15,40"
+    },
+    {
+      "id": "riddle_perazim_011",
+      "topic": "people",
+      "difficulty": "hard",
+      "question": "I spoke up for the prophet and used old cloth to make his rescue from the mud gentler. Who am I?",
+      "answer": "Ebed-melech",
+      "explanation": "He persuaded the king to let him rescue Jeremiah and lowered cloth to protect him from the ropes.",
+      "reference": "Jeremiah 38:7–13"
+    },
+    {
+      "id": "riddle_perazim_012",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "After seeing the child I had been waiting for, I said I could depart in peace. Who am I?",
+      "answer": "Simeon",
+      "explanation": "Simeon took Jesus in his arms and blessed God.",
+      "reference": "Luke 2:25–32"
+    },
+    {
+      "id": "riddle_perazim_013",
+      "topic": "people",
+      "difficulty": "hard",
+      "question": "I rode with a scroll open, but I needed a traveler to show me whom the prophet meant. Who am I?",
+      "answer": "The Ethiopian official",
+      "explanation": "Philip explained the Isaiah passage the official was reading before baptizing him.",
+      "reference": "Acts 8:26–39"
+    },
+    {
+      "id": "riddle_perazim_014",
+      "topic": "people",
+      "difficulty": "medium",
+      "question": "My wife and I welcomed a gifted speaker and quietly filled in what he was missing. Who am I?",
+      "answer": "Aquila",
+      "explanation": "Aquila and Priscilla took Apollos aside to explain the way of God more accurately.",
+      "reference": "Acts 18:24–26"
+    },
+    {
+      "id": "riddle_perazim_015",
+      "topic": "people",
+      "difficulty": "hard",
+      "question": "I heard a familiar voice, ran to share the news, and left its owner out in the street. Who am I?",
+      "answer": "Rhoda",
+      "explanation": "Rhoda recognized Peter's voice and forgot to open the gate in her joy.",
+      "reference": "Acts 12:12–16"
+    },
+    {
+      "id": "riddle_perazim_016",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "Visitors came from the east looking for a king, but they found the child in my town rather than at a palace. What town am I?",
+      "answer": "Bethlehem",
+      "explanation": "The visitors were directed to Bethlehem and entered the house where Jesus was.",
+      "reference": "Matthew 2:1–11"
+    },
+    {
+      "id": "riddle_perazim_017",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "An encounter on my approach turned a persecutor blind, and a disciple inside me later found him on Straight Street. What city am I?",
+      "answer": "Damascus",
+      "explanation": "Saul met Jesus on the road to Damascus, and Ananias found him in the city.",
+      "reference": "Acts 9:3–19"
+    },
+    {
+      "id": "riddle_perazim_018",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "A pair of travelers thought I was their evening stop, yet they left again when they recognized their guest over bread. What village am I?",
+      "answer": "Emmaus",
+      "explanation": "The disciples recognized Jesus as he broke the bread and returned to Jerusalem.",
+      "reference": "Luke 24:13–35"
+    },
+    {
+      "id": "riddle_perazim_019",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "My gate was not opened by ordinary siegecraft: people circled and trumpets sounded before my wall fell. What city am I?",
+      "answer": "Jericho",
+      "explanation": "Israel marched around Jericho, and its wall fell after the trumpet blast and shout.",
+      "reference": "Joshua 6:12–21"
+    },
+    {
+      "id": "riddle_perazim_020",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "My wedding had a shortage; the servants knew where the best drink had come from even when the host did not. What place am I?",
+      "answer": "Cana of Galilee",
+      "explanation": "Jesus made wine from water at a wedding in Cana.",
+      "reference": "John 2:1–11"
+    },
+    {
+      "id": "riddle_perazim_021",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "A spare room for a prophet left me with a table, a chair, a lamp, and a story of a restored child. What town am I?",
+      "answer": "Shunem",
+      "explanation": "A woman in Shunem hosted Elisha; her son was later restored to life.",
+      "reference": "2 Kings 4:8–17,32–37"
+    },
+    {
+      "id": "riddle_perazim_022",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "I was a destination for sailors in distress, and the castaway who landed here shook a viper into a fire. What island am I?",
+      "answer": "Malta (Melita)",
+      "explanation": "After the shipwreck Paul was bitten by a viper on Malta but suffered no injury.",
+      "reference": "Acts 28:1–6"
+    },
+    {
+      "id": "riddle_perazim_023",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "My messenger heard thunderous voices and saw visions while separated from his readers on an island. Where was he?",
+      "answer": "Patmos",
+      "explanation": "John identifies Patmos as the island where he received the vision.",
+      "reference": "Revelation 1:9–16"
+    },
+    {
+      "id": "riddle_perazim_024",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "The man sent to warn me boarded a ship going the other way, but later I heard his warning and turned from violence. What city am I?",
+      "answer": "Nineveh",
+      "explanation": "Jonah eventually preached in Nineveh, and its people repented.",
+      "reference": "Jonah 1:1–3; Jonah 3:1–10"
+    },
+    {
+      "id": "riddle_perazim_025",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "I was the brook that dried up after birds had been supplying a prophet breakfast and supper. What brook am I?",
+      "answer": "Cherith (Kerith)",
+      "explanation": "Ravens brought Elijah food while he stayed by the brook Cherith.",
+      "reference": "1 Kings 17:2–7"
+    },
+    {
+      "id": "riddle_perazim_026",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "For six mornings there was no keeping me overnight; beside the Sabbath I could stay without spoiling. What am I?",
+      "answer": "Manna",
+      "explanation": "The Israelites gathered manna with a special double portion before the Sabbath.",
+      "reference": "Exodus 16:13–26"
+    },
+    {
+      "id": "riddle_perazim_027",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I fit in a hand on the ground, but a shepherd threw me into the story of a kingdom. What am I?",
+      "answer": "The stone David used against Goliath",
+      "explanation": "David used one of the smooth stones he had gathered.",
+      "reference": "1 Samuel 17:40,48–50"
+    },
+    {
+      "id": "riddle_perazim_028",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "In one man's tent of meeting I had no roots, yet by morning I carried blossoms and almonds. What am I?",
+      "answer": "Aaron's rod",
+      "explanation": "Aaron's staff budded and produced almonds as a sign.",
+      "reference": "Numbers 17:7–10"
+    },
+    {
+      "id": "riddle_perazim_029",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I was placed high enough for the bitten to see, but I had never had a drop of venom. What am I?",
+      "answer": "The bronze serpent",
+      "explanation": "Moses set a bronze serpent on a pole for those bitten to look at.",
+      "reference": "Numbers 21:6–9"
+    },
+    {
+      "id": "riddle_perazim_030",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I rose from the sea no larger than a hand when a servant looked for the seventh time, yet I became the first sign of a downpour. What am I?",
+      "answer": "The little cloud Elijah's servant saw",
+      "explanation": "The servant saw a hand-sized cloud rising from the sea before the rain came.",
+      "reference": "1 Kings 18:42–45"
+    },
+    {
+      "id": "riddle_perazim_031",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "No mint put a coin here, yet someone was told to look inside me to pay a tax. What am I?",
+      "answer": "The fish's mouth",
+      "explanation": "Jesus directed Peter to find a coin in the mouth of the first fish he caught.",
+      "reference": "Matthew 17:24–27"
+    },
+    {
+      "id": "riddle_perazim_032",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "My measure was small in the widow's kitchen, but she could pour from me long after the expected last meal. What am I?",
+      "answer": "The widow's jar of oil at Zarephath",
+      "explanation": "The widow's flour and oil did not run out during the famine.",
+      "reference": "1 Kings 17:8–16"
+    },
+    {
+      "id": "riddle_perazim_033",
+      "topic": "places-objects",
+      "difficulty": "hard",
+      "question": "I went down by accident, yet when the prophet acted I rose though made of iron. What am I?",
+      "answer": "A borrowed axe head",
+      "explanation": "Elisha caused the lost iron axe head to float.",
+      "reference": "2 Kings 6:4–7"
+    },
+    {
+      "id": "riddle_perazim_034",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I was broken instead of rung, and the light I had been hiding helped startle an entire camp. What am I?",
+      "answer": "One of Gideon's pitchers",
+      "explanation": "Gideon's men broke their pitchers to reveal the torches.",
+      "reference": "Judges 7:16–22"
+    },
+    {
+      "id": "riddle_perazim_035",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I was not worth a fortune at the market, but Jesus said my giver had given more than the wealthy. What am I?",
+      "answer": "The poor widow's two small coins",
+      "explanation": "The widow gave everything she had to live on.",
+      "reference": "Mark 12:41–44"
+    },
+    {
+      "id": "riddle_perazim_036",
+      "topic": "stories",
+      "difficulty": "easy",
+      "question": "I began after an alarmed crowd saw water ahead. By the time they crossed, no boat had been built. What happened?",
+      "answer": "Israel crossed the sea on dry ground",
+      "explanation": "The Lord parted the waters and Israel crossed on dry ground.",
+      "reference": "Exodus 14:10–22"
+    },
+    {
+      "id": "riddle_perazim_037",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "A house was so crowded that a stretcher entered without passing through its door. What happened next?",
+      "answer": "Jesus healed a man lowered through the roof",
+      "explanation": "Jesus forgave and healed the man whose friends lowered him through the roof.",
+      "reference": "Mark 2:1–12"
+    },
+    {
+      "id": "riddle_perazim_038",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "A boat carried experienced workers who had caught nothing. One more lowering of the nets brought the neighbors over to help. What happened?",
+      "answer": "Jesus gave Simon and his companions a great catch",
+      "explanation": "Their nets filled with fish after they obeyed Jesus.",
+      "reference": "Luke 5:1–11"
+    },
+    {
+      "id": "riddle_perazim_039",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "I was on the shore after meeting Jesus, and my old disability was no excuse not to tell the people at home. Who was I?",
+      "answer": "The man healed from demonic possession across the lake",
+      "explanation": "Jesus sent the restored man home to tell what the Lord had done for him.",
+      "reference": "Mark 5:1–20"
+    },
+    {
+      "id": "riddle_perazim_040",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "One voice called from outside a stone door, and someone wrapped for burial walked back into company. What happened?",
+      "answer": "Jesus raised Lazarus",
+      "explanation": "Jesus called Lazarus out of the tomb.",
+      "reference": "John 11:38–44"
+    },
+    {
+      "id": "riddle_perazim_041",
+      "topic": "stories",
+      "difficulty": "hard",
+      "question": "Our road was the middle of a river, and the last feet back on dry land released the water again. What happened?",
+      "answer": "Israel crossed the Jordan",
+      "explanation": "The priests stood in the riverbed with the ark, and the river resumed once they came out.",
+      "reference": "Joshua 3:14–17; Joshua 4:15–18"
+    },
+    {
+      "id": "riddle_perazim_042",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "The jailer saw open doors and expected an empty building, but heard a prisoner telling him not to harm himself. What happened?",
+      "answer": "An earthquake opened the prison doors in Philippi",
+      "explanation": "The doors opened and chains were loosened, but Paul and the prisoners remained.",
+      "reference": "Acts 16:25–34"
+    },
+    {
+      "id": "riddle_perazim_043",
+      "topic": "stories",
+      "difficulty": "hard",
+      "question": "Seven trips beneath the surface did what a general's entourage could not buy. What happened?",
+      "answer": "Naaman was healed after washing in the Jordan",
+      "explanation": "Naaman obeyed the instruction to wash seven times and his skin was restored.",
+      "reference": "2 Kings 5:9–14"
+    },
+    {
+      "id": "riddle_perazim_044",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "We all continued on our way after hearing the instruction. One of us turned back, not because the healing failed but because it worked. Who were we?",
+      "answer": "The ten men with leprosy Jesus healed",
+      "explanation": "Only one of the ten returned to thank Jesus.",
+      "reference": "Luke 17:11–19"
+    },
+    {
+      "id": "riddle_perazim_045",
+      "topic": "stories",
+      "difficulty": "hard",
+      "question": "I left the house carried toward a burial but was handed back to my mother alive. Which scene is this?",
+      "answer": "Jesus raised the widow's son at Nain",
+      "explanation": "Jesus stopped the funeral procession and restored the woman's only son.",
+      "reference": "Luke 7:11–17"
+    },
+    {
+      "id": "riddle_perazim_046",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "I had ninety-nine reasons to stay where I was and one reason to search the wilderness. Who am I?",
+      "answer": "The shepherd in the parable of the lost sheep",
+      "explanation": "The shepherd seeks the one lost sheep and rejoices when it is found.",
+      "reference": "Luke 15:3–7"
+    },
+    {
+      "id": "riddle_perazim_047",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "Two travelers did not stop for me; the one who treated my wounds had every reason to be treated as the outsider. Which story is this?",
+      "answer": "The Good Samaritan",
+      "explanation": "The Samaritan took care of the injured traveler and paid for his lodging.",
+      "reference": "Luke 10:25–37"
+    },
+    {
+      "id": "riddle_perazim_048",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "I was too small to make a promising beginning, yet grown birds had room in the branches. What am I?",
+      "answer": "The mustard seed",
+      "explanation": "Jesus compared the Kingdom of Heaven to a tiny seed growing into a large plant.",
+      "reference": "Matthew 13:31–32"
+    },
+    {
+      "id": "riddle_perazim_049",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "My father did not run to meet me after a good report; he ran to meet me after I came back with nothing. Who am I?",
+      "answer": "The younger son in the parable of the lost son",
+      "explanation": "After the son wasted his inheritance, his father welcomed him home.",
+      "reference": "Luke 15:11–24"
+    },
+    {
+      "id": "riddle_perazim_050",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "If you dig me into the ground for safekeeping, you can give back everything and still disappoint my owner. What am I?",
+      "answer": "The talent entrusted to the third servant",
+      "explanation": "The servant buried the money instead of using what was entrusted to him.",
+      "reference": "Matthew 25:14–30"
+    },
+    {
+      "id": "riddle_perazim_051",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "When the hour grew late my flame was no substitute for planning. Which group am I in?",
+      "answer": "The five foolish bridesmaids",
+      "explanation": "They brought lamps without taking enough oil and missed the arrival of the bridegroom.",
+      "reference": "Matthew 25:1–13"
+    },
+    {
+      "id": "riddle_perazim_052",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "I was a little amount hidden in a great amount, yet the whole batch felt my presence. What am I?",
+      "answer": "Leaven",
+      "explanation": "Jesus compared the Kingdom of Heaven to leaven working through the whole batch.",
+      "reference": "Matthew 13:33"
+    },
+    {
+      "id": "riddle_perazim_053",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "I was not the first hired, but I was paid first and went home with the same amount as the earliest workers. Who am I?",
+      "answer": "A late worker in the vineyard",
+      "explanation": "The owner paid the workers hired late in the day the full amount.",
+      "reference": "Matthew 20:1–16"
+    },
+    {
+      "id": "riddle_perazim_054",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "My plan had room to store more crops but none for the fact that I might not see tomorrow. Who am I?",
+      "answer": "The rich fool",
+      "explanation": "He planned bigger barns but died before he could enjoy his wealth.",
+      "reference": "Luke 12:13–21"
+    },
+    {
+      "id": "riddle_perazim_055",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "The workers spotted me among good plants, but the farmer would not let them pull me up until harvest. What am I?",
+      "answer": "The weeds among the wheat",
+      "explanation": "The farmer waited to separate the weeds so the wheat would not be uprooted.",
+      "reference": "Matthew 13:24–30"
+    },
+    {
+      "id": "riddle_perazim_056",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "I was a small part of a ship, but James used me to show why a small part of a person matters so much. What am I?",
+      "answer": "A rudder",
+      "explanation": "James compares the tongue's influence to that of a small rudder steering a large ship.",
+      "reference": "James 3:3–6"
+    },
+    {
+      "id": "riddle_perazim_057",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "I am neither woven nor made of steel, yet Paul tells believers to hold me against flaming arrows. What am I?",
+      "answer": "The shield of faith",
+      "explanation": "Faith appears as the shield in Paul's description of God's armor.",
+      "reference": "Ephesians 6:13–17"
+    },
+    {
+      "id": "riddle_perazim_058",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "Paul's list finishes with me. I am not the smallest gift, even though I come third in the sentence. What am I?",
+      "answer": "Love",
+      "explanation": "Paul says that love is the greatest of faith, hope, and love.",
+      "reference": "1 Corinthians 13:13"
+    },
+    {
+      "id": "riddle_perazim_059",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "I have no needle or thread, yet Paul says I am what binds the other virtues together. What am I?",
+      "answer": "Love as the bond of perfection",
+      "explanation": "Paul names love as the bond that unites the virtues.",
+      "reference": "Colossians 3:12–14"
+    },
+    {
+      "id": "riddle_perazim_060",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "I am food, but Peter asks people who have just begun to grow to desire me. What image does he use?",
+      "answer": "Pure spiritual milk",
+      "explanation": "Peter uses a newborn's longing for milk as an image of spiritual growth.",
+      "reference": "1 Peter 2:1–3"
+    },
+    {
+      "id": "riddle_perazim_061",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "The apostles told readers to hold firmly to hope. In this letter I keep a soul secure, even though I am not a rope. What am I?",
+      "answer": "An anchor for the soul",
+      "explanation": "Hebrews calls the hope set before believers an anchor for the soul.",
+      "reference": "Hebrews 6:17–20"
+    },
+    {
+      "id": "riddle_perazim_062",
+      "topic": "teachings",
+      "difficulty": "medium",
+      "question": "My setting is an everyday deadline in Paul’s warning about anger. What am I?",
+      "answer": "The sun",
+      "explanation": "Paul warns against letting the sun go down on anger.",
+      "reference": "Ephesians 4:25–27"
+    },
+    {
+      "id": "riddle_perazim_063",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "If I could complain, I might tell the hand that I am not one of its kind; Paul says that would not remove me from the body. What am I?",
+      "answer": "A foot",
+      "explanation": "Paul pictures a foot wrongly doubting that it belongs to the body because it is not a hand.",
+      "reference": "1 Corinthians 12:14–20"
+    },
+    {
+      "id": "riddle_perazim_064",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "Peter says fire can test me, but he names something more valuable which also proves itself under trial. What material am I?",
+      "answer": "Gold",
+      "explanation": "Peter contrasts tested gold with the greater worth of proven faith.",
+      "reference": "1 Peter 1:6–7"
+    },
+    {
+      "id": "riddle_perazim_065",
+      "topic": "teachings",
+      "difficulty": "hard",
+      "question": "Paul taught me to work through love and contrasted me with keeping an outward mark. What am I?",
+      "answer": "Faith",
+      "explanation": "Paul says what counts is faith working through love.",
+      "reference": "Galatians 5:2–6"
+    },
+    {
+      "id": "riddle_perazim_066",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "I prepared shelter for animals aboard a vessel big enough for my family too, because dry ground would soon become hard to find. Who am I?",
+      "answer": "Noah",
+      "explanation": "Noah followed God's instructions to build the ark and bring animals into it.",
+      "reference": "Genesis 6:13–22"
+    },
+    {
+      "id": "riddle_perazim_067",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "God gave me a new name and a promise long before my family could be counted like the stars. Who am I?",
+      "answer": "Abraham",
+      "explanation": "God used the stars to illustrate the promise and renamed Abram Abraham.",
+      "reference": "Genesis 15:4–6; Genesis 17:1–6"
+    },
+    {
+      "id": "riddle_perazim_068",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "I heard I would have a son in my old age and my first response was to laugh inside the tent. Who am I?",
+      "answer": "Sarah",
+      "explanation": "Sarah laughed within herself when she heard that she would bear a son.",
+      "reference": "Genesis 18:9–15"
+    },
+    {
+      "id": "riddle_perazim_069",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "My three daily prayers continued by an open window even after a decree turned them into a crime. Who am I?",
+      "answer": "Daniel",
+      "explanation": "Daniel continued praying three times a day after the king's decree.",
+      "reference": "Daniel 6:6–10"
+    },
+    {
+      "id": "riddle_perazim_070",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "I tried to sail away from my assignment and spent three days somewhere no sailor would book a cabin. Who am I?",
+      "answer": "Jonah",
+      "explanation": "God sent a great fish to swallow Jonah after he was thrown overboard.",
+      "reference": "Jonah 1:1–3,15–17"
+    },
+    {
+      "id": "riddle_perazim_071",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "They sent soldiers to take my teacher. Later a rooster made me remember what I had promised him. Who am I?",
+      "answer": "Peter",
+      "explanation": "Peter denied Jesus three times before the rooster crowed.",
+      "reference": "Matthew 26:31–35,69–75"
+    },
+    {
+      "id": "riddle_perazim_072",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "When I met the messenger, I asked how his news could happen. Then I said I was willing to serve the Lord. Who am I?",
+      "answer": "Mary, mother of Jesus",
+      "explanation": "The angel Gabriel announced that Mary would give birth to Jesus.",
+      "reference": "Luke 1:26–38"
+    },
+    {
+      "id": "riddle_perazim_073",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "I brought a gift to the baby Jesus, but I was told in a dream not to take the same way home. Who was I?",
+      "answer": "One of the wise men from the east",
+      "explanation": "The wise men gave gifts and returned to their country by another route.",
+      "reference": "Matthew 2:9–12"
+    },
+    {
+      "id": "riddle_perazim_074",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "The king asked what I wanted. I chose what would help me listen and judge instead of asking to live longer. Who am I?",
+      "answer": "Solomon",
+      "explanation": "Solomon asked for understanding to judge the people.",
+      "reference": "1 Kings 3:5–12"
+    },
+    {
+      "id": "riddle_perazim_075",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "Living in a palace did not protect my people. I decided to enter the king's presence even though he had not called for me. Who am I?",
+      "answer": "Esther",
+      "explanation": "Esther took the risk of going before the king to appeal for her people.",
+      "reference": "Esther 4:10–16; Esther 5:1–3"
+    },
+    {
+      "id": "riddle_perazim_076",
+      "topic": "people",
+      "difficulty": "easy",
+      "question": "I sold a field and brought the proceeds to the apostles. The name they called me was a compliment about encouragement. Who am I?",
+      "answer": "Barnabas",
+      "explanation": "The apostles called Joseph Barnabas, and he brought them the money from a field he sold.",
+      "reference": "Acts 4:36–37"
+    },
+    {
+      "id": "riddle_perazim_077",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "Jesus grew up here, but when he taught in my synagogue the townspeople knew him as the carpenter's son. What town am I?",
+      "answer": "Nazareth",
+      "explanation": "Jesus was raised in Nazareth, and people in his own country were surprised by his teaching.",
+      "reference": "Matthew 2:22–23; Matthew 13:53–58"
+    },
+    {
+      "id": "riddle_perazim_078",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "Early in the Bible I am a place to tend and keep. Later cherubim guard the way to the tree of life. What place am I?",
+      "answer": "The Garden of Eden",
+      "explanation": "God placed Adam in the garden and later guarded the way to the tree of life.",
+      "reference": "Genesis 2:8–15; Genesis 3:22–24"
+    },
+    {
+      "id": "riddle_perazim_079",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "My visitors saw a healer approach a pool near the Sheep Gate and tell a man to carry home the mat he had been lying on. What Jerusalem pool am I?",
+      "answer": "Bethesda (Bethzatha)",
+      "explanation": "Jesus healed a man who had been ill for thirty-eight years at the pool.",
+      "reference": "John 5:2–9"
+    },
+    {
+      "id": "riddle_perazim_080",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "My colors can appear when the sky is wet; in Noah’s story God made me a reminder of his promise. What am I?",
+      "answer": "The rainbow",
+      "explanation": "God gave the bow in the clouds as the sign of his covenant.",
+      "reference": "Genesis 9:12–17"
+    },
+    {
+      "id": "riddle_perazim_081",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "My flames should have left ashes, but they made a curious shepherd come closer instead. What am I?",
+      "answer": "The burning bush",
+      "explanation": "Moses saw a bush on fire that was not consumed and went to look.",
+      "reference": "Exodus 3:1–6"
+    },
+    {
+      "id": "riddle_perazim_082",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "I came back at evening in the beak of a bird, bringing better news than the empty sky had given. What am I?",
+      "answer": "An olive leaf",
+      "explanation": "The dove returned to Noah with a freshly plucked olive leaf.",
+      "reference": "Genesis 8:6–12"
+    },
+    {
+      "id": "riddle_perazim_083",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "Workers built me high to make a name for themselves, but their misunderstanding grew faster than my walls. What am I?",
+      "answer": "The Tower of Babel",
+      "explanation": "The Lord confused the builders' language, and they stopped building the city.",
+      "reference": "Genesis 11:1–9"
+    },
+    {
+      "id": "riddle_perazim_084",
+      "topic": "places-objects",
+      "difficulty": "easy",
+      "question": "A father put me on the son who came home. I was not the ring, but I clothed him just the same. What am I?",
+      "answer": "The best robe in the parable of the lost son",
+      "explanation": "The father ordered the best robe to be put on his returning son.",
+      "reference": "Luke 15:20–23"
+    },
+    {
+      "id": "riddle_perazim_085",
+      "topic": "places-objects",
+      "difficulty": "medium",
+      "question": "I held offerings, not jewels; a small hole in my lid let a fund for repairs grow. What am I?",
+      "answer": "The chest for repairing the Lord's house",
+      "explanation": "Jehoiada made a collection chest to fund repairs.",
+      "reference": "2 Kings 12:9–12"
+    },
+    {
+      "id": "riddle_perazim_086",
+      "topic": "stories",
+      "difficulty": "easy",
+      "question": "I carried fearful disciples across the water. The one asleep aboard stood up and left the wind and waves quiet. What happened?",
+      "answer": "Jesus calmed the storm",
+      "explanation": "Jesus rebuked the wind and told the sea to be still.",
+      "reference": "Mark 4:35–41"
+    },
+    {
+      "id": "riddle_perazim_087",
+      "topic": "stories",
+      "difficulty": "easy",
+      "question": "I got out of the boat and did well at first. Then I paid more attention to the wind than to the one who told me to come. Who was I?",
+      "answer": "Peter walking on the water",
+      "explanation": "Peter stepped out toward Jesus and called for help when he began sinking.",
+      "reference": "Matthew 14:25–33"
+    },
+    {
+      "id": "riddle_perazim_088",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "A lamp-lit room was packed with listeners; a drowsy young man missed the end of the message and went out the wrong way. What happened?",
+      "answer": "Eutychus fell from a window and was restored to life",
+      "explanation": "Eutychus fell from the upper room, and the people later took him home alive.",
+      "reference": "Acts 20:7–12"
+    },
+    {
+      "id": "riddle_perazim_089",
+      "topic": "stories",
+      "difficulty": "easy",
+      "question": "Three men entered, but the king counted four. Afterward not even the smell of smoke came out with the three. What happened?",
+      "answer": "The three men survived the fiery furnace",
+      "explanation": "The king saw four in the fire, and the three men were brought out unharmed.",
+      "reference": "Daniel 3:19–27"
+    },
+    {
+      "id": "riddle_perazim_090",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "I cried out instead of staying quiet. When Jesus gave me what I asked for, I joined him on the road. Who was I?",
+      "answer": "Blind Bartimaeus",
+      "explanation": "Bartimaeus called to Jesus, received his sight, and followed him.",
+      "reference": "Mark 10:46–52"
+    },
+    {
+      "id": "riddle_perazim_091",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "By the gate called Beautiful I asked for a gift I could hold. Instead I received a gift that let me leap. What happened?",
+      "answer": "Peter healed a man who could not walk",
+      "explanation": "The man asked for money, but Peter told him to walk in Jesus' name.",
+      "reference": "Acts 3:1–10"
+    },
+    {
+      "id": "riddle_perazim_092",
+      "topic": "stories",
+      "difficulty": "medium",
+      "question": "For years the cure had been beyond my reach. Then I reached for the edge of a garment in a crowd and knew I was well. Who was I?",
+      "answer": "The woman healed of a twelve-year flow of blood",
+      "explanation": "The woman touched Jesus' clothing and was healed.",
+      "reference": "Mark 5:25–34"
+    },
+    {
+      "id": "riddle_perazim_093",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "When the flood came, I had nothing to show off except that I had built where digging was harder. Which person am I?",
+      "answer": "The wise builder",
+      "explanation": "The wise builder dug deep and laid the house's foundation on rock.",
+      "reference": "Luke 6:46–49"
+    },
+    {
+      "id": "riddle_perazim_094",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "My owner swept the whole house to find me, then invited her neighbors to celebrate one little discovery. What am I?",
+      "answer": "The lost coin",
+      "explanation": "A woman searched until she found one of her ten coins.",
+      "reference": "Luke 15:8–10"
+    },
+    {
+      "id": "riddle_perazim_095",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "I did not build it or plant it. I found it, hid it again, and bought what was around it. What did I find?",
+      "answer": "The treasure hidden in a field",
+      "explanation": "The finder sold what he had and bought the whole field.",
+      "reference": "Matthew 13:44"
+    },
+    {
+      "id": "riddle_perazim_096",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "I began with the smallest of packages. Some were eaten, some dried out, some were choked, and some produced a crop. Which story is this?",
+      "answer": "The parable of the sower",
+      "explanation": "The sower scatters seed on ground of four different kinds.",
+      "reference": "Mark 4:3–9"
+    },
+    {
+      "id": "riddle_perazim_097",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "I am not a speedy escape from trouble. James says testing produces me. What am I?",
+      "answer": "Perseverance (patience)",
+      "explanation": "Trials test faith and produce steadfast endurance.",
+      "reference": "James 1:2–4"
+    },
+    {
+      "id": "riddle_perazim_098",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "Two noisy instruments are Paul’s picture of speech without love. Which instruments does Paul name?",
+      "answer": "A gong and a cymbal",
+      "explanation": "Paul compares loveless speech to a noisy gong or clanging cymbal; KJV uses sounding brass and tinkling cymbal.",
+      "reference": "1 Corinthians 13:1"
+    },
+    {
+      "id": "riddle_perazim_099",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "Paul tells children to do this and then reminds fathers not to provoke them. What should children do?",
+      "answer": "Obey their parents in the Lord",
+      "explanation": "Paul pairs the children's instruction with an instruction to fathers.",
+      "reference": "Ephesians 6:1–4"
+    },
+    {
+      "id": "riddle_perazim_100",
+      "topic": "teachings",
+      "difficulty": "easy",
+      "question": "Paul calls me the first part of the Spirit’s fruit after love. I can stay with a person even when things are difficult. What am I?",
+      "answer": "Joy",
+      "explanation": "Joy follows love in Paul's list of the fruit of the Spirit.",
+      "reference": "Galatians 5:22–23"
+    }
+  ]
+}

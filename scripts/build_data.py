@@ -23,6 +23,7 @@ import re
 import json
 import sys
 from pathlib import Path
+from resource_library import CATEGORIES, html_library, website_items
 
 ROOT = Path(__file__).resolve().parent.parent
 CSV_DIR = ROOT / "data" / "csv"
@@ -189,7 +190,7 @@ def fill_page(text, feeds):
         tab = m.group(2)
         if tab not in HTML_RENDERERS:
             raise SystemExit(f"unknown feed block '{tab}'")
-        parts = HTML_RENDERERS[tab](feeds[tab]) or [EMPTY_TEXT]
+        parts = (html_library(tab, website_items(ROOT, tab, feeds[tab])) if tab in CATEGORIES else HTML_RENDERERS[tab](feeds[tab])) or [EMPTY_TEXT]
         return m.group(1) + "\n" + "\n".join(parts) + "\n" + m.group(4)
     return BLOCK.sub(sub, text)
 

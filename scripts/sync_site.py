@@ -145,29 +145,32 @@ PAGES = {
         verse=("Good news to share", "Tell of his salvation from day to day.", "Psalm 96:2 (ESV)"),
     ),
     "hymns": dict(
-        title="Hymns | Perazim Mission Church, Embu",
-        desc="Lyrics and chord charts for the hymns sung at Perazim Mission Church in Embu.",
+        title="English & Kiswahili Hymns | Perazim Mission Church",
+        lastmod="2026-12-12", social_image="assets/resources/hymns-social.jpg", social_alt="Illustrated instruments and a lamp for the Perazim hymn library",
+        desc="Browse English and Kiswahili Christian hymns by theme. Read verified historical lyrics and find source references for Swahili hymns.",
         nav="Hymns", art="sermon-on-the-mount", art_pos="50% 30%",
-        kicker="Hymns", h1="Songs of <em>praise</em>",
-        lead="Hymns and chord charts used by our worship team. Tap a hymn to see its lyrics and chords.",
+        kicker="Worship library", h1="English &amp; Kiswahili <em>hymns</em>",
+        lead="Find hymns for praise, prayer and the church year. Read historical English lyrics and find references for Kiswahili hymns.",
         ctas=[("primary", "Browse the hymns", "#list", False), ("secondary", "Hear us on Sunday", "visit/", False)],
         verse=("Come with singing", "Make a joyful noise to the Lord, all the earth! Serve the Lord with gladness! Come into his presence with singing!", "Psalm 100:1–2 (ESV)"),
     ),
     "riddles": dict(
-        title="Bible Riddles | Perazim Mission Church, Embu",
-        desc="Bible riddles for families, youth groups and Sunday school from Perazim Mission Church in Embu.",
+        title="Bible Riddles With Answers | Perazim Mission Church",
+        lastmod="2026-12-12", social_image="assets/resources/riddles-social.jpg", social_alt="Illustrated people of Scripture and a field of mustard plants",
+        desc="Try Bible riddles with answers and Scripture references. Browse by topic and difficulty for Sunday school, youth groups or family Bible time.",
         nav="Bible riddles", art="good-samaritan", art_pos="60% 50%",
-        kicker="Bible riddles", h1="Riddles from <em>Scripture</em>",
-        lead="Riddles from Scripture for families and youth. Tap a riddle to reveal the answer.",
+        kicker="Explore Scripture", h1="Bible riddles <em>with answers</em>",
+        lead="Test what you remember about the people, places and stories of the Bible. Tap a riddle for its answer and Scripture reference.",
         ctas=[("primary", "Try a riddle", "#list", False), ("secondary", "More for the family", "./#family", False)],
         verse=("Jesus taught in stories", "It is the glory of God to conceal things, but the glory of kings is to search things out.", "Proverbs 25:2 (ESV)"),
     ),
     "jokes": dict(
-        title="Christian Jokes | Perazim Mission Church, Embu",
-        desc="Clean, light-hearted Christian jokes to share with the family, from Perazim Mission Church in Embu.",
+        title="Clean Christian Jokes | Perazim Mission Church",
+        lastmod="2026-12-12", social_image="assets/resources/jokes-social.jpg", social_alt="Illustrated church welcome and worship instruments",
+        desc="Find clean Christian jokes, Bible wordplay and Sunday school humour to share with families, church groups and worship teams.",
         nav="Christian jokes", art="five-loaves-two-fish", art_pos="40% 50%",
-        kicker="Christian jokes", h1="A little <em>joy</em>",
-        lead="Clean, light-hearted humour to share with the family.",
+        kicker="A little joy", h1="Clean <em>Christian jokes</em>",
+        lead="Original, family-friendly humour for a church gathering, the Sunday school room or a smile on the way home.",
         ctas=[("primary", "Read the jokes", "#list", False), ("secondary", "More for the family", "./#family", False)],
         verse=("A joyful table", "A joyful heart is good medicine, but a crushed spirit dries up the bones.", "Proverbs 17:22 (ESV)"),
     ),
@@ -269,6 +272,17 @@ def jsonld(key, cfg, main_html):
         wp = {"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url,
               "name": cfg["title"], "description": cfg["desc"], "inLanguage": "en",
               "isPartOf": {"@id": SITE + "#website"}, "about": {"@id": SITE + "#church"}}
+        if key in {"hymns", "riddles", "jokes"}:
+            categories = re.findall(r'<h3 id="(resource-[a-z-]+-title)">([^<]+)</h3>', main_html)
+            # These links are headings in the actual server-rendered collection, not invented rich snippets.
+            if categories:
+                from html import unescape
+                wp["@type"] = "CollectionPage"
+                wp["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+                    {"@type": "ListItem", "position": i+1,
+                     "name": unescape(title), "url": url+"#"+anchor.removesuffix("-title")}
+                    for i,(anchor,title) in enumerate(categories)
+                ]}
         if key == "about":
             wp["@type"] = "AboutPage"
         if key == "contact":
@@ -288,7 +302,7 @@ def jsonld(key, cfg, main_html):
 def render_head(key, cfg, main_html):
     p = prefix(key, cfg)
     url = page_url(key)
-    img = SITE + "assets/og-default.jpg"
+    img = SITE + cfg.get("social_image", "assets/og-default.jpg")
     fam = "Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800"
     if key == "":
         fam = "Fraunces:wght@600;700&family=" + fam
@@ -318,7 +332,7 @@ def render_head(key, cfg, main_html):
         f'<meta property="og:image" content="{img}">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        f'<meta property="og:image:alt" content="{NAME}, Embu: the place of great breakthrough">',
+        f'<meta property="og:image:alt" content="{esc(cfg.get("social_alt", NAME + ", Embu: the place of great breakthrough"))}">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{t}">',
         f'<meta name="twitter:description" content="{d}">',
@@ -524,6 +538,14 @@ def split_main(text):
     return rest.rstrip() + "\n  "
 
 
+def breadcrumbs(key, cfg):
+    if not key or cfg.get("noindex"):
+        return ""
+    return (f'<nav class="page-crumbs" aria-label="Breadcrumb"><ol>'
+            f'<li><a href="{prefix(key,cfg)}">Home</a></li>'
+            f'<li aria-current="page">{esc(cfg["nav"] or cfg["kicker"])}</li></ol></nav>')
+
+
 def build_page(key, cfg):
     f = page_file(key)
     old = f.read_text()
@@ -531,6 +553,8 @@ def build_page(key, cfg):
     p = prefix(key, cfg)
     hero = render_home_hero(cfg) if key == "" else render_hero(key, cfg)
     page_class = "home" if key == "" else "inner"
+    crumb = breadcrumbs(key, cfg)
+    crumb_markup = "    " + crumb + "\n" if crumb else ""
     html = f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -542,7 +566,7 @@ def build_page(key, cfg):
   {MAIN_OPEN}
     <!-- chrome:hero -->
     {hero}
-    <!-- /chrome:hero -->{rest}</main>
+{crumb_markup}    <!-- /chrome:hero -->{rest}</main>
   {render_footer(key, cfg)}
   <script src="{p}assets/app.js"></script>
 </body>
@@ -557,7 +581,8 @@ def sitemap():
         if cfg.get("noindex"):
             continue
         pri = "1.0" if key == "" else "0.8" if key in ("visit", "sermons", "give", "about", "contact", "ministries") else "0.6"
-        rows.append(f"  <url><loc>{page_url(key)}</loc><lastmod>{LASTMOD}</lastmod><priority>{pri}</priority></url>")
+        lastmod = cfg.get("lastmod", LASTMOD)
+        rows.append(f"  <url><loc>{page_url(key)}</loc><lastmod>{lastmod}</lastmod><priority>{pri}</priority></url>")
     # the welcome page is hand-written (landing/index.html) but listed in the menu, so include it too
     rows.append(f"  <url><loc>{SITE}landing/</loc><lastmod>{LASTMOD}</lastmod><priority>0.7</priority></url>")
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n"

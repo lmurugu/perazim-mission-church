@@ -1,0 +1,165 @@
+"""Website-only collections, kept separate from the Android feed."""
+import html
+import json
+import re
+import unicodedata
+from pathlib import Path
+from urllib.parse import urlparse
+
+CATEGORIES = {
+    "hymns": [
+        ("worship-praise","Worship & praise","Warm piano keys in amber light"),
+        ("prayer-peace","Prayer & peace","A lamp and an olive branch at dusk"),
+        ("seasons","Seasons of worship","Evergreen, folded linen and a dawn star"),
+        ("grace-faith","Grace & faith","Birds over a path and a quiet stream")],
+    "riddles": [
+        ("people","People of the Bible","A shepherd’s staff, a crown and a robe"),
+        ("stories","Bible stories & events","The ark beneath a clearing storm"),
+        ("places-objects","Places & objects","A clay lamp and a stone well"),
+        ("teachings","Parables & teachings","Mustard sprouts beside a sunny footpath")],
+    "jokes": [
+        ("church-life","Church life","A welcoming church door and a cup of coffee"),
+        ("bible-wordplay","Bible wordplay","A clay jar, an olive twig and a blank scroll"),
+        ("family-classroom","Sunday school & family","Colourful pencils and small classroom chairs"),
+        ("music-worship","Music & worship","A tambourine and a harp in warm light")],
+}
+LABELS = {"hymns":"hymns", "riddles":"riddles", "jokes":"jokes"}
+BASE_RIDDLES = {
+    "riddle_1":("people","Genesis 5:21–27"),
+    "riddle_2":("stories","Judges 14:5–14"),
+    "riddle_3":("people","Genesis 2:7"),
+    "riddle_4":("stories","Numbers 22:21–33"),
+    "riddle_5":("places-objects","2 Samuel 5:17–20"),
+    "riddle_6":("people","Genesis 14:18; Hebrews 7:1–3"),
+    "riddle_7":("people","Luke 19:1–10"),
+    "riddle_8":("stories","John 6:5–13"),
+}
+def esc(x):
+    return html.escape(str(x), quote=True)
+def normalized(x):
+    return "".join(ch for ch in unicodedata.normalize("NFKC",str(x)).casefold() if ch.isalnum())
+def categories(tab):
+    return {k:(label,alt) for k,label,alt in CATEGORIES[tab]}
+def safe_link(x):
+    return bool(x and isinstance(x,str) and not any(ch.isspace() for ch in x)
+                and (p:=urlparse(x)).scheme=="https" and p.hostname and not p.username and not p.password)
+def text_key(tab):
+    return {"hymns":"title","riddles":"question","jokes":"text"}[tab]
+def adapt_base(tab, items):
+    records=[]
+    for item in items:
+        item=dict(item)
+        if tab=="hymns":
+            # Existing titles stay discoverable, but unreviewed transcriptions and chord arrangements don't.
+            item["lyrics"]=""; item["chords"]=""; item["language"]="en"
+            tag=str(item.get("tags","")).casefold()
+            item["topic"]="prayer-peace" if "prayer" in tag or "comfort" in tag else "seasons" if "christmas" in tag or "advent" in tag or "easter" in tag else "grace-faith" if "grace" in tag or "faith" in tag else "worship-praise"
+            item["rights"]="catalog-only"
+        elif tab=="riddles":
+            item["topic"],item["reference"]=BASE_RIDDLES.get(item["id"],("stories",""))
+            item["difficulty"]=str(item.get("category","")).casefold()
+            if item["id"]=="riddle_1":
+                item["question"]="I lived 969 years, the longest lifespan recorded in Scripture. My father was Enoch. Who am I?"
+            if item["id"]=="riddle_6":
+                item["question"]="I was king of Salem and priest of God Most High. Abraham gave me a tenth of everything. Who am I?"
+        else:
+            # Old jokes remain in the legacy data feed; the public site uses the new original submissions.
+            continue
+        records.append(item)
+    return records
+def website_items(root,tab,base):
+    items=adapt_base(tab,base)
+    path=root/"data"/"website"/f"{tab}.json"
+    if not path.is_file(): return items
+    payload=json.loads(path.read_text(encoding="utf-8"))
+    rows=payload[tab]
+    if not isinstance(rows,list):raise ValueError(f"{tab}: site entries must be a list")
+    incoming_ids=set(); prior_id={}
+    for i,item in enumerate(items): prior_id[item["id"]]=i
+    for row in rows:
+        item=dict(row);rid=item["id"]
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]{2,100}",rid) or rid in incoming_ids:
+            raise ValueError(f"{tab}: malformed or repeated site id")
+        incoming_ids.add(rid)
+        if item.get("topic") not in categories(tab) or not str(item.get(text_key(tab),"")).strip():
+            raise ValueError(f"{tab}: missing title or unknown topic for {rid}")
+        if tab=="riddles" and (not item.get("answer") or not item.get("reference") or item.get("difficulty") not in {"easy","medium","hard"}):
+            raise ValueError(f"riddles: review answer, reference and difficulty for {rid}")
+        if tab=="hymns":
+            if item.get("language") not in {"en","sw"} or item.get("rights") not in {"catalog-only","public-domain-text"}:
+                raise ValueError(f"hymns: missing language/rights status for {rid}")
+            if not safe_link(item.get("source_url")):
+                raise ValueError(f"hymns: missing secure reviewed source link for {rid}")
+            if item.get("lyrics") and (item["rights"]!="public-domain-text" or not item.get("provenance")):
+                raise ValueError(f"hymns: missing exact public-domain provenance for {rid}")
+        elif tab=="jokes" and item.get("rights")!="perazim-original":
+            raise ValueError(f"jokes: only original new material here ({rid})")
+        if rid in prior_id:
+            items[prior_id[rid]]=item
+        else:
+            items.append(item)
+    seen=set(); keep=[]
+    for item in reversed(items):
+        key=(item.get("language",""),normalized(item[text_key(tab)]))
+        if key not in seen: keep.append(item)
+        seen.add(key)
+    return list(reversed(keep))
+def rendered_card(tab,item):
+    iid=esc(item["id"])
+    meta=""
+    if tab=="hymns":
+        lang=item.get("language","en")
+        label={"en":"English","sw":"Kiswahili"}[lang]
+        meta=" · ".join(esc(v) for v in (label,item.get("writer"),item.get("year")) if v)
+        head=f'<span class="feed-title" lang="{lang}">{esc(item["title"])}</span><span class="feed-meta">{meta}</span>'
+        body=f'<div class="resource-detail" lang="{lang}"><pre class="feed-lyrics">{esc(item["lyrics"])}</pre>' if item.get("lyrics") else '<div class="resource-detail"><p>Catalogue entry. Lyrics are not hosted here.</p>'
+        edition=item.get("provenance")
+        if edition: body+=f'<p class="resource-reference">{esc(edition)}</p>'
+        link=item.get("source_url")
+        if safe_link(link): body+=f'<p><a href="{esc(link)}">See hymn source</a></p>'
+        body+='</div>'
+        filter_key=lang
+    elif tab=="riddles":
+        filter_key=item.get("difficulty","easy")
+        head=f'<span class="feed-meta">{esc(filter_key.capitalize())}</span><span class="feed-title">{esc(item["question"])}</span>'
+        ref=f'<span class="resource-reference">{esc(item["reference"])}</span>' if item.get("reference") else ""
+        explanation=f'<p>{esc(item["explanation"])}</p>' if item.get("explanation") else ""
+        body=f'<div class="resource-detail"><strong class="feed-answer">{esc(item["answer"])}</strong>{ref}{explanation}</div>'
+    else:
+        filter_key="clean"
+        head=f'<span class="feed-title">{esc(item["text"])}</span>'
+        if not item.get("punchline"):
+            return f'<article class="feed-card resource-card feed-joke" id="{iid}" data-resource-card data-filter-key="clean">{head}</article>'
+        body=f'<div class="resource-detail"><p class="feed-answer">{esc(item["punchline"])}</p></div>'
+    return f'<details class="feed-card resource-card" id="{iid}" data-resource-card data-filter-key="{esc(filter_key)}"><summary>{head}</summary>{body}</details>'
+def html_library(tab,items):
+    sr="resource-"+tab
+    noun=LABELS[tab]
+    used={key:[i for i in items if i.get("topic")==key] for key in categories(tab)}
+    controls=[f'<div data-resource-library="{tab}">']
+    if not items:
+        return controls+['<p>No reviewed items published in this collection yet.</p></div>']
+    controls+=['<nav class="resource-topics" aria-label="Browse by topic">']
+    for key,(label,alt) in categories(tab).items():
+        rows=used[key]
+        if not rows: continue
+        controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.webp" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
+    controls+=['</nav><div class="resource-controls" data-library-controls hidden>',
+               f'<label for="{sr}-search">Search {noun}</label><input type="search" id="{sr}-search" autocomplete="off" data-library-search placeholder="Search this collection">',
+               f'<label for="{sr}-topic">Topic</label><select id="{sr}-topic" data-library-topic><option value="">All topics</option>']
+    controls+=[f'<option value="{key}">{esc(label)}</option>' for key,(label,_) in categories(tab).items() if used[key]]
+    controls+=['</select>']
+    filter_rows={"hymns":("Language",[("en","English"),("sw","Kiswahili")]),"riddles":("Difficulty",[("easy","Easy"),("medium","Medium"),("hard","Hard")])}
+    if tab in filter_rows:
+        label,keys=filter_rows[tab]
+        controls += [f'<label for="{sr}-filter">{label}</label><select id="{sr}-filter" data-library-filter><option value="">Any {label.lower()}</option>']
+        controls += [f'<option value="{key}">{esc(value)}</option>' for key,value in keys]
+        controls += ['</select>']
+    controls+=[f'</div><p class="resource-count" data-library-count role="status">{len(items)} {noun}</p>']
+    for key,(label,_alt) in categories(tab).items():
+        rows=used[key]
+        if not rows: continue
+        controls += [f'<section class="resource-group" id="{sr}-{key}" data-resource-group="{key}" aria-labelledby="{sr}-{key}-title"><h3 id="{sr}-{key}-title">{esc(label)}</h3>']
+        controls += [rendered_card(tab,i) for i in rows]
+        controls += ['<button type="button" class="resource-more btn btn-secondary" data-library-more hidden>Show more</button></section>']
+    return controls+['<p data-library-empty hidden>No matches. Try a different word or clear the filters.</p></div>']
