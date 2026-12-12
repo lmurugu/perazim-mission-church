@@ -2,17 +2,28 @@
 (function () {
   "use strict";
   const fold = s => s.normalize("NFKD").replace(/\p{M}/gu,"").toLocaleLowerCase("en").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+  function near(a,b) {
+    if(a===b)return true;
+    if(a.length<4||Math.abs(a.length-b.length)>1)return false;
+    let k=0;
+    while(a[k]===b[k]&&k<a.length&&k<b.length)k++;
+    if(a.length>b.length)return a.slice(k+1)===b.slice(k);
+    if(a.length<b.length)return a.slice(k)===b.slice(k+1);
+    return a.slice(k+1)===b.slice(k+1)||(a[k]===b[k+1]&&a[k+1]===b[k]&&a.slice(k+2)===b.slice(k+2));
+  }
   for (const lib of document.querySelectorAll("[data-resource-library]")) {
     const controls=lib.querySelector("[data-library-controls]");
     if (!controls) continue;
     controls.hidden=false;
     const term=controls.querySelector("[data-library-search]"), topic=controls.querySelector("[data-library-topic]");
     const filter=controls.querySelector("[data-library-filter]");
+    const lyricsOnly=controls.querySelector("[data-library-lyrics-only]");
     const status=lib.querySelector("[data-library-count]"), empty=lib.querySelector("[data-library-empty]");
     const initialLimit=Number(lib.dataset.libraryLimit)||24;
+    const suggestions=lib.querySelector("[data-library-suggestions]");
     const groups=[...lib.querySelectorAll("[data-resource-group]")].map(node => ({
       node, label:node.dataset.resourceGroup, more:node.querySelector("[data-library-more]"),
-      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:fold(el.textContent),key:el.dataset.filterKey,number:el.dataset.libraryNumber})),
+      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:fold(el.textContent+" "+(el.dataset.libraryAliases||"")),lyrics:el.dataset.libraryLyrics==="true",key:el.dataset.filterKey,title:el.dataset.libraryTitle,titleWords:fold((el.dataset.libraryTitle||"")+" "+(el.dataset.libraryAliases||"")).split(" "),number:el.dataset.libraryNumber})),
       limit:initialLimit
     }));
     let spotlight="";
@@ -23,7 +34,7 @@
       for(const g of groups){
         let n=0;
         for(const c of g.cards){
-          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&(c.number&&hymnNumber?c.number===hymnNumber:q.every(w=>c.text.includes(w)));
+          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&(!lyricsOnly||!lyricsOnly.checked||c.lyrics)&&(c.number&&hymnNumber?c.number===hymnNumber:q.every(w=>c.text.includes(w)));
           if(show)n++;
           c.el.hidden=!show||(n>g.limit&&c.el.id!==spotlight);
         }
@@ -35,6 +46,23 @@
       const unit=total===1?lib.dataset.resourceLibrary.replace(/s$/,""):lib.dataset.resourceLibrary;
       status.textContent=`${total} ${unit}`;
       empty.hidden=total>0;
+      if(suggestions) {
+        const qWords=q.filter(w=>w.length>3);
+        const options=suggestions.querySelector("ul");
+        options.replaceChildren();
+        if(!total&&qWords.length&&q.length<=8) {
+          const possible=groups.flatMap(g=>(!topic.value||topic.value===g.label)?g.cards:[])
+            .filter(c=>c.title&&(!filter||!filter.value||c.key===filter.value)&&(!lyricsOnly||!lyricsOnly.checked||c.lyrics)
+              &&qWords.every(w=>c.titleWords.some(t=>near(w,t))));
+          for(const c of possible.slice(0,4)) {
+            const row=document.createElement("li"), link=document.createElement("a");
+            link.href="#"+encodeURIComponent(c.el.id);
+            link.textContent=c.title;
+            row.append(link); options.append(row);
+          }
+        }
+        suggestions.hidden=!options.children.length;
+      }
     }
     function revealHash() {
       if(!location.hash)return;
@@ -42,12 +70,13 @@
       try{id=decodeURIComponent(location.hash.slice(1));}catch(_){return;}
       for(const g of groups){
         const m=g.cards.find(c=>c.el.id===id);
-        if(m){term.value="";topic.value="";if(filter)filter.value="";spotlight=id;filterCards(false);m.el.scrollIntoView({block:"start"});return;}
-        if(g.node.id===id){term.value="";topic.value="";if(filter)filter.value="";filterCards(true);g.node.scrollIntoView({block:"start"});return;}
+        if(m){term.value="";topic.value="";if(filter)filter.value="";if(lyricsOnly)lyricsOnly.checked=false;spotlight=id;filterCards(false);m.el.scrollIntoView({block:"start"});return;}
+        if(g.node.id===id){term.value="";topic.value="";if(filter)filter.value="";if(lyricsOnly)lyricsOnly.checked=false;filterCards(true);g.node.scrollIntoView({block:"start"});return;}
       }
     }
     term.addEventListener("input",()=>filterCards(true));
     topic.addEventListener("change",()=>filterCards(true));
+    if(lyricsOnly)lyricsOnly.addEventListener("change",()=>filterCards(true));
     if(filter)filter.addEventListener("change",()=>filterCards(true));
     for(const g of groups)g.more.addEventListener("click",()=>{g.limit+=24;filterCards(false);});
     window.addEventListener("hashchange",revealHash);

@@ -5,6 +5,7 @@ import re
 import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
+from hymn_lyrics import hymn_aliases, hymn_slug
 
 CATEGORIES = {
     "hymns": [
@@ -107,12 +108,17 @@ def website_items(root,tab,base):
 def rendered_card(tab,item):
     iid=esc(item["id"])
     meta=""
+    extra=""
     if tab=="hymns":
         lang=item.get("language","en")
         label={"en":"English","sw":"Kiswahili"}[lang]
         meta=" · ".join(esc(v) for v in (label,item.get("writer"),item.get("year")) if v)
+        lyrics_available=bool(item.get("lyrics"))
+        meta += " · " + ("Full lyrics" if lyrics_available else "Source link")
         head=f'<span class="feed-title" lang="{lang}">{esc(item["title"])}</span><span class="feed-meta">{meta}</span>'
+        extra=f' data-library-lyrics="{str(lyrics_available).lower()}" data-library-title="{esc(item["title"])}" data-library-aliases="{esc(" ".join(hymn_aliases(item)))}"'
         body=f'<div class="resource-detail" lang="{lang}"><pre class="feed-lyrics">{esc(item["lyrics"])}</pre>' if item.get("lyrics") else '<div class="resource-detail"><p>Catalogue entry. Lyrics are not hosted here.</p>'
+        if lyrics_available: body+=f'<p><a href="{hymn_slug(item)}/">Open full lyrics: {esc(item["title"])}</a></p>'
         edition=item.get("provenance")
         if edition: body+=f'<p class="resource-reference">{esc(edition)}</p>'
         link=item.get("source_url")
@@ -131,14 +137,25 @@ def rendered_card(tab,item):
         if not item.get("punchline"):
             return f'<article class="feed-card resource-card feed-joke" id="{iid}" data-resource-card data-filter-key="clean">{head}</article>'
         body=f'<div class="resource-detail"><p class="feed-answer">{esc(item["punchline"])}</p></div>'
-    return f'<details class="feed-card resource-card" id="{iid}" data-resource-card data-filter-key="{esc(filter_key)}"><summary>{head}</summary>{body}</details>'
+    return f'<details class="feed-card resource-card" id="{iid}" data-resource-card data-filter-key="{esc(filter_key)}"{extra}><summary>{head}</summary>{body}</details>'
 def html_library(tab,items):
     sr="resource-"+tab
     noun=LABELS[tab]
     used={key:[i for i in items if i.get("topic")==key] for key in categories(tab)}
     controls=[f'<div data-resource-library="{tab}">']
+    if tab=="hymns":
+        total_full=sum(bool(row.get("lyrics")) for row in items)
+        controls += [f'<p class="resource-note">{total_full} full lyric texts, with source links for other editions. Choose “Full lyrics only” to browse just the songs you can read here.</p>']
     if not items:
         return controls+['<p>No reviewed items published in this collection yet.</p></div>']
+    if tab=="hymns":
+        featured=("amazing-grace","holy-holy-holy","blessed-assurance","it-is-well-with-my-soul",
+                  "what-a-friend-we-have-in-jesus","come-thou-fount-of-every-blessing","rock-of-ages","abide-with-me")
+        by_slug={hymn_slug(row):row for row in items if row.get("lyrics")}
+        links="".join(f'<li><a href="{slug}/">{esc(by_slug[slug]["title"])}</a></li>' for slug in featured if slug in by_slug)
+        if links:
+            controls += ['<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3>'
+                         f'<ul>{links}</ul></section>']
     controls+=['<nav class="resource-topics" aria-label="Browse by topic">']
     for key,(label,alt) in categories(tab).items():
         rows=used[key]
@@ -155,6 +172,8 @@ def html_library(tab,items):
         controls += [f'<label for="{sr}-filter">{label}</label><select id="{sr}-filter" data-library-filter><option value="">Any {label.lower()}</option>']
         controls += [f'<option value="{key}">{esc(value)}</option>' for key,value in keys]
         controls += ['</select>']
+    if tab=="hymns":
+        controls += ['<label class="lyrics-only-toggle"><input type="checkbox" data-library-lyrics-only> Full lyrics only</label>']
     controls+=[f'</div><p class="resource-count" data-library-count role="status">{len(items)} {noun}</p>']
     for key,(label,_alt) in categories(tab).items():
         rows=used[key]
@@ -162,4 +181,10 @@ def html_library(tab,items):
         controls += [f'<section class="resource-group" id="{sr}-{key}" data-resource-group="{key}" aria-labelledby="{sr}-{key}-title"><h3 id="{sr}-{key}-title">{esc(label)}</h3>']
         controls += [rendered_card(tab,i) for i in rows]
         controls += ['<button type="button" class="resource-more btn btn-secondary" data-library-more hidden>Show more</button></section>']
-    return controls+['<p data-library-empty hidden>No matches. Try a different word or clear the filters.</p></div>']
+    no_match = "No matches. Try a different word or clear the filters."
+    if tab == "hymns":
+        no_match += ' You can also <a href="sankey/">search the 1,200-hymn Sankey index</a> or <a href="../contact/">suggest a hymn</a>.'
+    controls += [f'<p data-library-empty hidden>{no_match}</p>']
+    if tab == "hymns":
+        controls += ['<div data-library-suggestions hidden><p>Did you mean?</p><ul></ul></div>']
+    return controls+["</div>"]

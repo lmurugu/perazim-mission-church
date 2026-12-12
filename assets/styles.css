@@ -949,3 +949,22 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
 .sankey-number { font-variant-numeric:tabular-nums; font-weight:700; }
 .sankey-group { scroll-margin-top:8rem; }
 .sankey-list li:target { outline:2px solid #e17d2f; outline-offset:2px; border-radius:.25rem; }
+
+/* Search landing pages for the actual historical lyrics, not catalogue stubs. */
+.page-hymn-lyrics .lyric-heading,
+.page-hymn-lyrics .lyric-sheet { max-width:46rem; width:calc(100% - 2rem); margin-inline:auto; }
+.lyric-heading { padding:clamp(6rem,10vw,8rem) 0 .6rem; overflow-wrap:anywhere; }
+.lyric-heading h1 { font-size:clamp(2rem,6vw,3.75rem); line-height:1.08; }
+.lyric-sheet { padding:1rem 0 3rem; }
+.lyric-sheet h2 { margin-block:1.7rem .75rem; }
+.lyric-stanza { margin-block:1rem; padding-inline-start:.9rem; border-inline-start:2px solid #e17d2f; }
+.lyric-stanza h3 { margin:.55rem 0 .2rem; font:inherit; font-weight:700; }
+.lyric-stanza p { margin:.25rem 0; line-height:1.65; font-size:clamp(1.02rem, 2vw, 1.16rem); overflow-wrap:anywhere; }
+.lyrics-only-toggle { display:flex; align-items:center; gap:.5rem; }
+.resource-controls .lyrics-only-toggle input { width:auto; min-height:0; }
+.sankey-list .sankey-local-link { display:inline-block; padding-block:0 .65rem; font-size:.88rem; font-weight:700; }
+.resource-controls label.lyrics-only-toggle { grid-column:1 / -1; min-height:44px; justify-self:start; cursor:pointer; }
+.resource-controls .lyrics-only-toggle input { inline-size:1.18rem; block-size:1.18rem; accent-color:#ae5213; }
+.hymn-featured { margin-block:1.3rem 1.7rem; }
+.hymn-featured ul { display:flex; flex-wrap:wrap; list-style:none; gap:.5rem; padding:0; }
+.hymn-featured a { display:inline-flex; min-height:44px; align-items:center; padding:.42rem .75rem; border:1px solid currentColor; border-radius:1rem; font-weight:700; }

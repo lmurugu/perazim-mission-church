@@ -18,6 +18,8 @@ import re
 import sys
 from pathlib import Path
 from sankey_index import fill as fill_sankey
+from hymn_lyrics import full_hymns, hymn_aliases
+from resource_library import website_items, categories
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://lmurugu.github.io/perazim-mission-church/"
@@ -278,7 +280,7 @@ def jsonld(key, cfg, main_html):
                        "name": NAME, "inLanguage": "en", "publisher": {"@id": SITE + "#church"}})
     elif not cfg.get("noindex"):
         crumbs = [("Home", SITE)]
-        if key == "hymns/sankey":
+        if key.startswith("hymns/"):
             crumbs.append(("Hymns", page_url("hymns")))
         crumbs.append((cfg["nav"] or cfg["kicker"], url))
         blocks.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -299,6 +301,16 @@ def jsonld(key, cfg, main_html):
                 ]}
         if key == "hymns/sankey":
             wp["@type"] = "CollectionPage"
+        if row := cfg.get("lyric"):
+            wp["inLanguage"] = row["language"]
+            wp["mainEntity"] = {
+                "@type": "CreativeWork", "name": row["title"], "inLanguage": row["language"],
+                "url": url, "isBasedOn": row["source_url"],
+            }
+            if row.get("writer"):
+                wp["mainEntity"]["author"] = {"@type": "Person", "name": row["writer"]}
+            if aliases := hymn_aliases(row):
+                wp["mainEntity"]["alternateName"] = aliases
         if key == "about":
             wp["@type"] = "AboutPage"
         if key == "contact":
@@ -312,7 +324,7 @@ def jsonld(key, cfg, main_html):
                 qa.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
             if qa:
                 blocks.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa})
-    return "\n".join('<script type="application/ld+json">\n' + json.dumps(b, indent=2, ensure_ascii=False) + "\n</script>" for b in blocks)
+    return "\n".join('<script type="application/ld+json">\n' + json.dumps(b, indent=2, ensure_ascii=False).replace("<", r"\u003c") + "\n</script>" for b in blocks)
 
 
 def render_head(key, cfg, main_html):
@@ -325,6 +337,8 @@ def render_head(key, cfg, main_html):
     robots = "noindex" if cfg.get("noindex") else "index, follow, max-image-preview:large"
     t, d = esc(cfg["title"]), esc(cfg["desc"])
     hero_img = f"{p}assets/life/life-1.webp" if key == "" else f"{p}assets/church-photos/{ART_FILE[cfg['art']]}.webp"
+    if cfg.get("lyric"):
+        hero_img = None
     lines = [
         '<meta charset="UTF-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
@@ -353,7 +367,7 @@ def render_head(key, cfg, main_html):
         f'<meta name="twitter:title" content="{t}">',
         f'<meta name="twitter:description" content="{d}">',
         f'<meta name="twitter:image" content="{img}">',
-        f'<link rel="preload" as="image" href="{hero_img}" type="image/webp" fetchpriority="high">',
+        f'<link rel="preload" as="image" href="{hero_img}" type="image/webp" fetchpriority="high">' if hero_img else "",
         '<link rel="preconnect" href="https://fonts.googleapis.com">',
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={fam}&display=swap">',
@@ -368,7 +382,7 @@ def render_head(key, cfg, main_html):
         "</script>",
         jsonld(key, cfg, main_html),
     ]
-    return "\n".join("  " + l if not l.startswith("<script type") else l for l in lines)
+    return "\n".join("  " + l if not l.startswith("<script type") else l for l in lines if l)
 
 
 # ----------------------------------------------------------------- header / hero / footer
@@ -557,21 +571,70 @@ def split_main(text):
 def breadcrumbs(key, cfg):
     if not key or cfg.get("noindex"):
         return ""
-    parent = f'<li><a href="{prefix(key,cfg)}hymns/">Hymns</a></li>' if key == "hymns/sankey" else ""
+    parent = f'<li><a href="{prefix(key,cfg)}hymns/">Hymns</a></li>' if key.startswith("hymns/") else ""
     return (f'<nav class="page-crumbs" aria-label="Breadcrumb"><ol>'
             f'<li><a href="{prefix(key,cfg)}">Home</a></li>{parent}'
             f'<li aria-current="page">{esc(cfg["nav"] or cfg["kicker"])}</li></ol></nav>')
 
 
-def build_page(key, cfg):
+def lyric_config(row):
+    title = row["title"]
+    suffix = " Lyrics | Perazim"
+    page_title = title + suffix if len(title + suffix) <= 70 else title + " Lyrics"
+    if len(page_title) > 70:
+        page_title = title[:60].rstrip() + "… Lyrics"
+    desc = f"Read the full lyrics of {title}"
+    if row.get("writer") and len(desc) + len(row["writer"]) <= 120:
+        desc += f" by {row['writer']}"
+    desc += ". Find the historical hymn source and more hymns at Perazim Mission Church."
+    if len(desc) > 165:
+        desc = f"Read the full historical lyrics of {title[:100]}. Includes the original source and related hymns."
+    return {"title":page_title, "nav":title, "desc":desc, "art":"sermon-on-the-mount",
+            "social_image":"assets/resources/hymns-social.jpg",
+            "social_alt":"Illustrated instruments and a lamp for the Perazim hymn library",
+            "lastmod":"2026-12-12", "lyric":row}
+
+
+def lyric_main(key, row, related):
+    lang = row["language"]
+    title = esc(row["title"])
+    topic, _ = categories("hymns")[row["topic"]]
+    meta = " · ".join(esc(v) for v in (row.get("writer"),row.get("year"),topic) if v)
+    aliases = hymn_aliases(row)
+    aka = '<p class="resource-note">Also known as: ' + ", ".join(esc(s) for s in aliases) + '</p>' if aliases else ""
+    stanzas = []
+    for i, stanza in enumerate(re.split(r"\n[ \t]*\n+", row["lyrics"].strip()), 1):
+        lines = stanza.splitlines()
+        label = lines.pop(0).strip().removesuffix(":") if re.fullmatch(r"(?:Verse(?: \d+)?|Refrain|Chorus|Stanza \d+)[:.]?", lines[0], re.I) and len(lines)>1 else ""
+        heading = f'<h3>{esc(label)}</h3>' if label else ""
+        stanzas.append(f'<div class="lyric-stanza">{heading}<p>{"<br>".join(esc(line) for line in lines)}</p></div>')
+    siblings = "".join(f'<li><a href="../{slug}/">{esc(other["title"])}</a></li>' for slug,other in related)
+    hero = f'<header class="lyric-heading" lang="{lang}"><p class="resource-note">Hymn lyrics · {"Kiswahili" if lang=="sw" else "English"}</p><h1>{title}</h1><p>{meta}</p>{aka}</header>'
+    rest = f"""
+    <article class="lyric-sheet" aria-labelledby="full-lyrics">
+      <h2 id="full-lyrics">Lyrics</h2>
+      <div lang="{lang}">{"".join(stanzas)}</div>
+      <h2>About this version</h2>
+      <p>{esc(row["provenance"])}</p>
+      <p><a href="{esc(row["source_url"])}">Read the source edition</a></p>
+      <h2>More hymns</h2>
+      <ul>{siblings}<li><a href="../">Search all hymns</a></li><li><a href="../sankey/">Open the Sankey hymnal</a></li></ul>
+    </article>
+  """
+    return hero, rest
+
+
+def build_page(key, cfg, related=(), lyrics=()):
     f = page_file(key)
-    old = f.read_text()
-    rest = split_main(old)
+    row = cfg.get("lyric")
+    if row:
+        hero, rest = lyric_main(key, row, related)
+    else:
+        rest = split_main(f.read_text())
+        hero = render_home_hero(cfg) if key == "" else render_hero(key, cfg)
     if key == "hymns/sankey":
-        rest = fill_sankey(rest)
+        rest = fill_sankey(rest, lyrics)
     p = prefix(key, cfg)
-    hero = render_home_hero(cfg) if key == "" else render_hero(key, cfg)
-    page_class = "home" if key == "" else "inner"
     crumb = breadcrumbs(key, cfg)
     crumb_markup = "    " + crumb + "\n" if crumb else ""
     html = f'''<!DOCTYPE html>
@@ -579,7 +642,7 @@ def build_page(key, cfg):
 <head>
 {render_head(key, cfg, rest)}
 </head>
-<body class="page-{key.replace(".html", "").replace("/", "-") or "home"}">
+<body class="page-{key.replace(".html", "").replace("/", "-") or "home"}{" page-hymn-lyrics" if row else ""}">
   <!-- Generated by scripts/sync_site.py: head, header, hero and footer. Edit scripts/sync_site.py, not these regions. -->
   {render_header(key, cfg)}
   {MAIN_OPEN}
@@ -594,9 +657,9 @@ def build_page(key, cfg):
     return f, html
 
 
-def sitemap():
+def sitemap(lyric_pages):
     rows = []
-    for key, cfg in PAGES.items():
+    for key, cfg in (PAGES | lyric_pages).items():
         if cfg.get("noindex"):
             continue
         pri = "1.0" if key == "" else "0.8" if key in ("visit", "sermons", "give", "about", "contact", "ministries") else "0.6"
@@ -623,14 +686,31 @@ def manifest():
 def main():
     check = "--check" in sys.argv
     outputs = {}
+    lyrics = list(full_hymns(website_items(ROOT, "hymns", [])))
     for key, cfg in PAGES.items():
         f = page_file(key)
         if not f.exists():
             print(f"skip {key or 'home'}: {f.relative_to(ROOT)} does not exist yet")
             continue
-        path, html = build_page(key, cfg)
+        path, html = build_page(key, cfg, lyrics=lyrics)
         outputs[path] = html
-    outputs[ROOT / "sitemap.xml"] = sitemap()
+    lyric_pages = {}
+    for slug, row in lyrics:
+        key = "hymns/" + slug
+        cfg = lyric_config(row)
+        lyric_pages[key] = cfg
+        related = sorted(((other_slug, other) for other_slug, other in lyrics
+                          if other_slug != slug and other["language"] == row["language"]),
+                         key=lambda result: (result[1]["topic"] != row["topic"], result[1]["title"].casefold()))[:4]
+        path, markup = build_page(key, cfg, related)
+        outputs[path] = markup
+    for file in (ROOT / "hymns").glob("*/index.html"):
+        if file not in outputs and " page-hymn-lyrics" in file.read_text(encoding="utf-8"):
+            if check:
+                print(f"Removed lyric still has a generated page: {file.relative_to(ROOT)}")
+                sys.exit(1)
+            file.unlink()
+    outputs[ROOT / "sitemap.xml"] = sitemap(lyric_pages)
     outputs[ROOT / "manifest.webmanifest"] = manifest()
     outputs[ROOT / "robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n"
     stale = []
@@ -638,6 +718,7 @@ def main():
         if not path.exists() or path.read_text() != text:
             stale.append(path.relative_to(ROOT))
             if not check:
+                path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(text)
     if check:
         if stale:

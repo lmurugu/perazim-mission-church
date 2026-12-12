@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 import re
+import unicodedata
 
 SOURCE = Path(__file__).parent / "sources" / "sankey-1921-index.md"
 SCAN = "https://archive.org/details/sacredsongssolos00sank"
@@ -41,9 +42,30 @@ def parse():
     return themes, groups
 
 
-def render():
+def folded(value):
+    words = re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", value).casefold())
+    return " ".join(words) if len(words) >= 4 else ""
+
+
+def local_versions(lyrics):
+    choices = {}
+    for slug, item in lyrics:
+        if item["language"] != "en":
+            continue
+        lines = [line.strip() for line in item["lyrics"].splitlines()
+                 if line.strip() and not re.fullmatch(r"(Verse|Stanza) \d+:?", line.strip(), re.I)]
+        if not lines:
+            continue
+        for value in (item["title"], lines[0]):
+            if key := folded(value):
+                choices.setdefault(key, set()).add(slug)
+    return {key: next(iter(slugs)) for key, slugs in choices.items() if len(slugs) == 1}
+
+
+def render(lyrics=()):
     themes, groups = parse()
     e = escape
+    versions = local_versions(lyrics)
     out = [OPEN, '<div data-resource-library="hymns" data-library-limit="8" class="sankey-library">',
            '<div class="resource-controls" data-library-controls hidden>',
            '<label for="sankey-search">Search by hymn number or first line</label>',
@@ -59,16 +81,20 @@ def render():
         out.extend([f'<section class="sankey-group" id="{slug}" data-resource-group="{slug}" aria-labelledby="{slug}-title">',
                     f'<h3 id="{slug}-title">{e(title)}</h3><p class="resource-note">Hymns {a}–{b}</p>',
                     f'<ol class="sankey-list" start="{a}">'])
-        out.extend(
-            f'<li id="hymn-{n}" data-resource-card data-library-number="{n}"><span class="sankey-number" aria-hidden="true">{n}</span>'
-            f'<a href="{SCAN}/page/n{leaf}/mode/1up" aria-label="Open scanned page for hymn {n}: {e(first)}">{e(first)}</a></li>'
-            for n,first,leaf in groups[title])
+        for n, first, leaf in groups[title]:
+            lyric = versions.get(folded(first))
+            scan = f'<a href="{SCAN}/page/n{leaf}/mode/1up" aria-label="Open scanned page for hymn {n}: {e(first)}">{e(first)}</a>'
+            if lyric:
+                scan = f'<div>{scan}<a class="sankey-local-link" href="../{lyric}/">Read lyrics on Perazim</a></div>'
+            out.append(
+                f'<li id="hymn-{n}" data-resource-card data-library-number="{n}">'
+                f'<span class="sankey-number" aria-hidden="true">{n}</span>{scan}</li>')
         out.append('</ol><button class="btn btn-secondary" type="button" data-library-more hidden>Show more</button></section>')
     out.extend(['</div>', CLOSE])
     return "\n".join(out)
 
 
-def fill(html):
+def fill(html, lyrics=()):
     if html.count(OPEN) != 1 or html.count(CLOSE) != 1:
         raise ValueError("Sankey page must contain exactly one generated index block")
-    return html.split(OPEN, 1)[0] + render() + html.split(CLOSE, 1)[1]
+    return html.split(OPEN, 1)[0] + render(lyrics) + html.split(CLOSE, 1)[1]

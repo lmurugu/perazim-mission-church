@@ -2,10 +2,10 @@ name: Content feed
 
 on:
   pull_request:
-    paths: ["data/**", "scripts/build_data.py", "scripts/resource_library.py", "**/*.html"]
+    paths: ["data/**", "scripts/build_data.py", "scripts/resource_library.py", "scripts/hymn_lyrics.py", "**/*.html"]
   push:
     branches: [main]
-    paths: ["data/**", "scripts/build_data.py", "scripts/resource_library.py", "**/*.html"]
+    paths: ["data/**", "scripts/build_data.py", "scripts/resource_library.py", "scripts/hymn_lyrics.py", "**/*.html"]
 
 permissions:
   contents: read
