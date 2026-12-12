@@ -1,11 +1,18 @@
 {
+  "riddle_1": [
+    "Methuselah"
+  ],
   "riddle_2": [
     "a dead lion with honey",
-    "a lion carcass with honey"
+    "a lion carcass with honey",
+    "Honey in a dead lion",
+    "Honey inside a lion"
   ],
   "riddle_4": [
     "Balaam’s ass",
-    "the donkey of Balaam"
+    "the donkey of Balaam",
+    "Balaam’s donkey",
+    "The donkey"
   ],
   "riddle_5": [
     "Baal Perazim",
@@ -19,7 +26,9 @@
   ],
   "riddle_8": [
     "the boy",
-    "a boy with five loaves and two fish"
+    "a boy with five loaves and two fish",
+    "The boy",
+    "The boy with five loaves and two fish"
   ],
   "riddle_perazim_003": [
     "Miriam",
@@ -336,60 +345,111 @@
     "Jairus’s daughter was raised"
   ],
   "riddle_perazim_141": [
-    "Siloam"
+    "Siloam",
+    "Pool of Siloam"
   ],
   "riddle_perazim_142": [
     "the merchant",
-    "the pearl merchant"
+    "the pearl merchant",
+    "The merchant",
+    "A merchant",
+    "The pearl merchant"
   ],
   "riddle_perazim_143": [
-    "the Pharisee"
+    "the Pharisee",
+    "Pharisee",
+    "The Pharisee"
   ],
   "riddle_perazim_144": [
-    "the importunate widow"
+    "the importunate widow",
+    "A widow",
+    "The widow",
+    "Persistent widow"
   ],
   "riddle_perazim_145": [
     "the friend at midnight",
-    "the man asking for three loaves"
+    "the man asking for three loaves",
+    "The neighbour",
+    "The neighbor",
+    "The man who asked for bread"
   ],
   "riddle_perazim_146": [
     "the wedding banquet",
-    "the parable of the wedding feast"
+    "the parable of the wedding feast",
+    "The wedding feast",
+    "The wedding banquet",
+    "The parable of the wedding feast"
   ],
   "riddle_perazim_147": [
     "the vineyard owner",
-    "the owner of the vineyard"
+    "the owner of the vineyard",
+    "The owner",
+    "Vineyard owner",
+    "The vineyard owner"
   ],
   "riddle_perazim_148": [
     "thankful prayer",
-    "praying with thanksgiving"
+    "praying with thanksgiving",
+    "Pray and give thanks",
+    "Prayer and thanksgiving",
+    "Pray with thanks"
   ],
   "riddle_perazim_149": [
     "cheerful giving",
-    "generous giving"
+    "generous giving",
+    "Give generously",
+    "Give gladly",
+    "Give cheerfully",
+    "Generous giving",
+    "Cheerful giving"
   ],
   "riddle_perazim_150": [
     "the inward man",
-    "the inner self"
+    "the inner self",
+    "Inner person",
+    "The inner self"
   ],
   "riddle_perazim_151": [
     "an incorruptible crown",
-    "a crown that will not perish"
+    "a crown that will not perish",
+    "A crown",
+    "A lasting crown",
+    "A crown that lasts forever",
+    "A crown that will not perish"
   ],
   "riddle_perazim_152": [
-    "the helmet of salvation"
+    "the helmet of salvation",
+    "A helmet",
+    "The helmet",
+    "The helmet of salvation"
+  ],
+  "riddle_perazim_153": [
+    "Living stones"
   ],
   "riddle_perazim_154": [
     "a man looking in a mirror",
-    "looking in a mirror"
+    "looking in a mirror",
+    "A mirror",
+    "A looking glass",
+    "Mirror"
+  ],
+  "riddle_perazim_156": [
+    "The widow",
+    "Widow of Zarephath",
+    "The widow at Zarephath"
   ],
   "riddle_perazim_158": [
     "a Roman centurion",
-    "the centurion"
+    "the centurion",
+    "The centurion",
+    "A Roman officer",
+    "The officer",
+    "A centurion"
   ],
   "riddle_perazim_159": [
     "Paul",
-    "the apostle Paul"
+    "the apostle Paul",
+    "The apostle Paul"
   ],
   "riddle_perazim_162": [
     "Sea of Galilee",
@@ -1152,5 +1212,312 @@
   "riddle_perazim_624": [
     "two bears",
     "two she-bears"
+  ],
+  "riddle_perazim_767": [
+    "Dry bread",
+    "Old bread",
+    "Dry, crumbly bread"
+  ],
+  "riddle_perazim_768": [
+    "An altar",
+    "An altar of witness",
+    "Altar of witness",
+    "The altar"
+  ],
+  "riddle_perazim_769": [
+    "Kishon",
+    "Kishon River",
+    "River Kishon"
+  ],
+  "riddle_perazim_770": [
+    "The city gates",
+    "The gates",
+    "Gaza’s gates"
+  ],
+  "riddle_perazim_771": [
+    "Barley"
+  ],
+  "riddle_perazim_772": [
+    "A sandal",
+    "Sandal",
+    "His sandal"
+  ],
+  "riddle_perazim_773": [
+    "Eli",
+    "The priest Eli"
+  ],
+  "riddle_perazim_774": [
+    "Cows",
+    "Two cows",
+    "Two milk cows"
+  ],
+  "riddle_perazim_775": [
+    "Eben-ezer"
+  ],
+  "riddle_perazim_776": [
+    "A harp",
+    "A lyre",
+    "Harp",
+    "Lyre",
+    "A stringed instrument"
+  ],
+  "riddle_perazim_777": [
+    "A piece of Saul’s robe",
+    "A corner of his robe",
+    "The corner of Saul’s robe"
+  ],
+  "riddle_perazim_778": [
+    "Beyond the boy",
+    "Past the boy",
+    "Farther than the boy",
+    "Further than the boy"
+  ],
+  "riddle_perazim_779": [
+    "A water jar",
+    "His water jar",
+    "Water jar",
+    "A jar of water"
+  ],
+  "riddle_perazim_780": [
+    "Obed-edom",
+    "Obed Edom"
+  ],
+  "riddle_perazim_781": [
+    "A lamb",
+    "A female lamb",
+    "A little lamb",
+    "A ewe lamb",
+    "The lamb"
+  ],
+  "riddle_perazim_782": [
+    "Bethlehem’s well",
+    "The well at Bethlehem",
+    "A well in Bethlehem",
+    "The well by the gate of Bethlehem"
+  ],
+  "riddle_perazim_783": [
+    "Wisdom",
+    "An understanding heart",
+    "Understanding",
+    "Discernment",
+    "Wisdom to judge"
+  ],
+  "riddle_perazim_784": [
+    "Boaz"
+  ],
+  "riddle_perazim_785": [
+    "Water",
+    "A jar of water"
+  ],
+  "riddle_perazim_786": [
+    "A vineyard",
+    "Naboth’s vineyard",
+    "A grape vineyard"
+  ],
+  "riddle_perazim_787": [
+    "Horses and chariots of fire",
+    "Fiery horses and chariots"
+  ],
+  "riddle_perazim_788": [
+    "Four men with a skin disease",
+    "Four men with leprosy",
+    "Four lepers",
+    "The four lepers"
+  ],
+  "riddle_perazim_789": [
+    "Elisha",
+    "Elisha’s bones"
+  ],
+  "riddle_perazim_790": [
+    "The book of the Law",
+    "The Law",
+    "The Book of the Law of the Lord"
+  ],
+  "riddle_perazim_791": [
+    "Darius",
+    "King Darius"
+  ],
+  "riddle_perazim_792": [
+    "Crying",
+    "Weeping",
+    "The older people crying",
+    "The sound of people weeping"
+  ],
+  "riddle_perazim_793": [
+    "God",
+    "The God of heaven",
+    "God of heaven"
+  ],
+  "riddle_perazim_794": [
+    "Asaph"
+  ],
+  "riddle_perazim_795": [
+    "To keep working",
+    "To keep building the wall",
+    "He was doing important work",
+    "He was working on the wall",
+    "The work would stop"
+  ],
+  "riddle_perazim_796": [
+    "On their roofs",
+    "On the roof",
+    "On the rooftops",
+    "On their houses",
+    "Their roofs"
+  ],
+  "riddle_perazim_797": [
+    "A golden sceptre",
+    "His gold sceptre",
+    "A gold scepter",
+    "The king’s golden scepter",
+    "A sceptre",
+    "A scepter"
+  ],
+  "riddle_perazim_798": [
+    "A book of records",
+    "The king’s records",
+    "The chronicles",
+    "The royal record",
+    "The record of important events"
+  ],
+  "riddle_perazim_799": [
+    "Zophar"
+  ],
+  "riddle_perazim_800": [
+    "Elihu"
+  ],
+  "riddle_perazim_801": [
+    "The living God",
+    "God"
+  ],
+  "riddle_perazim_802": [
+    "The moon and the stars",
+    "Moon and stars",
+    "The moon and stars"
+  ],
+  "riddle_perazim_803": [
+    "Honey",
+    "Honeycomb",
+    "Honey from a honeycomb"
+  ],
+  "riddle_perazim_804": [
+    "Rod and staff",
+    "His rod and his staff",
+    "A rod and a staff",
+    "His rod and staff"
+  ],
+  "riddle_perazim_805": [
+    "A refuge and strength"
+  ],
+  "riddle_perazim_806": [
+    "Peace"
+  ],
+  "riddle_perazim_807": [
+    "Sparrow and swallow",
+    "A sparrow and a swallow",
+    "The sparrow and the swallow"
+  ],
+  "riddle_perazim_808": [
+    "East and west",
+    "East to west",
+    "From east to west"
+  ],
+  "riddle_perazim_809": [
+    "Give their worries to God",
+    "Give their burden to God",
+    "Give their burden to the Lord",
+    "Cast your burden on the Lord"
+  ],
+  "riddle_perazim_810": [
+    "The Lord",
+    "God",
+    "The maker of heaven and earth",
+    "The Lord who made heaven and earth"
+  ],
+  "riddle_perazim_811": [
+    "Arrows",
+    "A warrior’s arrows"
+  ],
+  "riddle_perazim_813": [
+    "Open correction",
+    "An honest rebuke",
+    "Open rebuke"
+  ],
+  "riddle_perazim_814": [
+    "Honeycomb",
+    "A honeycomb",
+    "Honey from a honeycomb"
+  ],
+  "riddle_perazim_815": [
+    "Gold apples",
+    "Apples made of gold"
+  ],
+  "riddle_perazim_816": [
+    "A dog",
+    "Dog"
+  ],
+  "riddle_perazim_817": [
+    "Walls",
+    "City walls",
+    "The walls",
+    "The city walls"
+  ],
+  "riddle_perazim_818": [
+    "Lemuel"
+  ],
+  "riddle_perazim_819": [
+    "Birth and death",
+    "Being born and dying",
+    "Born and die"
+  ],
+  "riddle_perazim_820": [
+    "Planting and harvesting",
+    "Planting and gathering crops",
+    "Sowing and harvesting"
+  ],
+  "riddle_perazim_821": [
+    "Quietness",
+    "Quiet",
+    "Peace and quiet"
+  ],
+  "riddle_perazim_822": [
+    "Dead flies",
+    "Flies"
+  ],
+  "riddle_perazim_823": [
+    "Goads and nails",
+    "A goad and nails",
+    "Pointed sticks and nails"
+  ],
+  "riddle_perazim_824": [
+    "Foxes",
+    "Little foxes",
+    "Small foxes"
+  ],
+  "riddle_perazim_825": [
+    "A seal",
+    "Seal"
+  ],
+  "riddle_perazim_826": [
+    "Bezer"
+  ],
+  "riddle_perazim_827": [
+    "Moab"
+  ],
+  "riddle_perazim_828": [
+    "The jars were full",
+    "All the jars were full",
+    "There were no empty jars left",
+    "No empty jars"
+  ],
+  "riddle_perazim_829": [
+    "An upstairs room",
+    "An upper room",
+    "Upstairs",
+    "A room upstairs"
+  ],
+  "riddle_perazim_830": [
+    "A donkey",
+    "Donkey"
   ]
 }

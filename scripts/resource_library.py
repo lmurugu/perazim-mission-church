@@ -20,11 +20,16 @@ CATEGORIES = {
         ("places-objects","Places & objects","A clay lamp and a stone well"),
         ("teachings","Parables & teachings","Mustard sprouts beside a sunny footpath")],
     "jokes": [
+        ("curious-johnny","Curious Johnny","A classroom chalkboard and an open book"),
+        ("church-leaders","Pastors & priests","A church with a glowing doorway"),
+        ("lawyers","Lawyers & court","A courthouse and a wooden gavel"),
+        ("heaven-and-hell","Heaven & hell","A gold and purple sky around a doorway"),
         ("church-life","Church life","A welcoming church door and a cup of coffee"),
         ("bible-wordplay","Bible wordplay","A clay jar, an olive twig and a blank scroll"),
         ("family-classroom","Sunday school & family","Colourful pencils and small classroom chairs"),
         ("music-worship","Music & worship","A tambourine and a harp in warm light")],
 }
+JOKE_SVG_TOPICS = {"curious-johnny", "church-leaders", "lawyers", "heaven-and-hell"}
 LABELS = {"hymns":"hymns", "riddles":"riddles", "jokes":"jokes"}
 BASE_RIDDLES = {
     "riddle_1":("people","Genesis 5:21–27"),
@@ -180,11 +185,28 @@ def html_library(tab,items):
         if links:
             controls += ['<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3>'
                          f'<ul>{links}</ul></section>']
+    if tab == "jokes":
+        picks = (
+            ("joke_perazim_short_20261213_008", "The paper bridge"),
+            ("joke_perazim_short_20261213_021", "Two extra chairs"),
+            ("joke_perazim_short_20261213_038", "Who gets the blanket?"),
+            ("joke_perazim_short_20261213_045", "The mixed-up signs"),
+        )
+        ids = {item["id"] for item in items}
+        links = "".join(f'<li><a href="#{rid}">{esc(label)}</a></li>' for rid, label in picks if rid in ids)
+        if links:
+            controls.extend([
+                '<section class="hymn-featured" id="clean-jokes" aria-labelledby="short-jokes-title">',
+                '<h3 id="short-jokes-title">Start here: short, clean jokes</h3>',
+                '<p>Short setups, simple words and jokes the whole family can share.</p>',
+                f'<ul>{links}</ul></section>',
+            ])
     controls+=['<nav class="resource-topics" aria-label="Browse by topic">']
     for key,(label,alt) in categories(tab).items():
         rows=used[key]
         if not rows: continue
-        controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.webp" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
+        extension = "svg" if tab == "jokes" and key in JOKE_SVG_TOPICS else "webp"
+        controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.{extension}" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
     if tab=="riddles":
         controls+=['</nav>',
                    '<section class="riddle-progress" aria-labelledby="riddle-progress-title" data-riddle-progress hidden>'

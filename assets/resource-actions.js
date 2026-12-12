@@ -156,7 +156,8 @@
   function openSharedCard() {
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
-    const card = id && document.getElementById(id);
+    if (!id) return;
+    const card = document.getElementById(id);
     if (!card?.matches('details[data-resource-card]') || !lib.contains(card)) return;
     card.open = true;
     itemActions(card);

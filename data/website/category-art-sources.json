@@ -58,5 +58,25 @@
     "asset": "assets/resources/jokes-music-worship.webp",
     "generation": "exec-6330db0f-24cb-4646-9814-703f65c424f0.png",
     "sha256": "fee3541c67c936ee5243e31409f5d6b7cc690e1a485ffb9895ba0ff7d3146cf9"
+  },
+  {
+    "asset": "assets/resources/jokes-church-leaders.svg",
+    "generation": "Original Perazim SVG: December 2026 plain-language collection",
+    "sha256": "932fcf5028b68c9365547ee8715b5c6c677345843f6e9c4fe25c367843259ca2"
+  },
+  {
+    "asset": "assets/resources/jokes-curious-johnny.svg",
+    "generation": "Original Perazim SVG: December 2026 plain-language collection",
+    "sha256": "26628899b5fb9216d96cee6f48a658c52664640989f797c3a3345749ba2d26ab"
+  },
+  {
+    "asset": "assets/resources/jokes-heaven-and-hell.svg",
+    "generation": "Original Perazim SVG: December 2026 plain-language collection",
+    "sha256": "3c5cd7e2422805e94b8ecb0b0e90aadd0bdd33f94aced1c851121ed18a9e5485"
+  },
+  {
+    "asset": "assets/resources/jokes-lawyers.svg",
+    "generation": "Original Perazim SVG: December 2026 plain-language collection",
+    "sha256": "e6bb679fd52b312608804564c5e1bd69e8c6a5b4eacb2521474867296a42a9bf"
   }
 ]

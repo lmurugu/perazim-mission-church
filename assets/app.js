@@ -131,7 +131,7 @@
 (function () {
   'use strict';
   if (!document.querySelector('[data-resource-library], .lyric-heading')) return;
-  const url = new URL('resource-actions.js?v=1', document.currentScript.src).href;
+  const url = new URL('resource-actions.js?v=2', document.currentScript.src).href;
   function loadActions() {
     const script = document.createElement('script');
     script.src = url;

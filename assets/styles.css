@@ -912,7 +912,7 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
 .resource-controls :is(input,select) { grid-column:2;font:inherit;color:inherit;background:inherit;border-radius:.65rem;border:1px solid currentColor;min-width:0;min-height:44px;padding:.35rem .55rem; }
 .resource-controls input:focus-visible,.resource-controls select:focus-visible,.resource-topic:focus-visible { outline:3px solid #df7d30;outline-offset:3px; }
 .resource-count { font-size:.94rem;font-weight:700; }
-.resource-group,#list { scroll-margin-top: calc(var(--nav-h) + 1.2rem); }
+.resource-group,#list,#clean-jokes { scroll-margin-top: calc(var(--nav-h) + 1.2rem); }
 .resource-group { margin-top:1.2rem; }
 .resource-group h3 { font-size:clamp(1.3rem,2.8vw,1.75rem);margin:.65rem 0; }
 .resource-card { margin:.5rem 0;scroll-margin-top:calc(var(--nav-h) + .8rem); }
