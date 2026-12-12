@@ -177,7 +177,7 @@ PAGES = {
         nav="Bible riddles", art="good-samaritan", art_pos="60% 50%",
         kicker="Explore Scripture", h1="Bible riddles <em>with answers</em>",
         lead="Try a Bible clue or a puzzle from everyday life around Embu. Give your answer first, then see why the solution works.",
-        ctas=[("primary", "Try a riddle", "#start-here", False), ("secondary", "More for the family", "./#family", False)],
+        ctas=[("primary", "Try a riddle", "#list", False), ("secondary", "More for the family", "./#family", False)],
         verse=("Jesus taught in stories", "It is the glory of God to conceal things, but the glory of kings is to search things out.", "Proverbs 25:2 (ESV)"),
     ),
     "jokes": dict(
@@ -196,7 +196,7 @@ PAGES = {
         lastmod="2026-12-13", nav="Short stories", art="good-samaritan",
         kicker="Read together", h1="Christian <em>short stories</em>",
         lead="Stories worth reading aloud, from familiar places around Embu to the work of Kenyan storytellers. True stories and adaptations are marked.",
-        ctas=[("primary", "Find a story", "#start-here", False), ("secondary", "Family resources", "./#family", False)],
+        ctas=[("primary", "Find a story", "#list", False), ("secondary", "Family resources", "./#family", False)],
     ),
     "facts": dict(
         title="Mind-Blowing Facts, Nature and Faith | Perazim",
@@ -204,7 +204,7 @@ PAGES = {
         lastmod="2026-12-13", nav="Mind-blowing facts", art="prodigal-son",
         kicker="Stay curious", h1="Mind-blowing <em>facts</em>",
         lead="Start close to home. Find out what the Tana does after rain, what grows on the mountain above us, and what Kenya can teach us about the wider world. Follow the source on each card.",
-        ctas=[("primary", "Explore the facts", "#start-here", False), ("secondary", "Family resources", "./#family", False)],
+        ctas=[("primary", "Explore the facts", "#list", False), ("secondary", "Family resources", "./#family", False)],
     ),
     "privacy": dict(
         title="Privacy | Perazim Mission Church, Embu",

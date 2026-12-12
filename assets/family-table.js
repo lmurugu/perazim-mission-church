@@ -19,6 +19,11 @@
     return url.href;
   }
   show();
+  function openRequestedTable() {
+    if (location.hash === '#family-table' || requested >= 0) table.open = true;
+  }
+  openRequestedTable();
+  window.addEventListener('hashchange', openRequestedTable);
   table.querySelector('[data-table-actions]').hidden = false;
   next.addEventListener('click', () => {
     index = (index + 1) % packs.length;

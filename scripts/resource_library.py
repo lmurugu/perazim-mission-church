@@ -244,22 +244,14 @@ def html_library(tab,items):
         if links:
             controls += ['<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3>'
                          f'<ul>{links}</ul></section>']
-    if tab in {"jokes", "riddles", "stories", "facts"}:
-        starter = {
-            "jokes": ("clean-jokes", "Try these first", "Pick one to tell after Sunday service."),
-            "riddles": ("start-here", "Can you solve one?", "Try it yourself or read the clue aloud to someone."),
-            "stories": ("start-here", "Three to read aloud", "Pick a true story, a local scene or a credited adaptation."),
-            "facts": ("start-here", "Start close to home", "Read the answer, then follow the source if you want to go deeper."),
-        }[tab]
-        picks = [(item["id"], item.get("featureLabel") or item.get("title") or item[text_key(tab)])
-                 for item in items if item.get("featured")][:4]
+    if tab == "jokes":
+        picks = [(item["id"], item.get("title") or item["text"]) for item in items if item.get("featured")][:4]
         links = "".join(f'<li><a href="#{esc(rid)}">{esc(label)}</a></li>' for rid, label in picks)
         if links:
-            anchor, heading, blurb = starter
             controls.extend([
-                f'<section class="hymn-featured editorial-picks" id="{anchor}" aria-labelledby="library-picks-title">',
-                f'<h3 id="library-picks-title">{esc(heading)}</h3>',
-                f'<p>{esc(blurb)}</p>',
+                '<section class="hymn-featured" id="clean-jokes" aria-labelledby="short-jokes-title">',
+                '<h3 id="short-jokes-title">Start here: short, clean jokes</h3>',
+                '<p>Four to try on someone before you read the rest.</p>',
                 f'<ul>{links}</ul></section>',
             ])
     browse_start=len(controls)
