@@ -795,3 +795,15 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
     background-position: center, 68% bottom;
   }
 }
+
+.app-home-cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap;
+  padding: clamp(1.2rem,3.7vw,2.5rem); border-radius: 26px;
+  color: #fff7ff; background: radial-gradient(ellipse at right,#754158,transparent 58%),#301735;
+}
+.app-home-cta .app-home-kicker { color: #ffd1a4; text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 750; margin: 0 0 .36rem; }
+.app-home-cta h2 { color: #fff7ff; font-size: clamp(1.32rem,3.4vw,2.45rem); margin: 0 0 .3rem; }
+.app-home-cta p:last-child { color: #f5e2f3; margin: 0; }
+.app-home-cta .hero-actions { margin: 0; }
+.app-home-cta .btn-secondary { background: transparent; color: #fff7ff; border: 1px solid #e3b7d8; }
+.page-app .app-download-jump { margin-top: .9rem; }
