@@ -408,7 +408,6 @@ def render_app_hero(key, cfg, ctas):
           <h1 class="editorial-title" id="page-title">{cfg["h1"]}</h1>
           <p class="app-launch-lead">{esc(cfg["lead"])}</p>
           <div class="hero-actions">{"".join(ctas)}</div>
-          <p class="app-launch-status"><span aria-hidden="true"></span> Public Android release in preparation</p>
         </div>
         <div class="app-launch-visual" aria-hidden="true">
           <span class="app-campaign-orbit" aria-hidden="true"></span>

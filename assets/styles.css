@@ -877,3 +877,26 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
 .page-app .app-minigame img { max-width:15rem;width:100%;height:auto; }
 .page-app .app-listen-themes { display:grid;grid-template-columns: repeat(2,minmax(0,1fr));gap:.6rem;margin:0 auto .75rem;max-width:28rem; }
 .page-app .app-listen-themes img { display:block;width:100%;height:auto;border-radius:12px;border:1px solid #f7c8b97a;box-shadow:0 10px 19px #1b102755; }
+
+.page-app .app-preview-zoom { display:block; color:inherit; }
+.page-app .app-preview-zoom:focus-visible, .page-app .app-preview-read:focus-visible { outline:3px solid #ffba81;outline-offset:4px;border-radius:8px; }
+.page-app .app-preview-read { display:block;text-align:center;margin:.35rem 0 0;color:#ffe2be;font-size:.85rem;font-weight:750; }
+.page-app .app-preview-phone figcaption { font-size:.82rem; }
+.page-app .app-lamp-board { max-width:19rem; }
+.page-app .app-game-demo-header { font-size:.98rem; }
+.page-app .app-game-tools p { font-size:.92rem; }
+.page-app :is(.app-verse-slots,.app-verse-tokens) button { min-height:46px; font-size:1rem; }
+@media (max-width: 820px) {
+ .page-app .app-preview-card { display:block; padding: clamp(1rem,4vw,1.6rem); }
+ .page-app .app-preview-phone { width:min(86%,19rem); margin:1.1rem auto 0; }
+ .page-app .app-preview-copy > p:last-child { font-size:1.03rem; }
+ .page-app .app-preview-card h3 { font-size:clamp(1.45rem,5.1vw,1.8rem); }
+}
+@media (max-width: 700px) {
+ .page-app .app-launch-visual { width:min(100%,30rem); min-height:clamp(21rem,94vw,30rem); }
+ .page-app .app-campaign-primary { width:56%; left:8%; }
+ .page-app .app-campaign-secondary { width:45%; right:2%; top:17%; }
+ .page-app .app-campaign-chip-one { top:59%; }
+ .page-app .app-campaign-chip-two { top:76%; }
+ .page-app .app-listen-themes { max-width:25rem; gap:.55rem; }
+}
