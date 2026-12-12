@@ -153,7 +153,7 @@ PAGES = {
         desc="Browse English and Kiswahili hymns, read historical lyrics, and find all 1,200 songs in Ira Sankey’s Sacred Songs and Solos.",
         nav="Hymns", art="sermon-on-the-mount", art_pos="50% 30%",
         kicker="Worship library", h1="English &amp; Kiswahili <em>hymns</em>",
-        lead="Find hymns for praise, prayer and the church year. Read historical English lyrics and find references for Kiswahili hymns.",
+        lead="Find hymns for praise, prayer and the church year. Read historical English and Kiswahili lyrics, or follow the source links to other editions.",
         ctas=[("primary", "Browse the hymns", "#list", False), ("secondary", "Browse 1,200 Sankey hymns", "hymns/sankey/", False)],
         verse=("Come with singing", "Make a joyful noise to the Lord, all the earth! Serve the Lord with gladness! Come into his presence with singing!", "Psalm 100:1–2 (ESV)"),
     ),
