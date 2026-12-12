@@ -412,11 +412,11 @@ def render_app_hero(key, cfg, ctas):
         </div>
         <div class="app-launch-visual" aria-hidden="true">
           <span class="app-campaign-orbit" aria-hidden="true"></span>
-          <div class="app-campaign-device app-campaign-secondary"><img src="{p}assets/app-preview/related-passages.webp" alt="" width="480" height="800" decoding="async"></div>
-          <div class="app-campaign-device app-campaign-primary"><img src="{p}assets/app-preview/daily-journey.webp" alt="" width="480" height="701" fetchpriority="high" decoding="async"></div>
+          <div class="app-campaign-device app-campaign-secondary"><img src="{p}assets/app-preview/android-reader.webp" alt="" width="553" height="1060" decoding="async"></div>
+          <div class="app-campaign-device app-campaign-primary"><img src="{p}assets/app-preview/android-journey.webp" alt="" width="553" height="1060" fetchpriority="high" decoding="async"></div>
           <span class="app-campaign-chip app-campaign-chip-one">01 · Daily Journey</span>
-          <span class="app-campaign-chip app-campaign-chip-two">02 · Story Search</span>
-          <span class="app-launch-caption">Real screens · Guest test build</span>
+          <span class="app-campaign-chip app-campaign-chip-two">02 · Bible Reader</span>
+          <span class="app-launch-caption">perazimchurch.org</span>
         </div>
       </div>
     </section>'''
