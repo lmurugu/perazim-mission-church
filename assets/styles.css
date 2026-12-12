@@ -875,3 +875,5 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
 .page-app .app-verse-tokens { min-height:50px;margin:.55rem 0; }
 .page-app :is(.app-verse-slots,.app-verse-tokens) button { min-height:43px;padding:.4rem .65rem;border:0;border-radius:8px;background:#ffe2bb;color:#3d2534;font:inherit;font-weight:800;cursor:pointer; }
 .page-app .app-minigame img { max-width:15rem;width:100%;height:auto; }
+.page-app .app-listen-themes { display:grid;grid-template-columns: repeat(2,minmax(0,1fr));gap:.6rem;margin:0 auto .75rem;max-width:28rem; }
+.page-app .app-listen-themes img { display:block;width:100%;height:auto;border-radius:12px;border:1px solid #f7c8b97a;box-shadow:0 10px 19px #1b102755; }
