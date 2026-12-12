@@ -1,4 +1,5 @@
 """Website-only collections, kept separate from the Android feed."""
+import hashlib
 import html
 import json
 import re
@@ -117,7 +118,8 @@ def rendered_card(tab,item):
         meta += " · " + ("Full lyrics" if lyrics_available else "Source link")
         head=f'<span class="feed-title" lang="{lang}">{esc(item["title"])}</span><span class="feed-meta">{meta}</span>'
         extra=f' data-library-lyrics="{str(lyrics_available).lower()}" data-library-title="{esc(item["title"])}" data-library-aliases="{esc(" ".join(hymn_aliases(item)))}"'
-        body=f'<div class="resource-detail" lang="{lang}"><pre class="feed-lyrics">{esc(item["lyrics"])}</pre>' if item.get("lyrics") else '<div class="resource-detail"><p>Catalogue entry. Lyrics are not hosted here.</p>'
+        preview = "\n".join(item.get("lyrics", "").strip().splitlines()[:5]).rstrip()
+        body=f'<div class="resource-detail" lang="{lang}"><p class="resource-note">Opening lines</p><pre class="feed-lyrics">{esc(preview)}</pre>' if item.get("lyrics") else '<div class="resource-detail"><p>Catalogue entry. Lyrics are not hosted here.</p>'
         if lyrics_available: body+=f'<p><a href="{hymn_slug(item)}/">Open full lyrics: {esc(item["title"])}</a></p>'
         edition=item.get("provenance")
         if edition: body+=f'<p class="resource-reference">{esc(edition)}</p>'
@@ -142,7 +144,11 @@ def html_library(tab,items):
     sr="resource-"+tab
     noun=LABELS[tab]
     used={key:[i for i in items if i.get("topic")==key] for key in categories(tab)}
-    controls=[f'<div data-resource-library="{tab}">']
+    lyric_index = ""
+    if tab=="hymns":
+        revision=hashlib.sha256(json.dumps(items,sort_keys=True).encode()).hexdigest()[:16]
+        lyric_index = f' data-library-lyrics-index="../data/website/hymns.json?v={revision}"'
+    controls=[f'<div data-resource-library="{tab}"{lyric_index}>']
     if tab=="hymns":
         total_full=sum(bool(row.get("lyrics")) for row in items)
         controls += [f'<p class="resource-note">{total_full} full lyric texts, with source links for other editions. Choose “Full lyrics only” to browse just the songs you can read here.</p>']

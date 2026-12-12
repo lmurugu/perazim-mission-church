@@ -293,7 +293,9 @@ def main():
     for f, m in menus.items():
         if m[: len(ref)] != ref:
             err(f.relative_to(ROOT).as_posix(), "menu links differ from the home page menu")
-    # every real page is reachable from the menu
+    # Cache menu-linked parent targets once; large nested lyric collections share one parent.
+    parent_targets = {}
+    # Every real page is reachable from the menu.
     for f in files:
         rel = f.relative_to(ROOT).as_posix()
         if rel in ("404.html", "privacy/index.html"):
@@ -301,10 +303,9 @@ def main():
         if rel not in ref:
             parent = f.parent.parent / "index.html"
             parent_rel = parent.relative_to(ROOT).as_posix()
-            linked_from_parent = parent_rel in ref and parent in pages and any(
-                tag == "a" and resolve(parent, href) == f
-                for tag, attr, href, _ in pages[parent].refs
-            )
+            if parent_rel in ref and parent in pages and parent not in parent_targets:
+                parent_targets[parent] = {resolve(parent, href) for tag, _, href, _ in pages[parent].refs if tag == "a"}
+            linked_from_parent = f in parent_targets.get(parent, ())
             if not linked_from_parent:
                 err(rel, "page is not reachable from the menu or its menu-linked parent")
 

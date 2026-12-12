@@ -27,14 +27,33 @@
       limit:initialLimit
     }));
     let spotlight="";
+    const lyricsUrl=lib.dataset.libraryLyricsIndex;
+    let lyricsState=lyricsUrl?"idle":"unavailable";
+    function loadLyricsIndex() {
+      if(lyricsState!=="idle")return;
+      lyricsState="loading";
+      // The fixed, public file has no visitor query parameters or personal data.
+      fetch(lyricsUrl,{cache:"force-cache",credentials:"same-origin"})
+        .then(r=>{if(!r.ok)throw Error("Lyrics index unavailable");return r.json();})
+        .then(data=>{
+          if(!Array.isArray(data.hymns))throw Error("Invalid lyrics index");
+          const lyrics=new Map(data.hymns.filter(row=>row.rights==="public-domain-text"&&typeof row.lyrics==="string")
+            .map(row=>[row.id,fold(row.lyrics)]));
+          for(const group of groups)for(const card of group.cards)card.lyricText=lyrics.get(card.el.id)||"";
+          lyricsState="ready";filterCards(false);
+        })
+        .catch(()=>{lyricsState="unavailable";filterCards(false);});
+    }
+
     function filterCards(reset) {
       if(reset){groups.forEach(g=>g.limit=initialLimit);spotlight="";}
       const q=fold(term.value).split(" ").filter(Boolean);let total=0;
+      if(q.length)loadLyricsIndex();
       const hymnNumber=q.length===1&&/^\d+$/.test(q[0])?String(Number(q[0])):null;
       for(const g of groups){
         let n=0;
         for(const c of g.cards){
-          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&(!lyricsOnly||!lyricsOnly.checked||c.lyrics)&&(c.number&&hymnNumber?c.number===hymnNumber:q.every(w=>c.text.includes(w)));
+          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&(!lyricsOnly||!lyricsOnly.checked||c.lyrics)&&(c.number&&hymnNumber?c.number===hymnNumber:q.every(w=>c.text.includes(w)||(c.lyricText||"").includes(w)));
           if(show)n++;
           c.el.hidden=!show||(n>g.limit&&c.el.id!==spotlight);
         }
@@ -44,13 +63,14 @@
         if(!g.more.hidden)g.more.textContent=`Show ${Math.min(24,n-g.limit)} more`;
       }
       const unit=total===1?lib.dataset.resourceLibrary.replace(/s$/,""):lib.dataset.resourceLibrary;
-      status.textContent=`${total} ${unit}`;
-      empty.hidden=total>0;
+      const loading=!!q.length&&lyricsState==="loading";
+      status.textContent=loading?`${total} ${unit} · checking full lyrics…`:`${total} ${unit}`;
+      empty.hidden=total>0||loading;
       if(suggestions) {
         const qWords=q.filter(w=>w.length>3);
         const options=suggestions.querySelector("ul");
         options.replaceChildren();
-        if(!total&&qWords.length&&q.length<=8) {
+        if(!loading&&!total&&qWords.length&&q.length<=8) {
           const possible=groups.flatMap(g=>(!topic.value||topic.value===g.label)?g.cards:[])
             .filter(c=>c.title&&(!filter||!filter.value||c.key===filter.value)&&(!lyricsOnly||!lyricsOnly.checked||c.lyrics)
               &&qWords.every(w=>c.titleWords.some(t=>near(w,t))));
