@@ -106,19 +106,60 @@
   </header>
   <main class="main-wrapper" id="main-content">
     <!-- chrome:hero -->
-    <section class="page-hero" aria-labelledby="page-title">
-      <picture class="hero-art"><source srcset="../assets/church-photos/card-visit.webp" type="image/webp"><img src="../assets/church-photos/card-visit.jpg" alt="Church stage with a singer, band and speakers in front of a red and navy backdrop, Perazim Mission Church" width="1280" height="720" fetchpriority="high"></picture>
-      <div class="hero-glaze"></div>
-      <div class="page-hero-inner">
-        <div class="hero-card">
-          <span class="kicker">Perazim Mission Church · Android</span>
-          <h1 id="page-title" class="editorial-title">The <em>Perazim App</em></h1>
-          <p class="page-lead">Read Scripture, play Bible games and stay connected with Perazim Mission Church.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="#download">Download status</a><a class="btn btn-secondary" href="#invites">How invitations work</a></div>
+    <section class="app-launch-hero" aria-labelledby="page-title">
+      <div class="app-launch-inner">
+        <div class="app-launch-content">
+          <p class="app-launch-kicker">Perazim App · Android</p>
+          <h1 class="editorial-title" id="page-title">Make Scripture <em>part of your day.</em></h1>
+          <p class="app-launch-lead">Start with today’s verse. Find the story you half remember. Go deeper when a word catches your attention.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#preview">See Perazim in action</a><a class="btn btn-secondary" href="#download">Android release status</a></div>
+          <p class="app-launch-status"><span aria-hidden="true"></span> Public Android release in preparation</p>
+        </div>
+        <div class="app-launch-visual" aria-hidden="true">
+          <img class="app-launch-screen-secondary" src="../assets/app-preview/related-passages.webp" alt="" width="480" height="800" decoding="async">
+          <img class="app-launch-screen-primary" src="../assets/app-preview/daily-journey.webp" alt="" width="480" height="701" fetchpriority="high" decoding="async">
+          <span class="app-launch-caption">From the guest test build</span>
         </div>
       </div>
     </section>
     <!-- /chrome:hero -->
+<section class="page-section app-product-section" aria-labelledby="preview">
+  <div class="app-product-intro">
+    <span class="app-preview-badge">Preview · Android test build</span>
+    <h2 class="section-heading" id="preview">Open the Bible. Know where to start.</h2>
+    <p class="section-intro">See how Perazim helps you make time for Scripture, find a passage in your own words, and go deeper into what you’re reading.</p>
+  </div>
+  <div class="app-preview-grid">
+    <article class="app-preview-card">
+      <div class="app-preview-copy"><p class="app-preview-kicker">01 · Daily Journey</p>
+      <h3>Start with a moment of Scripture</h3>
+      <p>Open today’s reading, make time for guided prayer, or pick up your reading plan. Prefer to listen? Daily Listen gives you a passage to hear.</p></div>
+      <figure class="app-preview-phone app-preview-phone-home">
+        <img src="../assets/app-preview/daily-journey.webp" width="480" height="701" loading="lazy" decoding="async" alt="Perazim home in dark mode, with the Daily Scripture card and Daily Prayer, Reading Plans and Daily Listen shortcuts">
+        <figcaption>Daily Scripture and Daily Journey</figcaption>
+      </figure>
+    </article>
+    <article class="app-preview-card">
+      <div class="app-preview-copy"><p class="app-preview-kicker">02 · Bible search</p>
+      <h3>Find the story you remember</h3>
+      <p>Try “David and Bathsheba.” Related Passages can take you to 2 Samuel 11 even if those exact words aren’t together in a verse.</p></div>
+      <figure class="app-preview-phone">
+        <img src="../assets/app-preview/related-passages.webp" width="480" height="800" loading="lazy" decoding="async" alt="Bible search for David and Bathsheba, with a Related Passages result for 2 Samuel 11">
+        <figcaption>Related Passages, separate from exact verse matches</figcaption>
+      </figure>
+    </article>
+    <article class="app-preview-card">
+      <div class="app-preview-copy"><p class="app-preview-kicker">03 · Study Library</p>
+      <h3>Go deeper than the verse</h3>
+      <p>Preparing a Bible study? Look up a Strong’s number to see a Greek or Hebrew word, its meaning, and where it appears.</p></div>
+      <figure class="app-preview-phone">
+        <img src="../assets/app-preview/study-library.webp" width="480" height="799" loading="lazy" decoding="async" alt="The Study Library shows Strong’s G0038, its Greek definition and Scripture references">
+        <figcaption>Original-language word study</figcaption>
+      </figure>
+    </article>
+  </div>
+  <p class="app-preview-note">Images show a guest test build. The public Android release is not available yet.</p>
+</section>
 <section class="page-section" aria-labelledby="download">
  <h2 class="section-heading" id="download">Android download status</h2>
  <p class="section-intro">The Android app is not available for public download yet. You can open the official Perazim Downloads folder now. The signed Android installer will be listed here after it passes release checks.</p>

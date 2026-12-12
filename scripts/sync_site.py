@@ -121,10 +121,10 @@ PAGES = {
         title="Perazim Android App | Perazim Mission Church, Embu",
         desc="Official Perazim Android app release status and downloads from Perazim Mission Church.",
         nav="Perazim App", art="prodigal-son",
-        kicker="Perazim Mission Church · Android", h1="The <em>Perazim App</em>",
-        lead="Read Scripture, play Bible games and stay connected with Perazim Mission Church.",
-        ctas=[("primary", "Download status", "#download", False),
-              ("secondary", "How invitations work", "#invites", False)],
+        kicker="Perazim App · Android", h1="Make Scripture <em>part of your day.</em>",
+        lead="Start with today’s verse. Find the story you half remember. Go deeper when a word catches your attention.",
+        ctas=[("primary", "See Perazim in action", "#preview", False),
+              ("secondary", "Android release status", "#download", False)],
     ),
     "next-steps": dict(
         title="Next steps | Perazim Mission Church, Embu",
@@ -399,6 +399,26 @@ def picture(p, slug, alt, eager=True, pos=None):
             f'<img src="{p}assets/church-photos/{f}.jpg" alt="{esc(alt)}" width="1280" height="720" {load}{style}></picture>')
 
 
+def render_app_hero(key, cfg, ctas):
+    p = prefix(key, cfg)
+    return f'''<section class="app-launch-hero" aria-labelledby="page-title">
+      <div class="app-launch-inner">
+        <div class="app-launch-content">
+          <p class="app-launch-kicker">{esc(cfg["kicker"])}</p>
+          <h1 class="editorial-title" id="page-title">{cfg["h1"]}</h1>
+          <p class="app-launch-lead">{esc(cfg["lead"])}</p>
+          <div class="hero-actions">{"".join(ctas)}</div>
+          <p class="app-launch-status"><span aria-hidden="true"></span> Public Android release in preparation</p>
+        </div>
+        <div class="app-launch-visual" aria-hidden="true">
+          <img class="app-launch-screen-secondary" src="{p}assets/app-preview/related-passages.webp" alt="" width="480" height="800" decoding="async">
+          <img class="app-launch-screen-primary" src="{p}assets/app-preview/daily-journey.webp" alt="" width="480" height="701" fetchpriority="high" decoding="async">
+          <span class="app-launch-caption">From the guest test build</span>
+        </div>
+      </div>
+    </section>'''
+
+
 def render_hero(key, cfg):
     p = prefix(key, cfg)
     ctas = []
@@ -406,6 +426,8 @@ def render_hero(key, cfg):
         cls = "btn btn-primary" if kind == "primary" else "btn btn-secondary"
         rel = ' target="_blank" rel="noopener"' if ext else ""
         ctas.append(f'<a class="{cls}" href="{esc(link(href, p))}"{rel}>{esc(label)}</a>')
+    if key == "app":
+        return render_app_hero(key, cfg, ctas)
     verse_html = ""
     if "verse" in cfg:
         tag, text, ref = cfg["verse"]
