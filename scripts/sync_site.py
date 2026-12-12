@@ -17,6 +17,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from sankey_index import fill as fill_sankey
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://lmurugu.github.io/perazim-mission-church/"
@@ -147,12 +148,22 @@ PAGES = {
     "hymns": dict(
         title="English & Kiswahili Hymns | Perazim Mission Church",
         lastmod="2026-12-12", social_image="assets/resources/hymns-social.jpg", social_alt="Illustrated instruments and a lamp for the Perazim hymn library",
-        desc="Browse English and Kiswahili Christian hymns by theme. Read verified historical lyrics and find source references for Swahili hymns.",
+        desc="Browse English and Kiswahili hymns, read historical lyrics, and find all 1,200 songs in Ira Sankey’s Sacred Songs and Solos.",
         nav="Hymns", art="sermon-on-the-mount", art_pos="50% 30%",
         kicker="Worship library", h1="English &amp; Kiswahili <em>hymns</em>",
         lead="Find hymns for praise, prayer and the church year. Read historical English lyrics and find references for Kiswahili hymns.",
-        ctas=[("primary", "Browse the hymns", "#list", False), ("secondary", "Hear us on Sunday", "visit/", False)],
+        ctas=[("primary", "Browse the hymns", "#list", False), ("secondary", "Browse 1,200 Sankey hymns", "hymns/sankey/", False)],
         verse=("Come with singing", "Make a joyful noise to the Lord, all the earth! Serve the Lord with gladness! Come into his presence with singing!", "Psalm 100:1–2 (ESV)"),
+    ),
+    "hymns/sankey": dict(
+        title="Sankey’s 1,200 Hymns | Sacred Songs and Solos",
+        lastmod="2026-12-12", social_image="assets/resources/hymns-social.jpg",
+        social_alt="Illustrated instruments and lamp for the Perazim hymn library",
+        desc="Search all 1,200 hymns in Ira Sankey’s Sacred Songs and Solos (1921) by number, opening line or theme, with a scan link for every hymn.",
+        nav="Sankey Hymnal", art="sermon-on-the-mount", art_pos="50% 30%",
+        kicker="Sacred Songs and Solos · 1921", h1="Sankey’s <em>1,200 hymns</em>",
+        lead="Search the complete 1921 hymn index and open the original scanned page for any song.",
+        ctas=[("primary", "Find a hymn", "#index", False), ("secondary", "All hymn collections", "hymns/", False)],
     ),
     "riddles": dict(
         title="Bible Riddles With Answers | Perazim Mission Church",
@@ -220,7 +231,7 @@ def page_url(key):
 def prefix(key, cfg):
     if cfg.get("absolute"):
         return SITE_PATH
-    return "../" if key else ""
+    return "../" * (key.count("/") + 1) if key else ""
 
 
 def esc(s):
@@ -266,7 +277,10 @@ def jsonld(key, cfg, main_html):
         blocks.append({"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "#website", "url": SITE,
                        "name": NAME, "inLanguage": "en", "publisher": {"@id": SITE + "#church"}})
     elif not cfg.get("noindex"):
-        crumbs = [("Home", SITE), (cfg["nav"] or cfg["kicker"], url)]
+        crumbs = [("Home", SITE)]
+        if key == "hymns/sankey":
+            crumbs.append(("Hymns", page_url("hymns")))
+        crumbs.append((cfg["nav"] or cfg["kicker"], url))
         blocks.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
         wp = {"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url,
@@ -283,6 +297,8 @@ def jsonld(key, cfg, main_html):
                      "name": unescape(title), "url": url+"#"+anchor.removesuffix("-title")}
                     for i,(anchor,title) in enumerate(categories)
                 ]}
+        if key == "hymns/sankey":
+            wp["@type"] = "CollectionPage"
         if key == "about":
             wp["@type"] = "AboutPage"
         if key == "contact":
@@ -541,8 +557,9 @@ def split_main(text):
 def breadcrumbs(key, cfg):
     if not key or cfg.get("noindex"):
         return ""
+    parent = f'<li><a href="{prefix(key,cfg)}hymns/">Hymns</a></li>' if key == "hymns/sankey" else ""
     return (f'<nav class="page-crumbs" aria-label="Breadcrumb"><ol>'
-            f'<li><a href="{prefix(key,cfg)}">Home</a></li>'
+            f'<li><a href="{prefix(key,cfg)}">Home</a></li>{parent}'
             f'<li aria-current="page">{esc(cfg["nav"] or cfg["kicker"])}</li></ol></nav>')
 
 
@@ -550,6 +567,8 @@ def build_page(key, cfg):
     f = page_file(key)
     old = f.read_text()
     rest = split_main(old)
+    if key == "hymns/sankey":
+        rest = fill_sankey(rest)
     p = prefix(key, cfg)
     hero = render_home_hero(cfg) if key == "" else render_hero(key, cfg)
     page_class = "home" if key == "" else "inner"
@@ -560,7 +579,7 @@ def build_page(key, cfg):
 <head>
 {render_head(key, cfg, rest)}
 </head>
-<body class="page-{key.replace(".html", "") or "home"}">
+<body class="page-{key.replace(".html", "").replace("/", "-") or "home"}">
   <!-- Generated by scripts/sync_site.py: head, header, hero and footer. Edit scripts/sync_site.py, not these regions. -->
   {render_header(key, cfg)}
   {MAIN_OPEN}

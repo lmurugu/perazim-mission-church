@@ -107,8 +107,10 @@ class Page(HTMLParser):
 
 def page_files():
     files = [ROOT / "index.html", ROOT / "404.html"]
-    files += sorted(p / "index.html" for p in ROOT.iterdir() if p.is_dir() and (p / "index.html").exists()
-                    and p.name not in ("design", "recon", "scripts", "data", "assets", ".git", ".github", "node_modules"))
+    excluded = {"design", "recon", "scripts", "data", "assets", ".git", ".github", "node_modules"}
+    for directory in ROOT.iterdir():
+        if directory.is_dir() and directory.name not in excluded and not directory.name.startswith("."):
+            files.extend(sorted(directory.rglob("index.html")))
     return files
 
 
@@ -297,7 +299,14 @@ def main():
         if rel in ("404.html", "privacy/index.html"):
             continue
         if rel not in ref:
-            err(rel, "page is not linked from the menu")
+            parent = f.parent.parent / "index.html"
+            parent_rel = parent.relative_to(ROOT).as_posix()
+            linked_from_parent = parent_rel in ref and parent in pages and any(
+                tag == "a" and resolve(parent, href) == f
+                for tag, attr, href, _ in pages[parent].refs
+            )
+            if not linked_from_parent:
+                err(rel, "page is not reachable from the menu or its menu-linked parent")
 
     # --- sitemap, robots, manifest
     sm = (ROOT / "sitemap.xml").read_text()

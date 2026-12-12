@@ -9,19 +9,21 @@
     const term=controls.querySelector("[data-library-search]"), topic=controls.querySelector("[data-library-topic]");
     const filter=controls.querySelector("[data-library-filter]");
     const status=lib.querySelector("[data-library-count]"), empty=lib.querySelector("[data-library-empty]");
+    const initialLimit=Number(lib.dataset.libraryLimit)||24;
     const groups=[...lib.querySelectorAll("[data-resource-group]")].map(node => ({
       node, label:node.dataset.resourceGroup, more:node.querySelector("[data-library-more]"),
-      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:fold(el.textContent),key:el.dataset.filterKey})),
-      limit:24
+      cards:[...node.querySelectorAll("[data-resource-card]")].map(el=>({el,text:fold(el.textContent),key:el.dataset.filterKey,number:el.dataset.libraryNumber})),
+      limit:initialLimit
     }));
     let spotlight="";
     function filterCards(reset) {
-      if(reset){groups.forEach(g=>g.limit=24);spotlight="";}
+      if(reset){groups.forEach(g=>g.limit=initialLimit);spotlight="";}
       const q=fold(term.value).split(" ").filter(Boolean);let total=0;
+      const hymnNumber=q.length===1&&/^\d+$/.test(q[0])?String(Number(q[0])):null;
       for(const g of groups){
         let n=0;
         for(const c of g.cards){
-          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&q.every(w=>c.text.includes(w));
+          const show=(!topic.value||topic.value===g.label)&&(!filter||!filter.value||filter.value===c.key)&&(c.number&&hymnNumber?c.number===hymnNumber:q.every(w=>c.text.includes(w)));
           if(show)n++;
           c.el.hidden=!show||(n>g.limit&&c.el.id!==spotlight);
         }
@@ -30,7 +32,8 @@
         g.more.hidden=n<=g.limit;
         if(!g.more.hidden)g.more.textContent=`Show ${Math.min(24,n-g.limit)} more`;
       }
-      status.textContent=`${total} ${lib.dataset.resourceLibrary}`;
+      const unit=total===1?lib.dataset.resourceLibrary.replace(/s$/,""):lib.dataset.resourceLibrary;
+      status.textContent=`${total} ${unit}`;
       empty.hidden=total>0;
     }
     function revealHash() {
