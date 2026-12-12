@@ -173,7 +173,7 @@ PAGES = {
         desc="Try Bible riddles with answers and Scripture references. Browse by topic and difficulty for Sunday school, youth groups or family Bible time.",
         nav="Bible riddles", art="good-samaritan", art_pos="60% 50%",
         kicker="Explore Scripture", h1="Bible riddles <em>with answers</em>",
-        lead="Test what you remember about the people, places and stories of the Bible. Tap a riddle for its answer and Scripture reference.",
+        lead="Test what you remember about the people, places and stories of the Bible. Open a riddle, type your answer, and see the official answer and Scripture reference. Build your score as you go.",
         ctas=[("primary", "Try a riddle", "#list", False), ("secondary", "More for the family", "./#family", False)],
         verse=("Jesus taught in stories", "It is the glory of God to conceal things, but the glory of kings is to search things out.", "Proverbs 25:2 (ESV)"),
     ),

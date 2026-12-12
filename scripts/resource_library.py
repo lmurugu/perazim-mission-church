@@ -100,6 +100,17 @@ def website_items(root,tab,base):
             items[prior_id[rid]]=item
         else:
             items.append(item)
+    if tab == "riddles":
+        aliases_file=root/"data"/"website"/"riddle-answer-aliases.json"
+        aliases=json.loads(aliases_file.read_text(encoding="utf-8")) if aliases_file.is_file() else {}
+        if not isinstance(aliases,dict) or aliases.keys()-{item["id"] for item in items}:
+            raise ValueError("riddle answer aliases must use valid riddle IDs")
+        for item in items:
+            variants=aliases.get(item["id"],[])
+            if (not isinstance(variants,list) or len(variants)>12
+                or any(not isinstance(a,str) or not normalized(a) or len(a)>160 for a in variants)):
+                raise ValueError(f"invalid riddle answer aliases for {item['id']}")
+            item["answer_aliases"]=variants
     seen=set(); keep=[]
     for item in reversed(items):
         key=(item.get("language",""),normalized(item[text_key(tab)]))
@@ -132,7 +143,14 @@ def rendered_card(tab,item):
         head=f'<span class="feed-meta">{esc(filter_key.capitalize())}</span><span class="feed-title">{esc(item["question"])}</span>'
         ref=f'<span class="resource-reference">{esc(item["reference"])}</span>' if item.get("reference") else ""
         explanation=f'<p>{esc(item["explanation"])}</p>' if item.get("explanation") else ""
-        body=f'<div class="resource-detail"><strong class="feed-answer">{esc(item["answer"])}</strong>{ref}{explanation}</div>'
+        aliases=item.get("answer_aliases") or []
+        extra=' data-riddle-card'
+        if aliases:
+            extra+=f' data-riddle-aliases="{esc(json.dumps(aliases,ensure_ascii=False,separators=(",",":")))}"'
+        head+='<span class="riddle-indicator" data-riddle-indicator hidden></span>'
+        body=('<div class="riddle-interaction" data-riddle-interaction></div>'
+              f'<div class="resource-detail riddle-solution" data-riddle-solution hidden><p class="resource-note">Official answer</p>'
+              f'<strong class="feed-answer">{esc(item["answer"])}</strong>{ref}{explanation}</div>')
     else:
         filter_key="clean"
         head=f'<span class="feed-title">{esc(item["text"])}</span>'
@@ -167,7 +185,20 @@ def html_library(tab,items):
         rows=used[key]
         if not rows: continue
         controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.webp" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
-    controls+=['</nav><div class="resource-controls" data-library-controls hidden>',
+    if tab=="riddles":
+        controls+=['</nav>',
+                   '<section class="riddle-progress" aria-labelledby="riddle-progress-title" data-riddle-progress hidden>'
+                   '<div><h3 id="riddle-progress-title">Your score: <output data-riddle-score>0</output></h3><p data-riddle-tally>No answers yet.</p></div>'
+                   '<button type="button" class="btn btn-secondary" data-riddle-reset>Start a new round</button>'
+                   '<div class="riddle-reset-confirm" data-riddle-reset-confirm hidden>'
+                   '<p id="riddle-reset-explanation">Reset your score and try all riddles again?</p>'
+                   '<button type="button" class="btn btn-secondary" data-riddle-cancel>Keep playing</button>'
+                   '<button type="button" class="btn btn-primary" data-riddle-confirm aria-describedby="riddle-reset-explanation">Reset score</button>'
+                   '</div><p class="riddle-storage-note" data-riddle-storage hidden></p></section>',
+                   '<noscript><p>Turn on JavaScript to type an answer, reveal the solution and track your score.</p></noscript>',
+                   '<p class="resource-note">Correct answers earn points and incorrect answers subtract points. Easy ±1, Medium ±3, Hard ±5. Each riddle counts once per round. Your score stays in this browser.</p>']
+    nav_end="" if tab=="riddles" else "</nav>"
+    controls+=[f'{nav_end}<div class="resource-controls" data-library-controls hidden>',
                f'<label for="{sr}-search">Search {noun}</label><input type="search" id="{sr}-search" autocomplete="off" data-library-search placeholder="Search this collection">',
                f'<label for="{sr}-topic">Topic</label><select id="{sr}-topic" data-library-topic><option value="">All topics</option>']
     controls+=[f'<option value="{key}">{esc(label)}</option>' for key,(label,_) in categories(tab).items() if used[key]]
@@ -193,4 +224,6 @@ def html_library(tab,items):
     controls += [f'<p data-library-empty hidden>{no_match}</p>']
     if tab == "hymns":
         controls += ['<div data-library-suggestions hidden><p>Did you mean?</p><ul></ul></div>']
+    if tab=="riddles":
+        controls+=['<script src="../assets/riddle-game.js" defer></script>']
     return controls+["</div>"]

@@ -968,3 +968,23 @@ body.page-home .nav-toggle:hover svg { filter: drop-shadow(0 0 8px rgba(225, 125
 .hymn-featured { margin-block:1.3rem 1.7rem; }
 .hymn-featured ul { display:flex; flex-wrap:wrap; list-style:none; gap:.5rem; padding:0; }
 .hymn-featured a { display:inline-flex; min-height:44px; align-items:center; padding:.42rem .75rem; border:1px solid currentColor; border-radius:1rem; font-weight:700; }
+
+/* Riddle rounds */
+.riddle-progress { display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.65rem 1rem;padding:1rem;margin:1rem 0;border:1px solid currentColor;border-radius:16px;background:var(--card); }
+.riddle-progress h3,.riddle-progress p { margin:0; }
+.riddle-progress h3 { font-size:1.2rem; }
+.riddle-progress [data-riddle-score] { font-variant-numeric:tabular-nums; }
+.riddle-reset-confirm { display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;width:100%; }
+.riddle-reset-confirm p,.riddle-storage-note { flex:1 0 100%; }
+[data-riddle-card] summary { padding-right:1.85rem; }
+.riddle-indicator { width:fit-content;padding:.12rem .45rem;border:1px solid currentColor;border-radius:1rem;font-size:.78rem;font-weight:750; }
+.riddle-form { margin:.85rem .85rem .45rem; }
+.riddle-form label { display:block;margin-bottom:.35rem;font-weight:750; }
+.riddle-entry { display:flex;flex-wrap:wrap;gap:.55rem; }
+.riddle-entry input { flex:1 1 12rem;width:100%;min-width:0;min-height:44px;border:1px solid currentColor;color:inherit;background:inherit;border-radius:.65rem;padding:.55rem;font:inherit;font-size:max(1rem,16px); }
+.riddle-entry button,.riddle-progress button { min-height:44px; }
+.riddle-entry input:focus-visible,.riddle-entry button:focus-visible,.riddle-progress button:focus-visible,[data-riddle-card] summary:focus-visible,.riddle-verdict:focus { outline:3px solid #df7d30;outline-offset:3px; }
+.riddle-verdict { width:fit-content;margin:.75rem .85rem .3rem;font-weight:800; }
+.riddle-verdict:empty { margin:0; }
+.riddle-solution { overflow-wrap:anywhere; }
+.riddle-solution .resource-note { margin:0 0 .25rem; }
