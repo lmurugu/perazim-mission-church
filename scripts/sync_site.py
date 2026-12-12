@@ -117,6 +117,15 @@ PAGES = {
         ctas=[("primary", "Chat on WhatsApp", WA, True), ("secondary", "Call 0710 772 227", "tel:" + PHONE, False)],
         verse=("Behold, I stand at the door and knock", "If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.", "Revelation 3:20 (ESV)"),
     ),
+    "app": dict(
+        title="Perazim Android App | Perazim Mission Church, Embu",
+        desc="Official Perazim Android app release status and downloads from Perazim Mission Church.",
+        nav="Perazim App", art="prodigal-son",
+        kicker="Perazim Mission Church · Android", h1="The <em>Perazim App</em>",
+        lead="Read Scripture, play Bible games and stay connected with Perazim Mission Church.",
+        ctas=[("primary", "Download status", "#download", False),
+              ("secondary", "How invitations work", "#invites", False)],
+    ),
     "next-steps": dict(
         title="Next steps | Perazim Mission Church, Embu",
         desc="Next steps at Perazim Mission Church, Embu: plan a visit, follow Jesus, be baptised, become a member or request prayer.",
@@ -185,7 +194,7 @@ PAGES = {
 MENU = [  # (key, label) in menu order; None = group heading
     ("", "Home"), ("landing", "Welcome"), ("visit", "Visit"), ("sermons", "Sermons"), ("ministries", "Ministries"), ("give", "Give"),
     ("about", "About"), ("contact", "Contact"),
-    ("#", "More"), ("next-steps", "Next steps"), ("news", "News & events"),
+    ("#", "More"), ("next-steps", "Next steps"), ("app", "Perazim App"), ("news", "News & events"),
     ("#", "For the family"), ("hymns", "Hymns"), ("riddles", "Bible riddles"), ("jokes", "Christian jokes"),
 ]
 
@@ -397,7 +406,10 @@ def render_hero(key, cfg):
         cls = "btn btn-primary" if kind == "primary" else "btn btn-secondary"
         rel = ' target="_blank" rel="noopener"' if ext else ""
         ctas.append(f'<a class="{cls}" href="{esc(link(href, p))}"{rel}>{esc(label)}</a>')
-    tag, text, ref = cfg["verse"]
+    verse_html = ""
+    if "verse" in cfg:
+        tag, text, ref = cfg["verse"]
+        verse_html = f'<figure class="hero-verse"><figcaption>{esc(tag)}</figcaption><blockquote>&ldquo;{esc(text)}&rdquo;</blockquote><cite>{esc(ref)}</cite></figure>'
     return f'''<section class="page-hero" aria-labelledby="page-title">
       {picture(p, cfg["art"], ART[cfg["art"]], True, cfg.get("art_pos"))}
       <div class="hero-glaze"></div>
@@ -408,8 +420,7 @@ def render_hero(key, cfg):
           <p class="page-lead">{esc(cfg["lead"])}</p>
           <div class="hero-actions">{"".join(ctas)}</div>
         </div>
-        <figure class="hero-verse"><figcaption>{esc(tag)}</figcaption><blockquote>&ldquo;{esc(text)}&rdquo;</blockquote><cite>{esc(ref)}</cite></figure>
-      </div>
+{("        " + verse_html + chr(10)) if verse_html else ""}      </div>
     </section>'''
 
 
@@ -417,7 +428,7 @@ def render_footer(key, cfg):
     p = prefix(key, cfg)
     home = "./" if p == "" else p
     ex = [("visit", "Visit"), ("sermons", "Sermons"), ("ministries", "Ministries"), ("give", "Give"), ("about", "About us"),
-          ("next-steps", "Next steps"), ("news", "News &amp; events"), ("contact", "Contact")]
+          ("next-steps", "Next steps"), ("app", "Perazim App"), ("news", "News &amp; events"), ("contact", "Contact")]
     fam = [("hymns", "Hymns"), ("riddles", "Bible riddles"), ("jokes", "Christian jokes")]
     li = lambda items: "".join(f'<li><a href="{p}{k}/">{l}</a></li>' for k, l in items)
     return f'''<footer class="site-footer">
