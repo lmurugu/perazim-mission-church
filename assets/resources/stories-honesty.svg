@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Clear water in a glass, with a reflection</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#512B66"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M158 168h196l-26 226q-72 33-144 0z" fill="#D7B5CE" fill-opacity=".48" stroke="#EDCFBC" stroke-width="9"/>
+<path d="M175 250q33-20 83-4t79 1l-15 145q-65 25-131-3z" fill="#9BACBA" opacity=".83"/>
+<path d="M176 252q42-16 80-4t81 0" fill="none" stroke="#F3E5D7" stroke-width="8"/>
+<path d="m197 195 11 58m5 28 7 62" stroke="#F6E0CB" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="256" cy="169" rx="99" ry="20" fill="#F9E3D4" opacity=".47" stroke="#F5D2BD" stroke-width="7"/>
+<path d="M251 117v34m-17-17h34" stroke="#FFDA99" stroke-width="8" stroke-linecap="round"/>
+</svg>

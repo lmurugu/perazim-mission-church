@@ -51,6 +51,28 @@
       navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     };
+    // Preserve the static menu for search and no-script readers. In the opened
+    // menu, group the three old reading links behind one clear family link.
+    var menu = navBar.querySelector('.nav-links');
+    var churchHome = navBar.querySelector('.brand-wrapper');
+    if (menu && churchHome) {
+      var familyLabel = Array.prototype.find.call(menu.querySelectorAll('.nav-group'), function (el) {
+        return el.textContent.trim() === 'For the family';
+      });
+      if (familyLabel) {
+        var familyURL = new URL(churchHome.href, location.href);
+        familyURL.hash = 'family';
+        var familyLink = document.createElement('a');
+        familyLink.href = familyURL.href;
+        familyLink.textContent = 'Family resources';
+        familyLabel.classList.remove('nav-group');
+        familyLabel.removeAttribute('aria-hidden');
+        familyLabel.replaceChildren(familyLink);
+        for (var sibling = familyLabel.nextElementSibling; sibling && !sibling.classList.contains('nav-group'); sibling = sibling.nextElementSibling) {
+          sibling.hidden = true;
+        }
+      }
+    }
     navToggle.addEventListener('click', function () { setMenu(!navBar.classList.contains('nav-open')); });
     navBar.querySelectorAll('.nav-links a').forEach(function (a) {
       a.addEventListener('click', function () { setMenu(false); });
@@ -131,7 +153,7 @@
 (function () {
   'use strict';
   if (!document.querySelector('[data-resource-library], .lyric-heading')) return;
-  const url = new URL('resource-actions.js?v=2', document.currentScript.src).href;
+  const url = new URL('resource-actions.js?v=3', document.currentScript.src).href;
   function loadActions() {
     const script = document.createElement('script');
     script.src = url;

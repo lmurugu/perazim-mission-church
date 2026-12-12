@@ -28,7 +28,6 @@
   <meta name="twitter:title" content="English &amp; Kiswahili Hymns | Perazim Mission Church">
   <meta name="twitter:description" content="Browse English and Kiswahili hymns, read historical lyrics, and find all 1,200 songs in Ira Sankey’s Sacred Songs and Solos.">
   <meta name="twitter:image" content="https://lmurugu.github.io/perazim-mission-church/assets/resources/hymns-social.jpg">
-  <link rel="preload" as="image" href="../assets/church-photos/card-sermons.webp" type="image/webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
@@ -135,17 +134,12 @@
   </header>
   <main class="main-wrapper" id="main-content">
     <!-- chrome:hero -->
-    <section class="page-hero" aria-labelledby="page-title">
-      <picture class="hero-art"><source srcset="../assets/church-photos/card-sermons.webp" type="image/webp"><img src="../assets/church-photos/card-sermons.jpg" alt="Church worship leader singing at a microphone in front of a band and a red and blue stage backdrop, Perazim Mission Church" width="1280" height="720" fetchpriority="high" style="object-position:50% 30%"></picture>
-      <div class="hero-glaze"></div>
-      <div class="page-hero-inner">
-        <div class="hero-card">
-          <span class="kicker">Worship library</span>
-          <h1 id="page-title" class="editorial-title">English &amp; Kiswahili <em>hymns</em></h1>
-          <p class="page-lead">Find hymns for praise, prayer and the church year. Read historical English and Kiswahili lyrics, or follow the source links to other editions.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="#list">Browse the hymns</a><a class="btn btn-secondary" href="../hymns/sankey/">Browse 1,200 Sankey hymns</a></div>
-        </div>
-        <figure class="hero-verse"><figcaption>Come with singing</figcaption><blockquote>&ldquo;Make a joyful noise to the Lord, all the earth! Serve the Lord with gladness! Come into his presence with singing!&rdquo;</blockquote><cite>Psalm 100:1–2 (ESV)</cite></figure>
+    <section class="reading-hero" aria-labelledby="page-title">
+      <div class="reading-hero-copy">
+        <p class="kicker">Worship library</p>
+        <h1 id="page-title" class="editorial-title">English &amp; Kiswahili <em>hymns</em></h1>
+        <p>Find hymns for praise, prayer and the church year. Read historical English and Kiswahili lyrics, or follow the source links to other editions.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#list">Browse the hymns</a><a class="btn btn-secondary" href="../hymns/sankey/">Browse 1,200 Sankey hymns</a></div>
       </div>
     </section>
     <nav class="page-crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Hymns</li></ol></nav>
@@ -165,14 +159,7 @@
       <div class="feed-list">
 <!-- feed:hymns -->
 <div data-resource-library="hymns" data-library-lyrics-index="../data/website/hymns.json?v=b085ab58466d8df4">
-<p class="resource-note">523 full lyric texts, with source links for other editions. Choose “Full lyrics only” to browse just the songs you can read here.</p>
-<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3><ul><li><a href="amazing-grace/">Amazing Grace (How Sweet the Sound)</a></li><li><a href="holy-holy-holy/">Holy, Holy, Holy! Lord God Almighty</a></li><li><a href="blessed-assurance/">Blessed Assurance, Jesus Is Mine</a></li><li><a href="it-is-well-with-my-soul/">It Is Well with My Soul</a></li><li><a href="what-a-friend-we-have-in-jesus/">What a Friend We Have in Jesus</a></li><li><a href="come-thou-fount-of-every-blessing/">Come, Thou Fount of Every Blessing</a></li><li><a href="rock-of-ages/">Rock of Ages, Cleft for Me</a></li><li><a href="abide-with-me/">Abide With Me</a></li></ul></section>
-<nav class="resource-topics" aria-label="Browse by topic">
-<a class="resource-topic" href="#resource-hymns-worship-praise"><img src="../assets/resources/hymns-worship-praise.webp" width="512" height="512" loading="lazy" decoding="async" alt="Warm piano keys in amber light"><span>Worship &amp; praise<small>142 hymns</small></span></a>
-<a class="resource-topic" href="#resource-hymns-prayer-peace"><img src="../assets/resources/hymns-prayer-peace.webp" width="512" height="512" loading="lazy" decoding="async" alt="A lamp and an olive branch at dusk"><span>Prayer &amp; peace<small>116 hymns</small></span></a>
-<a class="resource-topic" href="#resource-hymns-seasons"><img src="../assets/resources/hymns-seasons.webp" width="512" height="512" loading="lazy" decoding="async" alt="Evergreen, folded linen and a dawn star"><span>Seasons of worship<small>118 hymns</small></span></a>
-<a class="resource-topic" href="#resource-hymns-grace-faith"><img src="../assets/resources/hymns-grace-faith.webp" width="512" height="512" loading="lazy" decoding="async" alt="Birds over a path and a quiet stream"><span>Grace &amp; faith<small>171 hymns</small></span></a>
-</nav><div class="resource-controls" data-library-controls hidden>
+<div class="resource-controls" data-library-controls hidden>
 <label for="resource-hymns-search">Search hymns</label><input type="search" id="resource-hymns-search" autocomplete="off" data-library-search placeholder="Search this collection">
 <label for="resource-hymns-topic">Topic</label><select id="resource-hymns-topic" data-library-topic><option value="">All topics</option>
 <option value="worship-praise">Worship &amp; praise</option>
@@ -186,6 +173,14 @@
 </select>
 <label class="lyrics-only-toggle"><input type="checkbox" data-library-lyrics-only> Full lyrics only</label>
 </div><p class="resource-count" data-library-count role="status">547 hymns</p>
+<p class="resource-note">523 full lyric texts, with source links for other editions. Choose “Full lyrics only” to browse just the songs you can read here.</p>
+<section class="hymn-featured" aria-labelledby="familiar-hymns-title"><h3 id="familiar-hymns-title">Familiar hymns</h3><ul><li><a href="amazing-grace/">Amazing Grace (How Sweet the Sound)</a></li><li><a href="holy-holy-holy/">Holy, Holy, Holy! Lord God Almighty</a></li><li><a href="blessed-assurance/">Blessed Assurance, Jesus Is Mine</a></li><li><a href="it-is-well-with-my-soul/">It Is Well with My Soul</a></li><li><a href="what-a-friend-we-have-in-jesus/">What a Friend We Have in Jesus</a></li><li><a href="come-thou-fount-of-every-blessing/">Come, Thou Fount of Every Blessing</a></li><li><a href="rock-of-ages/">Rock of Ages, Cleft for Me</a></li><li><a href="abide-with-me/">Abide With Me</a></li></ul></section>
+<nav class="resource-topics" aria-label="Browse by topic">
+<a class="resource-topic" href="#resource-hymns-worship-praise"><img src="../assets/resources/hymns-worship-praise.webp" width="512" height="512" loading="lazy" decoding="async" alt="Warm piano keys in amber light"><span>Worship &amp; praise<small>142 hymns</small></span></a>
+<a class="resource-topic" href="#resource-hymns-prayer-peace"><img src="../assets/resources/hymns-prayer-peace.webp" width="512" height="512" loading="lazy" decoding="async" alt="A lamp and an olive branch at dusk"><span>Prayer &amp; peace<small>116 hymns</small></span></a>
+<a class="resource-topic" href="#resource-hymns-seasons"><img src="../assets/resources/hymns-seasons.webp" width="512" height="512" loading="lazy" decoding="async" alt="Evergreen, folded linen and a dawn star"><span>Seasons of worship<small>118 hymns</small></span></a>
+<a class="resource-topic" href="#resource-hymns-grace-faith"><img src="../assets/resources/hymns-grace-faith.webp" width="512" height="512" loading="lazy" decoding="async" alt="Birds over a path and a quiet stream"><span>Grace &amp; faith<small>171 hymns</small></span></a>
+</nav>
 <section class="resource-group" id="resource-hymns-worship-praise" data-resource-group="worship-praise" aria-labelledby="resource-hymns-worship-praise-title"><h3 id="resource-hymns-worship-praise-title">Worship &amp; praise</h3>
 <details class="feed-card resource-card" id="hymn_1" data-resource-card data-filter-key="en" data-library-lyrics="true" data-library-title="Holy, Holy, Holy! Lord God Almighty" data-library-aliases="Holy Holy Holy"><summary><span class="feed-title" lang="en">Holy, Holy, Holy! Lord God Almighty</span><span class="feed-meta">English · Reginald Heber · 1826 · Full lyrics</span></summary><div class="resource-detail" lang="en"><p class="resource-note">Opening lines</p><pre class="feed-lyrics">Verse 1:
 Holy, holy, holy! Lord God Almighty!

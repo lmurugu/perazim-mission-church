@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>A fern and small mushroom beneath a waxing sun</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#633B73"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M99 397q56-58 144-21 57-30 170 22v25H99z" fill="#6C6F75"/>
+<path d="M267 382q-32-84-19-184" fill="none" stroke="#E7CA8E" stroke-width="8" stroke-linecap="round"/>
+<g fill="#A3AE8D" stroke="#687D78" stroke-width="3"><path d="M249 239q-3-44-59-49 10 35 59 49z"/><path d="M249 262q20-44 60-41-6 33-60 41z"/><path d="M246 285q-24-45-74-44 12 43 74 44z"/><path d="M249 310q31-40 73-29-14 36-73 29z"/><path d="M255 337q-24-37-70-26 17 27 70 26z"/></g>
+<path d="M336 361q2 19-7 40h23q-10-22-7-40" fill="#F1D5AA"/><path d="M311 369q9-43 30-43 23 0 37 43z" fill="#CA886F"/><circle cx="342" cy="344" r="5" fill="#F3D1AA"/>
+</svg>

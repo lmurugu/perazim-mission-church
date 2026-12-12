@@ -28,7 +28,6 @@
   <meta name="twitter:title" content="Bible Riddles With Answers | Perazim Mission Church">
   <meta name="twitter:description" content="Play Bible riddles in simple English. Try an answer, then see the answer and Bible verse. Choose easy, medium or hard.">
   <meta name="twitter:image" content="https://lmurugu.github.io/perazim-mission-church/assets/resources/riddles-social.jpg">
-  <link rel="preload" as="image" href="../assets/church-photos/card-ministries.webp" type="image/webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
@@ -135,17 +134,12 @@
   </header>
   <main class="main-wrapper" id="main-content">
     <!-- chrome:hero -->
-    <section class="page-hero" aria-labelledby="page-title">
-      <picture class="hero-art"><source srcset="../assets/church-photos/card-ministries.webp" type="image/webp"><img src="../assets/church-photos/card-ministries.jpg" alt="Church congregation with hands raised in worship, in front of purple and red drapes, Perazim Mission Church" width="1280" height="720" fetchpriority="high" style="object-position:60% 50%"></picture>
-      <div class="hero-glaze"></div>
-      <div class="page-hero-inner">
-        <div class="hero-card">
-          <span class="kicker">Explore Scripture</span>
-          <h1 id="page-title" class="editorial-title">Bible riddles <em>with answers</em></h1>
-          <p class="page-lead">How well do you know the Bible? Pick a riddle and try an answer. Then see the answer and where to find it in the Bible. Each try counts toward your score.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="#list">Try a riddle</a><a class="btn btn-secondary" href="../#family">More for the family</a></div>
-        </div>
-        <figure class="hero-verse"><figcaption>Jesus taught in stories</figcaption><blockquote>&ldquo;It is the glory of God to conceal things, but the glory of kings is to search things out.&rdquo;</blockquote><cite>Proverbs 25:2 (ESV)</cite></figure>
+    <section class="reading-hero" aria-labelledby="page-title">
+      <div class="reading-hero-copy">
+        <p class="kicker">Explore Scripture</p>
+        <h1 id="page-title" class="editorial-title">Bible riddles <em>with answers</em></h1>
+        <p>How well do you know the Bible? Pick a riddle and try an answer. Then see the answer and where to find it in the Bible. Each try counts toward your score.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#list">Try a riddle</a><a class="btn btn-secondary" href="../#family">More for the family</a></div>
       </div>
     </section>
     <nav class="page-crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Bible riddles</li></ol></nav>
@@ -156,15 +150,6 @@
       <div class="feed-list">
 <!-- feed:riddles -->
 <div data-resource-library="riddles">
-<nav class="resource-topics" aria-label="Browse by topic">
-<a class="resource-topic" href="#resource-riddles-people"><img src="../assets/resources/riddles-people.webp" width="512" height="512" loading="lazy" decoding="async" alt="A shepherd’s staff, a crown and a robe"><span>People of the Bible<small>161 riddles</small></span></a>
-<a class="resource-topic" href="#resource-riddles-stories"><img src="../assets/resources/riddles-stories.webp" width="512" height="512" loading="lazy" decoding="async" alt="The ark beneath a clearing storm"><span>Bible stories &amp; events<small>161 riddles</small></span></a>
-<a class="resource-topic" href="#resource-riddles-places-objects"><img src="../assets/resources/riddles-places-objects.webp" width="512" height="512" loading="lazy" decoding="async" alt="A clay lamp and a stone well"><span>Places &amp; objects<small>235 riddles</small></span></a>
-<a class="resource-topic" href="#resource-riddles-teachings"><img src="../assets/resources/riddles-teachings.webp" width="512" height="512" loading="lazy" decoding="async" alt="Mustard sprouts beside a sunny footpath"><span>Parables &amp; teachings<small>275 riddles</small></span></a>
-</nav>
-<section class="riddle-progress" aria-labelledby="riddle-progress-title" data-riddle-progress hidden><div><h3 id="riddle-progress-title">Your score: <output data-riddle-score>0</output></h3><p data-riddle-tally>No answers yet.</p></div><button type="button" class="btn btn-secondary" data-riddle-reset>Start a new round</button><div class="riddle-reset-confirm" data-riddle-reset-confirm hidden><p id="riddle-reset-explanation">Reset your score and try all riddles again?</p><button type="button" class="btn btn-secondary" data-riddle-cancel>Keep playing</button><button type="button" class="btn btn-primary" data-riddle-confirm aria-describedby="riddle-reset-explanation">Reset score</button></div><p class="riddle-storage-note" data-riddle-storage hidden></p></section>
-<noscript><p>Turn on JavaScript to type an answer, reveal the solution and track your score.</p></noscript>
-<p class="resource-note">Correct answers earn points and incorrect answers subtract points. Easy ±1, Medium ±3, Hard ±5. Each riddle counts once per round. Your score stays in this browser.</p>
 <div class="resource-controls" data-library-controls hidden>
 <label for="resource-riddles-search">Search riddles</label><input type="search" id="resource-riddles-search" autocomplete="off" data-library-search placeholder="Search this collection">
 <label for="resource-riddles-topic">Topic</label><select id="resource-riddles-topic" data-library-topic><option value="">All topics</option>
@@ -179,6 +164,15 @@
 <option value="hard">Hard</option>
 </select>
 </div><p class="resource-count" data-library-count role="status">832 riddles</p>
+<nav class="resource-topics" aria-label="Browse by topic">
+<a class="resource-topic" href="#resource-riddles-people"><img src="../assets/resources/riddles-people.webp" width="512" height="512" loading="lazy" decoding="async" alt="A shepherd’s staff, a crown and a robe"><span>People of the Bible<small>161 riddles</small></span></a>
+<a class="resource-topic" href="#resource-riddles-stories"><img src="../assets/resources/riddles-stories.webp" width="512" height="512" loading="lazy" decoding="async" alt="The ark beneath a clearing storm"><span>Bible stories &amp; events<small>161 riddles</small></span></a>
+<a class="resource-topic" href="#resource-riddles-places-objects"><img src="../assets/resources/riddles-places-objects.webp" width="512" height="512" loading="lazy" decoding="async" alt="A clay lamp and a stone well"><span>Places &amp; objects<small>235 riddles</small></span></a>
+<a class="resource-topic" href="#resource-riddles-teachings"><img src="../assets/resources/riddles-teachings.webp" width="512" height="512" loading="lazy" decoding="async" alt="Mustard sprouts beside a sunny footpath"><span>Parables &amp; teachings<small>275 riddles</small></span></a>
+</nav>
+<section class="riddle-progress" aria-labelledby="riddle-progress-title" data-riddle-progress hidden><div><h3 id="riddle-progress-title">Your score: <output data-riddle-score>0</output></h3><p data-riddle-tally>No answers yet.</p></div><button type="button" class="btn btn-secondary" data-riddle-reset>Start a new round</button><div class="riddle-reset-confirm" data-riddle-reset-confirm hidden><p id="riddle-reset-explanation">Reset your score and try all riddles again?</p><button type="button" class="btn btn-secondary" data-riddle-cancel>Keep playing</button><button type="button" class="btn btn-primary" data-riddle-confirm aria-describedby="riddle-reset-explanation">Reset score</button></div><p class="riddle-storage-note" data-riddle-storage hidden></p></section>
+<noscript><p>Turn on JavaScript to type an answer, reveal the solution and track your score.</p></noscript>
+<p class="resource-note">Correct answers earn points and incorrect answers subtract points. Easy ±1, Medium ±3, Hard ±5. Each riddle counts once per round. Your score stays in this browser.</p>
 <section class="resource-group" id="resource-riddles-people" data-resource-group="people" aria-labelledby="resource-riddles-people-title"><h3 id="resource-riddles-people-title">People of the Bible</h3>
 <details class="feed-card resource-card" id="riddle_1" data-resource-card data-filter-key="medium" data-riddle-card data-riddle-aliases="[&quot;Methuselah&quot;]"><summary><span class="feed-meta">Medium</span><span class="feed-title">I lived 969 years. That is the longest age the Bible records. My father was Enoch. Who am I?</span><span class="riddle-indicator" data-riddle-indicator hidden></span></summary><div class="riddle-interaction" data-riddle-interaction></div><div class="resource-detail riddle-solution" data-riddle-solution hidden><p class="resource-note">Official answer</p><strong class="feed-answer">Methuselah</strong><span class="resource-reference">Genesis 5:21–27</span></div></details>
 <details class="feed-card resource-card" id="riddle_3" data-resource-card data-filter-key="easy" data-riddle-card><summary><span class="feed-meta">Easy</span><span class="feed-title">I was never a baby. God made me from the dust of the ground. Who am I?</span><span class="riddle-indicator" data-riddle-indicator hidden></span></summary><div class="riddle-interaction" data-riddle-interaction></div><div class="resource-detail riddle-solution" data-riddle-solution hidden><p class="resource-note">Official answer</p><strong class="feed-answer">Adam</strong><span class="resource-reference">Genesis 2:7</span></div></details>

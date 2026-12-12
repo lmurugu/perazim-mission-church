@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>A flask with rising bubbles</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#512B66"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M223 155h66v105l73 114c14 23-4 44-27 44H177c-23 0-41-21-27-44l73-114z" fill="#EACBCD" fill-opacity=".54" stroke="#F1D5C7" stroke-width="9"/>
+<path d="M198 321q32-14 64 1 30 9 53-2l36 58q9 22-16 23H177q-25-1-16-23z" fill="#A275A0"/>
+<path d="M198 322q34-13 63 0 30 12 55-2" fill="none" stroke="#EAC2BD" stroke-width="6"/>
+<rect x="213" y="150" width="86" height="21" rx="10" fill="#F1D7BF"/>
+<g fill="none" stroke="#F9CD89" stroke-width="6"><circle cx="242" cy="355" r="13"/><circle cx="275" cy="374" r="8"/><circle cx="258" cy="296" r="9"/><circle cx="290" cy="124" r="12"/></g>
+</svg>

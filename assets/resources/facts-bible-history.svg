@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>An ancient rolled scroll and clay vessel</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#46295E"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M131 230q25-18 66-10l140 32q40 9 21 49l-46 85-174-39q-39-12-24-48z" fill="#EDD0A5" stroke="#98686F" stroke-width="7"/>
+<path d="M180 238q-40-12-55 1-15 17-1 27 12 10 42 10m140 109q22 24 44-1 25-26 9-44-10-12-30 0" fill="#C59477" stroke="#98686F" stroke-width="7" stroke-linecap="round"/>
+<path d="m186 275 138 30m-146-5 103 24m-113 1 137 33" stroke="#B38576" stroke-width="5" stroke-linecap="round"/>
+<path d="M347 157h52v31q-3 14 14 28 28 31 8 54-26 26-83 6-28-17-6-56 15-18 15-32z" fill="#BF7A67" stroke="#895A67" stroke-width="7"/>
+<path d="M339 153h68v13h-68z" fill="#E3A780"/>
+</svg>

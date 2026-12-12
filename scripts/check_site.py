@@ -293,6 +293,11 @@ def main():
     for f, m in menus.items():
         if m[: len(ref)] != ref:
             err(f.relative_to(ROOT).as_posix(), "menu links differ from the home page menu")
+    # The family hub is a visible one-hop section on the menu-linked homepage.
+    # Its links are checked for existence and anchor integrity above.
+    home = ROOT / "index.html"
+    family_block = re.search(r'<section[^>]*\bid="family"[^>]*>(.*?)</section>', home.read_text(), re.S)
+    family_targets = {resolve(home, h) for h in re.findall(r'<a href="([^"]+)"', family_block.group(1))} if family_block and "index.html" in ref else set()
     # Cache menu-linked parent targets once; large nested lyric collections share one parent.
     parent_targets = {}
     # Every real page is reachable from the menu.
@@ -300,7 +305,7 @@ def main():
         rel = f.relative_to(ROOT).as_posix()
         if rel in ("404.html", "privacy/index.html"):
             continue
-        if rel not in ref:
+        if rel not in ref and f not in family_targets:
             parent = f.parent.parent / "index.html"
             parent_rel = parent.relative_to(ROOT).as_posix()
             if parent_rel in ref and parent in pages and parent not in parent_targets:

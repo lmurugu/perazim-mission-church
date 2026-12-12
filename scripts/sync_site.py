@@ -33,6 +33,9 @@ YT = "https://www.youtube.com/@perazimchurchembu"
 MAP = "https://www.google.com/maps/place/Perazim+Mission+Center+HQ/@-0.5394531,37.4604007,17z/data=!3m1!4b1!4m6!3m5!1s0x18262e00d46a7e0f:0x76bad90e62c7a715!8m2!3d-0.5394585!4d37.4629756!16s%2Fg%2F11b77c1qfz"
 
 
+READING_COLLECTIONS = {"hymns", "riddles", "jokes", "stories", "facts"}
+
+
 def wa(text):
     from urllib.parse import quote
     return f"{WA}?text={quote(text)}"
@@ -69,7 +72,7 @@ PAGES = {
         desc="Plan your first visit to Perazim Mission Church in Ngariama, Embu. Sundays: Bible hour 9:00 AM, main service 10:00 AM. Directions and what to expect.",
         nav="Visit", art="prodigal-son",
         kicker="Plan a visit", h1="We'd love to <em>meet you</em>",
-        lead="Whether it's your first Sunday or you're coming back after a while, here's what you need to know.",
+        lead="Join us at the Breakthrough Cathedral, on Siakago Road in Embu. If it’s your first visit, the welcome team can help you find a seat and introduce you to Sunday school.",
         ctas=[("primary", "I'm coming this Sunday", wa("Hello, I'm planning to visit Perazim this Sunday. Please send me directions."), True),
               ("secondary", "Get directions", MAP, True)],
         verse=("The Prodigal Son · Luke 15", "Come to me, all who labor and are heavy laden, and I will give you rest.", "Matthew 11:28 (ESV)"),
@@ -79,8 +82,8 @@ PAGES = {
         desc="Watch sermons, seminars and teaching from Perazim Mission Church in Embu, Kenya.",
         nav="Sermons", art="sermon-on-the-mount",
         kicker="Sermons", h1="Messages from <em>the pulpit</em>",
-        lead="Teaching and seminars from Perazim Mission Church. Our services stream live on Facebook and YouTube, and our media team uploads each message to our YouTube channel.",
-        ctas=[("primary", "Watch live on Facebook", FB, True), ("secondary", "Open YouTube", YT, True)],
+        lead="Watch sermons and Bible teaching from Perazim Mission Church in Embu on our official channels.",
+        ctas=[("primary", "Watch on YouTube", YT + "/videos", True), ("secondary", "Church on Facebook", FB, True)],
         verse=("The Sermon on the Mount · Matthew 5", "Your word is a lamp to my feet and a light to my path.", "Psalm 119:105 (ESV)"),
     ),
     "ministries": dict(
@@ -127,7 +130,7 @@ PAGES = {
         kicker="Perazim App · Android", h1="Make room <em>for the Word.</em>",
         lead="A verse for the morning. A story you can’t quite place. A passage worth sitting with. Perazim gives each one a place in your day.",
         ctas=[("primary", "See Perazim in action", "#preview", False),
-              ("secondary", "Android release status", "#download", False)],
+              ("secondary", "Try a Bible game", "#games-preview", False)],
     ),
     "next-steps": dict(
         title="Next steps | Perazim Mission Church, Embu",
@@ -143,7 +146,7 @@ PAGES = {
         desc="Announcements and upcoming events at Perazim Mission Church in Embu, Kenya.",
         nav="News & events", art="calling-the-disciples", art_pos="70% 50%",
         kicker="News & events", h1="What's <em>happening</em>",
-        lead="Church announcements and upcoming gatherings. For day-to-day updates, follow us on Facebook.",
+        lead="Find our regular Sunday gatherings and where to check for special events and schedule changes.",
         ctas=[("primary", "Follow us on Facebook", FB, True), ("secondary", "Plan a visit", "visit/", False)],
         verse=("Good news to share", "Tell of his salvation from day to day.", "Psalm 96:2 (ESV)"),
     ),
@@ -186,6 +189,22 @@ PAGES = {
         lead="Short, clean jokes in simple English. Pick a topic and share a laugh at home, at school or at church.",
         ctas=[("primary", "Start with a short joke", "#clean-jokes", False), ("secondary", "More for the family", "./#family", False)],
         verse=("A joyful table", "A joyful heart is good medicine, but a crushed spirit dries up the bones.", "Proverbs 17:22 (ESV)"),
+    ),
+    "stories": dict(
+        title="Christian Short Stories for Families | Perazim",
+        desc="Read original short Christian stories in simple English. Explore kindness, courage, forgiveness, prayer, honesty and helping others.",
+        lastmod="2026-12-13", nav="Short stories", art="good-samaritan",
+        kicker="Read together", h1="Christian <em>short stories</em>",
+        lead="Short stories about doing what is right, caring for others and trusting God. Read one together and talk about what you would do.",
+        ctas=[("primary", "Find a story", "#list", False), ("secondary", "Family resources", "./#family", False)],
+    ),
+    "facts": dict(
+        title="Mind-Blowing Facts, Nature and Faith | Perazim",
+        desc="Explore sourced facts about nature, space, science, Bible history and cultures, plus clearly marked Christian reflections.",
+        lastmod="2026-12-13", nav="Mind-blowing facts", art="prodigal-son",
+        kicker="Stay curious", h1="Mind-blowing <em>facts</em>",
+        lead="Explore the world with wonder. Check the source for each fact, then consider a Christian reflection where one is included.",
+        ctas=[("primary", "Explore the facts", "#list", False), ("secondary", "Family resources", "./#family", False)],
     ),
     "privacy": dict(
         title="Privacy | Perazim Mission Church, Embu",
@@ -288,7 +307,7 @@ def jsonld(key, cfg, main_html):
         wp = {"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url,
               "name": cfg["title"], "description": cfg["desc"], "inLanguage": "en",
               "isPartOf": {"@id": SITE + "#website"}, "about": {"@id": SITE + "#church"}}
-        if key in {"hymns", "riddles", "jokes"}:
+        if key in READING_COLLECTIONS:
             categories = re.findall(r'<h3 id="(resource-[a-z-]+-title)">([^<]+)</h3>', main_html)
             # These links are headings in the actual server-rendered collection, not invented rich snippets.
             if categories:
@@ -337,7 +356,7 @@ def render_head(key, cfg, main_html):
     robots = "noindex" if cfg.get("noindex") else "index, follow, max-image-preview:large"
     t, d = esc(cfg["title"]), esc(cfg["desc"])
     hero_img = f"{p}assets/life/life-1.webp" if key == "" else f"{p}assets/church-photos/{ART_FILE[cfg['art']]}.webp"
-    if cfg.get("lyric"):
+    if cfg.get("lyric") or key in READING_COLLECTIONS:
         hero_img = None
     lines = [
         '<meta charset="UTF-8">',
@@ -474,6 +493,15 @@ def render_hero(key, cfg):
         ctas.append(f'<a class="{cls}" href="{esc(link(href, p))}"{rel}>{esc(label)}</a>')
     if key == "app":
         return render_app_hero(key, cfg, ctas)
+    if key in READING_COLLECTIONS:
+        return f'''<section class="reading-hero" aria-labelledby="page-title">
+      <div class="reading-hero-copy">
+        <p class="kicker">{esc(cfg["kicker"])}</p>
+        <h1 id="page-title" class="editorial-title">{cfg["h1"]}</h1>
+        <p>{esc(cfg["lead"])}</p>
+        <div class="hero-actions">{"".join(ctas)}</div>
+      </div>
+    </section>'''
     verse_html = ""
     if "verse" in cfg:
         tag, text, ref = cfg["verse"]
@@ -538,14 +566,18 @@ def render_footer(key, cfg):
 def render_home_hero(cfg):
     return f'''<section class="home-hero" aria-labelledby="page-title">
       <div class="home-hero-inner">
-        <img class="home-logo" src="assets/logo-transparent.png" alt="Perazim Mission Church logo" width="300" height="300" fetchpriority="high">
-        <p class="home-kicker">Sundays in Ngariama, Embu</p>
-        <h1 id="page-title" class="home-title">For God. For People. <em>For the City.</em></h1>
-        <p class="home-lead">A Christ-centred church family worshipping together in Ngariama, Embu. Come as you are. You belong here.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary cta-pulse" href="visit/">Plan my visit</a>
-          <a class="btn btn-secondary" href="{FB}" target="_blank" rel="noopener">Watch live on Facebook</a>
+        <p class="home-kicker">Perazim Mission Church · Embu, Kenya</p>
+        <h1 id="page-title" class="home-title">Worship with us <em>this Sunday.</em></h1>
+        <p class="home-lead">Join us at the Breakthrough Cathedral on Siakago Road. Our services are in Kiswahili and English.</p>
+        <div class="home-sunday-snapshot" aria-label="Regular Sunday schedule">
+          <span><strong>Bible hour</strong> 9:00 a.m.</span>
+          <span><strong>Main service</strong> 10:00 a.m.</span>
         </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="visit/">Plan my visit</a>
+          <a class="btn btn-secondary" href="{esc(MAP)}" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <p class="home-visit-note"><a href="{esc(wa("Hello, can you confirm this Sunday’s service times at Perazim?"))}" target="_blank" rel="noopener">Confirm this Sunday’s times on WhatsApp</a></p>
       </div>
     </section>'''
 

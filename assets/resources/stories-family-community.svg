@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Three houses around a shared courtyard tree</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#46295E"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M81 371h348v50H81z" fill="#896286"/><path d="M210 412q45-90 91-36l21 36z" fill="#D5A68B"/>
+<path d="M113 278h105v104H113z" fill="#E9B390"/><path d="m96 283 68-67 69 67z" fill="#9A5976"/><path d="M139 308h24v26h-24zm38 35h25v39h-25z" fill="#F9DFA2"/>
+<path d="M302 275h101v107H302z" fill="#F0C59F"/><path d="m286 280 69-63 63 63z" fill="#A76174"/><path d="M324 310h25v28h-25zm36 33h25v39h-25z" fill="#FBE7BD"/>
+<path d="M230 225h54v90h-54z" fill="#E1A789"/><path d="m221 230 36-45 37 45z" fill="#A25C72"/><path d="M250 241h15v20h-15" fill="#F8D29B"/>
+<path d="M257 372v-63" stroke="#754D66" stroke-width="8"/><circle cx="256" cy="305" r="26" fill="#849883"/><circle cx="273" cy="316" r="19" fill="#A3AB8B"/>
+</svg>

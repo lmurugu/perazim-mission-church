@@ -27,3 +27,9 @@ For the riddle game, put reviewed short answers, alternate wordings and Bible-ed
 The December 2026 editorial pass reviews each existing joke and Bible riddle individually. The review ledger records which fields changed, and never changes IDs, game scoring, official answers, references, or private device data. Keep a riddle's solution out of its question; use short, direct sentences without removing what makes the clue distinctive. Humour should come from a visible situation or surprising response, not from recognising an expression or knowing a particular culture. The four new joke topics are Curious Johnny, Pastors & priests, Lawyers & court, and Heaven & hell (imaginary or staged scenes). All additions are original, family-friendly text.
 
 Any future shared-voting deployment must build its seed and category allowlist from the current site catalogue and keep published IDs stable. The static site's personal emoji reactions are separate from voting.
+
+## New reading collections
+
+- Short stories are original fiction unless expressly marked as a Bible-inspired retelling. Each entry includes a short summary, a complete narrative, a takeaway and a Scripture reference for discussion.
+- Mind-blowing facts distinguish documented observations from Christian reflections. Every fact links to its supporting source. Sources are for reading and verification, not permission to copy their text.
+- The two new JSON files are website-only. They do not change the Android feed, account access or guest APK.

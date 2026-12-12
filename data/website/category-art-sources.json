@@ -78,5 +78,65 @@
     "asset": "assets/resources/jokes-lawyers.svg",
     "generation": "Original Perazim SVG: December 2026 plain-language collection",
     "sha256": "e6bb679fd52b312608804564c5e1bd69e8c6a5b4eacb2521474867296a42a9bf"
+  },
+  {
+    "asset": "assets/resources/stories-family-community.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "a560d151180731a0c6fa528277da90096caed2347fa3118c59dde950ba089fa4"
+  },
+  {
+    "asset": "assets/resources/stories-courage.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "9334549d82644a85ad7906a5cd8d11b5ba6c8b49dadbabec9a8503e4c20a2392"
+  },
+  {
+    "asset": "assets/resources/stories-forgiveness.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "ab6549e83ea3c7e26da0cff2e9d3b0a72846e5d46fee3ae4fb00b2256692c43f"
+  },
+  {
+    "asset": "assets/resources/stories-honesty.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "9fd47f889bd912050f098b321f6e45dbf8b788224468bcb3dd4d0ae3264db93f"
+  },
+  {
+    "asset": "assets/resources/stories-kindness.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "60500d595ee7fc54c9be2b37b5a80ffea59cbfa412f0fefa24d1febffac044aa"
+  },
+  {
+    "asset": "assets/resources/stories-prayer-trust.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "e3067b55cfa3edf9163d967bd8054ca38a4ceed82207481ef6807df214289aa5"
+  },
+  {
+    "asset": "assets/resources/facts-bible-history.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "747309bbaf92a22126727f10e11ca8f076af9af9d02ea8ce9e74f55653e58c5a"
+  },
+  {
+    "asset": "assets/resources/facts-faith-cultures.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "125b52ae2e2adcc0ac89ae184731fe025a60c69463960a706aa42c76e959bef7"
+  },
+  {
+    "asset": "assets/resources/facts-general-knowledge.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "ab8fc31d5b0d7f9e76234e9b075db8df82f0ec7e02d639e704727326a3196ab3"
+  },
+  {
+    "asset": "assets/resources/facts-nature.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "259a9cee6055369e181cef66c4dc367c1252bd4439e7d1a690b20cc46a9e186c"
+  },
+  {
+    "asset": "assets/resources/facts-science.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "cad09e225dc88792c155fbc0b15babf103122de6daccecf4aa13ff08f5cc46c1"
+  },
+  {
+    "asset": "assets/resources/facts-space.svg",
+    "generation": "Original Perazim reading-library SVG",
+    "sha256": "717a6fa32f3af4af22280f688d5bf159106d7ffcf37c945ab21068016b1ebf5e"
   }
 ]

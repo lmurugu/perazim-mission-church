@@ -62,7 +62,7 @@
         g.more.hidden=n<=g.limit;
         if(!g.more.hidden)g.more.textContent=`Show ${Math.min(24,n-g.limit)} more`;
       }
-      const unit=total===1?lib.dataset.resourceLibrary.replace(/s$/,""):lib.dataset.resourceLibrary;
+      const unit=total===1?(lib.dataset.resourceLibrary==="stories"?"story":lib.dataset.resourceLibrary.replace(/s$/,"")):lib.dataset.resourceLibrary;
       const loading=!!q.length&&lyricsState==="loading";
       status.textContent=loading?`${total} ${unit} · checking full lyrics…`:`${total} ${unit}`;
       empty.hidden=total>0||loading;

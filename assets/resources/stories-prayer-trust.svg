@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>A candle beside an open prayer book</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#422451"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<circle cx="259" cy="215" r="81" fill="#F3AB68" opacity=".25"/>
+<path d="M254 161q-34 42-18 57 15 15 28-3 7-15-10-54z" fill="#FFC479"/>
+<rect x="232" y="226" width="49" height="95" rx="9" fill="#FFF0C6"/><path d="M244 235v28m25-26v17" stroke="#DDA482" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="255" cy="321" rx="61" ry="14" fill="#B27571"/>
+<path d="M256 358q-53-30-109-15v62q56-18 109 9 51-27 109-9v-62q-58-15-109 15z" fill="#F6E1BB" stroke="#9F686F" stroke-width="6"/>
+<path d="M256 363v46m-89-40q36-7 67 7m50 0q36-13 63-7" fill="none" stroke="#C9907B" stroke-width="5" stroke-linecap="round"/>
+</svg>

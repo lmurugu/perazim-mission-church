@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Gift with a warmly tied ribbon</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#512B66"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M247 243q-79-20-66-60 13-34 66 13l10 24 13-24q54-45 65-12 10 39-68 59z" fill="#C87D80" stroke="#793C66" stroke-width="8"/>
+<rect x="151" y="240" width="210" height="47" rx="12" fill="#E5A06A" stroke="#8F536A" stroke-width="7"/><path d="M170 286h172v109H170z" fill="#F4D5A4" stroke="#8F536A" stroke-width="7"/>
+<path d="M239 240h33v155h-33z" fill="#A55376"/><path d="M178 302h53m47 0h57" stroke="#D8A285" stroke-width="5"/>
+<path d="M119 273q-26-15-36-5-17 17 17 41 40-22 28-36-4-5-9 0zm269-66q12-26 24-12 16 16-24 39-34-25-19-39 10-9 19 12z" fill="#D68B9D"/>
+</svg>

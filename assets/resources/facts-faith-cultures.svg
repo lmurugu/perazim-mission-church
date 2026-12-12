@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>An arched entrance with geometric colored glass</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#633B73"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M136 404V241a120 120 0 0 1 240 0v163z" fill="#A57486" stroke="#6E466C" stroke-width="9"/>
+<path d="M167 404V241a89 89 0 0 1 178 0v163z" fill="#F4D8B3" stroke="#CF9D85" stroke-width="7"/>
+<g fill="#CE9297" stroke="#99738B" stroke-width="5"><path d="m256 181 41 54-41 46-41-46z"/><path d="m211 252 37 42-37 47-37-47z"/><path d="m301 252 37 42-37 47-37-47z"/><path d="m256 311 42 46-42 46-42-46z"/></g>
+<path d="M130 405h252l21 16H109z" fill="#B4848F"/><circle cx="256" cy="234" r="13" fill="#FBD396"/>
+</svg>

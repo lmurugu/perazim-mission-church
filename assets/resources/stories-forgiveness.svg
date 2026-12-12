@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>A heart carefully mended with golden stitches</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#633B73"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<path d="M256 190C189 113 120 164 130 237c5 46 54 87 126 142 71-55 121-96 126-142 10-73-59-124-126-47z" fill="#CD7A79" stroke="#7C3F65" stroke-width="9"/>
+<path d="m256 189-17 52 34 26-28 31 11 81" fill="none" stroke="#7C3F65" stroke-width="7"/>
+<path d="m240 218 22 8m-29 12 23 10m-5 9 13-17m-3 40 22-3m-43 14 25 9m-25 18 24-6m-20 25 23-5" stroke="#FFD99F" stroke-width="6" stroke-linecap="round"/>
+<path d="M166 238q-3-39 27-44" fill="none" stroke="#EFA595" stroke-width="8" stroke-linecap="round"/>
+</svg>

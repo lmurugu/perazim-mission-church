@@ -188,9 +188,9 @@ BLOCK = re.compile(r"(<!-- feed:(\w+) -->)(.*?)(<!-- /feed:\2 -->)", re.S)
 def fill_page(text, feeds):
     def sub(m):
         tab = m.group(2)
-        if tab not in HTML_RENDERERS:
+        if tab not in HTML_RENDERERS and tab not in CATEGORIES:
             raise SystemExit(f"unknown feed block '{tab}'")
-        parts = (html_library(tab, website_items(ROOT, tab, feeds[tab])) if tab in CATEGORIES else HTML_RENDERERS[tab](feeds[tab])) or [EMPTY_TEXT]
+        parts = (html_library(tab, website_items(ROOT, tab, feeds.get(tab, []))) if tab in CATEGORIES else HTML_RENDERERS[tab](feeds[tab])) or [EMPTY_TEXT]
         return m.group(1) + "\n" + "\n".join(parts) + "\n" + m.group(4)
     return BLOCK.sub(sub, text)
 

@@ -1,0 +1,760 @@
+{
+  "facts": [
+    {
+      "id": "deep-001",
+      "title": "Most of Earth’s water is ocean water",
+      "topic": "nature",
+      "fact": "About 97% of the water on Earth is in the oceans, so it is salty rather than fresh water.",
+      "reflection": "Fresh water is easy to take for granted. Christians can treat saving it and sharing it wisely as ways to love their neighbours.",
+      "sourceLabel": "NOAA Ocean Service — Ocean Water",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "deep-002",
+      "title": "A watery planet",
+      "topic": "nature",
+      "fact": "Oceans cover more than 70% of Earth’s surface.",
+      "reflection": "",
+      "sourceLabel": "NOAA Ocean Service — Ocean Water",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "deep-003",
+      "title": "Reefs support many fish",
+      "topic": "nature",
+      "fact": "Healthy coral reefs support about one quarter of ocean fish species.",
+      "reflection": "",
+      "sourceLabel": "NOAA — Coral Reef Ecosystems",
+      "sourceUrl": "https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems"
+    },
+    {
+      "id": "deep-004",
+      "title": "A natural coastal shield",
+      "topic": "nature",
+      "fact": "Coral reefs can reduce the force of waves and help protect shorelines from storms and erosion.",
+      "reflection": "Genesis describes people caring for the earth. A reef is one example of a living place worth looking after, even if we rarely see it.",
+      "sourceLabel": "NOAA Ocean Service — Coral Reef Protection",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/coral_protect.html"
+    },
+    {
+      "id": "deep-005",
+      "title": "More than 800 reef builders",
+      "topic": "nature",
+      "fact": "Scientists have identified more than 800 species of reef-building coral.",
+      "reflection": "",
+      "sourceLabel": "NOAA — Coral Reefs: Essential and Threatened",
+      "sourceUrl": "https://www.noaa.gov/explainers/coral-reefs-essential-and-threatened"
+    },
+    {
+      "id": "deep-006",
+      "title": "Three hearts",
+      "topic": "nature",
+      "fact": "An octopus has three hearts: two send blood through its gills, and one sends it around the body.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian Ocean — Cephalopods",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+    },
+    {
+      "id": "deep-007",
+      "title": "Why flamingos are pink",
+      "topic": "nature",
+      "fact": "Flamingos get their pink colour from pigments in the algae and small animals they eat.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Zoo — Why Are Flamingos Pink?",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+    },
+    {
+      "id": "deep-008",
+      "title": "Birds that fly backwards",
+      "topic": "nature",
+      "fact": "Hummingbirds can hover in place and fly backwards.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Zoo — Hummingbirds",
+      "sourceUrl": "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+    },
+    {
+      "id": "deep-009",
+      "title": "A bee’s food map",
+      "topic": "nature",
+      "fact": "A honeybee can use a waggle dance to give nestmates clues about where it found food.",
+      "reflection": "The bee’s dance invites us to notice how much life can happen quietly in a garden. Psalm 104 pays that kind of attention to the living world.",
+      "sourceLabel": "USDA Agricultural Research Service — Honey Bees and Flower Patches",
+      "sourceUrl": "https://www.ars.usda.gov/news-events/news/research-news/2023/honey-bees-more-faithful-to-their-flower-patches-than-bumble-bees/"
+    },
+    {
+      "id": "deep-010",
+      "title": "A journey across generations",
+      "topic": "nature",
+      "fact": "Some monarch butterflies travel thousands of miles, and their migration takes more than one generation to complete.",
+      "reflection": "Christians often learn from people who began work they would never see finished. The butterfly journey offers a picture to discuss, not a proof about how faith works.",
+      "sourceLabel": "U.S. National Park Service — Monarch Migration",
+      "sourceUrl": "https://www.nps.gov/subjects/pollinators/migratingmonarchs.htm"
+    },
+    {
+      "id": "deep-011",
+      "title": "Earth’s biggest habitat",
+      "topic": "nature",
+      "fact": "The deep sea is the largest habitat on Earth.",
+      "reflection": "",
+      "sourceLabel": "NOAA Ocean Today — Know Your Ocean",
+      "sourceUrl": "https://oceantoday.noaa.gov/knowyourocean/"
+    },
+    {
+      "id": "deep-012",
+      "title": "Glowing ocean life",
+      "topic": "nature",
+      "fact": "Some ocean creatures make their own light through a chemical reaction inside their bodies.",
+      "reflection": "",
+      "sourceLabel": "NOAA Ocean Service — Bioluminescence",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/biolum.html"
+    },
+    {
+      "id": "deep-013",
+      "title": "A glowing deep-sea majority",
+      "topic": "nature",
+      "fact": "In one open-ocean zone about 200 to 1,000 metres deep, NOAA reports that roughly 80% of the animals can produce light.",
+      "reflection": "",
+      "sourceLabel": "NOAA Ocean Exploration — Bioluminescence",
+      "sourceUrl": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/"
+    },
+    {
+      "id": "deep-014",
+      "title": "Tiny pollen couriers",
+      "topic": "nature",
+      "fact": "When many insects visit flowers, pollen sticks to their bodies and gets carried to another flower, helping plants reproduce.",
+      "reflection": "Paul used planting and watering as pictures of working together in 1 Corinthians 3. Pollination is a separate natural example of small actions helping bring new growth.",
+      "sourceLabel": "Natural History Museum — Insect Pollination",
+      "sourceUrl": "https://www.nhm.ac.uk/discover/insect-pollination.html"
+    },
+    {
+      "id": "deep-015",
+      "title": "A panda’s extra grip",
+      "topic": "nature",
+      "fact": "A giant panda grips bamboo with a wrist bone that works like a thumb, though it is not a true thumb.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Zoo — Giant Panda",
+      "sourceUrl": "https://nationalzoo.si.edu/animals/giant-panda"
+    },
+    {
+      "id": "deep-016",
+      "title": "Turtles use Earth as a compass",
+      "topic": "nature",
+      "fact": "Sea turtles can sense Earth’s magnetic field and use it to help guide their journeys, though scientists are still studying exactly how.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian Ocean — Sea Turtles",
+      "sourceUrl": "https://ocean.si.edu/ocean-life/reptiles/sea-turtles"
+    },
+    {
+      "id": "deep-017",
+      "title": "A very long tongue",
+      "topic": "nature",
+      "fact": "A giant anteater’s tongue can be about 60 centimetres long and flick in and out up to 150 times in a minute.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Zoo — Giant Anteater",
+      "sourceUrl": "https://www.nationalzoo.si.edu/animals/giant-anteater"
+    },
+    {
+      "id": "deep-018",
+      "title": "Light’s long trip to Earth",
+      "topic": "space",
+      "fact": "Sunlight takes about 8 minutes and 20 seconds to reach Earth.",
+      "reflection": "Psalm 19 invites us to notice the heavens. Learning how far light travels is one way to slow down and notice.",
+      "sourceLabel": "NASA: What Is a Light-Day?",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+    },
+    {
+      "id": "deep-019",
+      "title": "Venus has a very long day",
+      "topic": "space",
+      "fact": "Venus takes about 243 Earth days to turn once on its axis, longer than the 225 Earth days it takes to go around the Sun.",
+      "reflection": "",
+      "sourceLabel": "NASA: Venus Facts",
+      "sourceUrl": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "id": "deep-020",
+      "title": "Mercury’s long sunrise-to-sunrise day",
+      "topic": "space",
+      "fact": "A day from one sunrise to the next on Mercury lasts about 176 Earth days.",
+      "reflection": "A slow day on Mercury and a busy day at home both have a place in creation. For Christians, learning about time can be a reason for wonder, not a test of faith.",
+      "sourceLabel": "NASA: Mercury Facts",
+      "sourceUrl": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "id": "deep-021",
+      "title": "Mercury’s short year",
+      "topic": "space",
+      "fact": "Mercury goes all the way around the Sun in just 88 Earth days.",
+      "reflection": "",
+      "sourceLabel": "NASA Space Place: Mercury",
+      "sourceUrl": "https://spaceplace.nasa.gov/all-about-mercury/en/"
+    },
+    {
+      "id": "deep-022",
+      "title": "Jupiter’s giant storm",
+      "topic": "space",
+      "fact": "Jupiter’s Great Red Spot is a storm larger than Earth that people have observed for more than 300 years.",
+      "reflection": "",
+      "sourceLabel": "NASA: Jupiter Facts",
+      "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "id": "deep-023",
+      "title": "Saturn’s rings are surprisingly thin",
+      "topic": "space",
+      "fact": "Saturn’s main rings stretch about 282,000 kilometres across but are generally only around 10 metres thick.",
+      "reflection": "",
+      "sourceLabel": "NASA: Saturn Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "id": "deep-024",
+      "title": "Would Saturn float?",
+      "topic": "space",
+      "fact": "Saturn’s average density is lower than water’s. Scientists use the picture of a giant ocean to explain the difference, even though there is no ocean that could hold the planet.",
+      "reflection": "",
+      "sourceLabel": "NASA: Saturn Facts",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "id": "deep-025",
+      "title": "Neptune’s quick spin",
+      "topic": "space",
+      "fact": "A day on Neptune lasts about 16 Earth hours.",
+      "reflection": "",
+      "sourceLabel": "NASA: Neptune Facts",
+      "sourceUrl": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+      "id": "deep-026",
+      "title": "A very long Pluto year",
+      "topic": "space",
+      "fact": "Pluto takes about 248 Earth years to orbit the Sun once.",
+      "reflection": "",
+      "sourceLabel": "NASA: Pluto Facts",
+      "sourceUrl": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+      "id": "deep-027",
+      "title": "The Moon is slowly drifting away",
+      "topic": "space",
+      "fact": "The Moon moves away from Earth by about 3.8 centimetres each year.",
+      "reflection": "",
+      "sourceLabel": "NASA: Five Things to Know About the Moon",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moon/five-things-to-know-about-the-moon/"
+    },
+    {
+      "id": "deep-028",
+      "title": "The Sun also spins",
+      "topic": "space",
+      "fact": "The middle of the Sun turns all the way around in about 25 Earth days. Other parts turn more slowly.",
+      "reflection": "",
+      "sourceLabel": "NASA: Sun Facts",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "id": "deep-029",
+      "title": "Eight planets",
+      "topic": "space",
+      "fact": "Our solar system has eight planets orbiting the Sun. Pluto is classed as a dwarf planet.",
+      "reflection": "",
+      "sourceLabel": "NASA: Solar System Facts",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/"
+    },
+    {
+      "id": "deep-030",
+      "title": "The biggest rocky planet",
+      "topic": "space",
+      "fact": "Earth is the largest of the four rocky planets closest to the Sun.",
+      "reflection": "",
+      "sourceLabel": "NASA: Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "deep-031",
+      "title": "Why Earth has leap years",
+      "topic": "space",
+      "fact": "Earth’s trip around the Sun takes a little more than 365 days. Leap years help keep our calendar in step with the seasons.",
+      "reflection": "",
+      "sourceLabel": "NASA: Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "deep-032",
+      "title": "The Moon’s dramatic beginning",
+      "topic": "space",
+      "fact": "A leading scientific idea is that the Moon formed after a large object struck the young Earth billions of years ago.",
+      "reflection": "",
+      "sourceLabel": "NASA: Earth Facts",
+      "sourceUrl": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "deep-033",
+      "title": "Mars has a canyon thousands of kilometres long",
+      "topic": "space",
+      "fact": "Valles Marineris on Mars is a canyon system about 3,870 kilometres long. NASA describes it as one of the solar system’s most remarkable land features.",
+      "reflection": "",
+      "sourceLabel": "NASA: Mars Facts",
+      "sourceUrl": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "id": "deep-034",
+      "title": "How rainbows get their colours",
+      "topic": "science",
+      "fact": "Sunlight bends and reflects inside raindrops. The drops spread the colours so someone looking from the right place sees a rainbow.",
+      "reflection": "Genesis 9 uses the rainbow as a sign of God’s promise. The science of how we see the colours answers a different question.",
+      "sourceLabel": "NOAA NESDIS: What Causes a Rainbow?",
+      "sourceUrl": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow"
+    },
+    {
+      "id": "deep-035",
+      "title": "Why the daytime sky looks blue",
+      "topic": "science",
+      "fact": "Air spreads blue light more than red light. That scattered blue light reaches our eyes from all over the daytime sky.",
+      "reflection": "",
+      "sourceLabel": "NOAA NESDIS: Why Is the Sky Blue?",
+      "sourceUrl": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue"
+    },
+    {
+      "id": "deep-036",
+      "title": "The air makes thunder",
+      "topic": "science",
+      "fact": "Lightning heats nearby air very quickly. The hot air expands so suddenly that it makes the sound we hear as thunder.",
+      "reflection": "",
+      "sourceLabel": "NOAA: The Sound of Thunder",
+      "sourceUrl": "https://www.noaa.gov/jetstream/lightning/sound-of-thunder"
+    },
+    {
+      "id": "deep-037",
+      "title": "Sound travels faster in water",
+      "topic": "science",
+      "fact": "Sound travels roughly 1,500 metres per second in seawater, compared with about 340 metres per second in air. The exact speed depends on conditions.",
+      "reflection": "",
+      "sourceLabel": "NOAA Ocean Service: How Far Does Sound Travel in the Ocean?",
+      "sourceUrl": "https://oceanservice.noaa.gov/facts/sound.html"
+    },
+    {
+      "id": "deep-038",
+      "title": "Continents move very slowly",
+      "topic": "science",
+      "fact": "The large plates that make up Earth’s outer shell move only a few centimetres a year, about as fast as fingernails grow.",
+      "reflection": "",
+      "sourceLabel": "U.S. Geological Survey: Plate Speeds",
+      "sourceUrl": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move"
+    },
+    {
+      "id": "deep-039",
+      "title": "What starts an earthquake?",
+      "topic": "science",
+      "fact": "Earthquakes can happen when two sides of a crack in the ground suddenly slip. The slip sends energy through the rock and shakes the ground.",
+      "reflection": "Knowing how shaking happens helps communities prepare. Caring for people after a disaster matters more than guessing why it happened.",
+      "sourceLabel": "U.S. Geological Survey: What Causes Earthquakes?",
+      "sourceUrl": "https://www.usgs.gov/faqs/what-earthquake-and-what-causes-them-happen"
+    },
+    {
+      "id": "deep-040",
+      "title": "Why magma can rise",
+      "topic": "science",
+      "fact": "Melted rock underground is called magma. It can rise because it is often less dense than the solid rock around it.",
+      "reflection": "",
+      "sourceLabel": "U.S. Geological Survey: How Do Volcanoes Erupt?",
+      "sourceUrl": "https://www.usgs.gov/faqs/how-do-volcanoes-erupt"
+    },
+    {
+      "id": "deep-041",
+      "title": "When water freezes and boils",
+      "topic": "science",
+      "fact": "At standard air pressure, pure water freezes at about 0°C and boils at about 100°C. The boiling temperature drops where the air pressure is lower.",
+      "reflection": "Reliable patterns in nature let people test what they think and learn when they are wrong. Christians can value that honesty.",
+      "sourceLabel": "National Institute of Standards and Technology: Temperature",
+      "sourceUrl": "https://www.nist.gov/pml/owm/si-units-temperature"
+    },
+    {
+      "id": "deep-042",
+      "title": "The dew point",
+      "topic": "science",
+      "fact": "The dew point is the temperature to which air must cool before its water vapour starts turning into water drops.",
+      "reflection": "",
+      "sourceLabel": "NOAA NESDIS: What Is Humidity?",
+      "sourceUrl": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity"
+    },
+    {
+      "id": "deep-043",
+      "title": "A battery stores energy in chemicals",
+      "topic": "science",
+      "fact": "A battery stores energy in chemicals. It turns that stored energy into electricity when it powers something.",
+      "reflection": "",
+      "sourceLabel": "U.S. Department of Energy: Batteries",
+      "sourceUrl": "https://www.energy.gov/science/doe-explainsbatteries"
+    },
+    {
+      "id": "deep-044",
+      "title": "How a cloud can appear",
+      "topic": "science",
+      "fact": "When moist air cools enough, some of its water vapour can turn into tiny drops. Many of those drops together are what we see as a cloud.",
+      "reflection": "",
+      "sourceLabel": "NOAA: Cloud in a Bottle",
+      "sourceUrl": "https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/cloud-in-bottle"
+    },
+    {
+      "id": "deep-045",
+      "title": "Why auroras glow",
+      "topic": "science",
+      "fact": "Particles from space move along paths shaped by Earth’s magnetic field. When they meet gases high above the ground, those gases give off light.",
+      "reflection": "",
+      "sourceLabel": "NASA: Auroras",
+      "sourceUrl": "https://science.nasa.gov/sun/auroras/"
+    },
+    {
+      "id": "deep-046",
+      "title": "Earth has a natural space shield",
+      "topic": "science",
+      "fact": "Earth’s air and magnetic field protect people at the surface from much of the radiation found in space. Astronauts outside that protection face different risks.",
+      "reflection": "As Psalm 121 pictures God watching over us, the word shield can be a useful image. Earth’s magnetic field is a physical fact, not a measurement of spiritual protection.",
+      "sourceLabel": "NASA: The Human Body in Space",
+      "sourceUrl": "https://www.nasa.gov/humans-in-space/the-human-body-in-space/"
+    },
+    {
+      "id": "deep-047",
+      "title": "A complete New Testament from the 300s",
+      "topic": "bible-history",
+      "fact": "Codex Sinaiticus was copied by hand around the middle of the fourth century. It contains the earliest surviving complete copy of the Christian New Testament.",
+      "reflection": "Before printed Bibles were common, the work of copying books helped later generations read them.",
+      "sourceLabel": "Codex Sinaiticus Project: About the Codex",
+      "sourceUrl": "https://codexsinaiticus.org/en/codex/default.aspx"
+    },
+    {
+      "id": "deep-048",
+      "title": "Two rare early Bible manuscripts",
+      "topic": "bible-history",
+      "fact": "Codex Sinaiticus and Codex Vaticanus are two nearly complete Christian Bible manuscripts from about the same early period. Vaticanus is kept in the Vatican Library in Rome.",
+      "reflection": "",
+      "sourceLabel": "Codex Sinaiticus Project: Date",
+      "sourceUrl": "https://codexsinaiticus.org/en/codex/date.aspx"
+    },
+    {
+      "id": "deep-049",
+      "title": "Bible pages made from animal skin",
+      "topic": "bible-history",
+      "fact": "The pages of Codex Sinaiticus were written on parchment. Parchment is made from animal skin prepared for writing.",
+      "reflection": "",
+      "sourceLabel": "Codex Sinaiticus Project: Conservation Report",
+      "sourceUrl": "https://codexsinaiticus.org/en/project/conservation_report.aspx"
+    },
+    {
+      "id": "deep-050",
+      "title": "An ancient Bible also carries other early Christian writings",
+      "topic": "bible-history",
+      "fact": "Codex Sinaiticus includes the Epistle of Barnabas and part of the Shepherd of Hermas after the New Testament. These early Christian writings are not part of most Protestant Bibles.",
+      "reflection": "",
+      "sourceLabel": "British Library Archives: Add MS 43725",
+      "sourceUrl": "https://searcharchives.bl.uk/catalog/032-002169711"
+    },
+    {
+      "id": "deep-051",
+      "title": "Why the name Sinaiticus?",
+      "topic": "bible-history",
+      "fact": "Codex Sinaiticus takes its name from Mount Sinai. Parts of the manuscript were kept at Saint Catherine’s Monastery there.",
+      "reflection": "",
+      "sourceLabel": "Codex Sinaiticus Project: History",
+      "sourceUrl": "https://codexsinaiticus.org/en/codex/history.aspx"
+    },
+    {
+      "id": "deep-052",
+      "title": "A cave discovery in 1947",
+      "topic": "bible-history",
+      "fact": "Bedouin shepherds found ancient scrolls in a cave in the Judean Desert in 1947. The Library of Congress recounts how a shepherd looking for a lost goat is said to have found the cave.",
+      "reflection": "",
+      "sourceLabel": "Library of Congress: Scrolls from the Dead Sea",
+      "sourceUrl": "https://www.loc.gov/exhibits/scrolls/intr.html"
+    },
+    {
+      "id": "deep-053",
+      "title": "Hebrew Bible copies much older than previously known",
+      "topic": "bible-history",
+      "fact": "Some Hebrew Scripture copies among the Dead Sea Scrolls are nearly a thousand years older than the surviving copies scholars had known before the finds.",
+      "reflection": "Old manuscripts give us materials to compare and questions to ask carefully. Faith does not require us to pretend the work of historians is simple.",
+      "sourceLabel": "Library of Congress: Scrolls from the Dead Sea",
+      "sourceUrl": "https://www.loc.gov/exhibits/scrolls/intr.html"
+    },
+    {
+      "id": "deep-054",
+      "title": "Almost every book of the Hebrew Bible",
+      "topic": "bible-history",
+      "fact": "The scrolls found around Qumran include fragments from every book of the Hebrew Bible except Esther, according to the Library of Congress.",
+      "reflection": "",
+      "sourceLabel": "Library of Congress: The Qumran Library",
+      "sourceUrl": "https://www.loc.gov/exhibits/scrolls/libr.html"
+    },
+    {
+      "id": "deep-055",
+      "title": "An Isaiah scroll more than seven metres long",
+      "topic": "bible-history",
+      "fact": "The Great Isaiah Scroll measures about 7.17 metres along its centre. It preserves the book of Isaiah on one long scroll.",
+      "reflection": "",
+      "sourceLabel": "Israel Museum: Great Isaiah Scroll Conservation",
+      "sourceUrl": "https://www.imj.org.il/en/node/6594533"
+    },
+    {
+      "id": "deep-056",
+      "title": "A Bible made with movable metal type",
+      "topic": "bible-history",
+      "fact": "Printed around 1455, the Gutenberg Bible was the first major work made in Europe using movable metal type: separate metal letters that could be arranged and reused.",
+      "reflection": "Printing made it possible to produce more copies. Christians reading a Bible today can be thankful for the people who worked to make texts available.",
+      "sourceLabel": "Harvard Library: The Gutenberg Bible",
+      "sourceUrl": "https://library.harvard.edu/collections/gutenberg-bible"
+    },
+    {
+      "id": "deep-057",
+      "title": "About 180 Gutenberg Bibles",
+      "topic": "bible-history",
+      "fact": "The Library of Congress estimates that about 180 copies of the Gutenberg Bible were printed. The surviving copies are now kept in collections around the world.",
+      "reflection": "",
+      "sourceLabel": "Library of Congress: Gutenberg Bible Interactive",
+      "sourceUrl": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html"
+    },
+    {
+      "id": "deep-058",
+      "title": "The King James Bible first appeared in 1611",
+      "topic": "bible-history",
+      "fact": "The first edition of the King James Version, a translation of the Bible into English, was published in 1611.",
+      "reflection": "",
+      "sourceLabel": "Library of Congress: Religion and the Founding of the American Republic",
+      "sourceUrl": "https://www.loc.gov/exhibits/religion/rel01.html"
+    },
+    {
+      "id": "deep-059",
+      "title": "A weekly Jewish day of rest",
+      "topic": "faith-cultures",
+      "fact": "In Jewish practice, Shabbat begins before sunset on Friday and ends after nightfall on Saturday.",
+      "reflection": "Christians who read the Bible’s Sabbath passages can learn respectfully about how Jewish neighbours keep a day apart.",
+      "sourceLabel": "Chabad: What Is Shabbat?",
+      "sourceUrl": "https://www.chabad.org/library/article_cdo/aid/633659/jewish/What-Is-Shabbat.htm"
+    },
+    {
+      "id": "deep-060",
+      "title": "A meal everyone can share",
+      "topic": "faith-cultures",
+      "fact": "Many Sikh places of worship, called gurdwaras, serve langar. It is a free meal where people of different backgrounds can sit and eat together.",
+      "reflection": "Christians can recognise the kindness of an open table and think about their own call to welcome strangers.",
+      "sourceLabel": "Shiromani Gurdwara Parbandhak Committee: Gurdwaras",
+      "sourceUrl": "https://new.sgpc.net/gurdwara/"
+    },
+    {
+      "id": "deep-061",
+      "title": "A calendar with nineteen months",
+      "topic": "faith-cultures",
+      "fact": "The Bahá’í calendar has 19 months of 19 days each. Extra days are added so the calendar stays in step with the year.",
+      "reflection": "",
+      "sourceLabel": "Bahá’í Reference Library: The Bahá’í Calendar",
+      "sourceUrl": "https://www.bahai.org/action/devotional-life/calendar"
+    },
+    {
+      "id": "deep-062",
+      "title": "A day that begins at sunset",
+      "topic": "faith-cultures",
+      "fact": "In the Bahá’í calendar, a day runs from one sunset to the next, rather than from midnight to midnight.",
+      "reflection": "",
+      "sourceLabel": "Bahá’í Reference Library: The Bahá’í Calendar",
+      "sourceUrl": "https://www.bahai.org/action/devotional-life/calendar"
+    },
+    {
+      "id": "deep-063",
+      "title": "A festival of lights",
+      "topic": "faith-cultures",
+      "fact": "Deepavali, also called Diwali, is celebrated by different communities in India. Lights are a familiar part of the festival, though its meaning and customs vary.",
+      "reflection": "",
+      "sourceLabel": "UNESCO Intangible Cultural Heritage: Deepavali",
+      "sourceUrl": "https://ich.unesco.org/en/RL/deepavali-02312"
+    },
+    {
+      "id": "deep-064",
+      "title": "What Vesak remembers",
+      "topic": "faith-cultures",
+      "fact": "Many Buddhists mark Vesak by remembering the Buddha’s birth, enlightenment and death.",
+      "reflection": "Learning what a neighbour’s festival means to them is one way to listen well, even when our beliefs differ.",
+      "sourceLabel": "United Nations: Vesak Day",
+      "sourceUrl": "https://www.un.org/en/events/vesakday/index.shtml"
+    },
+    {
+      "id": "deep-065",
+      "title": "Kiswahili has a world day",
+      "topic": "faith-cultures",
+      "fact": "In 2021, UNESCO named 7 July World Kiswahili Language Day. Kiswahili was the first African language to receive this kind of recognition from the United Nations.",
+      "reflection": "",
+      "sourceLabel": "UNESCO: World Kiswahili Language Day",
+      "sourceUrl": "https://www.unesco.org/en/days/kiswahili-language"
+    },
+    {
+      "id": "deep-066",
+      "title": "Sacred hymns passed on by memory",
+      "topic": "faith-cultures",
+      "fact": "The Vedas include sacred hymns in Sanskrit. For generations, people learned them by listening and repeating them.",
+      "reflection": "",
+      "sourceLabel": "The Metropolitan Museum of Art: South Asia, 2000–1000 BCE",
+      "sourceUrl": "https://www.metmuseum.org/de/toah/ht/03/ssa"
+    },
+    {
+      "id": "deep-067",
+      "title": "Ramadan fasting hours",
+      "topic": "faith-cultures",
+      "fact": "During Ramadan, Muslims who are able to fast do not eat or drink between dawn and sunset. There are exceptions for people who cannot fast.",
+      "reflection": "Fasting also appears in the Christian tradition, with different practices and meanings. It is possible to notice a shared practice without making the two faiths the same.",
+      "sourceLabel": "UAE Government: Ramadan",
+      "sourceUrl": "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/ramadan"
+    },
+    {
+      "id": "deep-068",
+      "title": "A place remembered for an early Buddhist teaching",
+      "topic": "faith-cultures",
+      "fact": "According to Buddhist texts, Sarnath is where the Buddha gave his first teaching after enlightenment. People visit the site in northern India today.",
+      "reflection": "",
+      "sourceLabel": "UNESCO: Ancient Buddhist Site of Sarnath",
+      "sourceUrl": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list"
+    },
+    {
+      "id": "deep-069",
+      "title": "The Great Wall is a network of walls",
+      "topic": "general-knowledge",
+      "fact": "UNESCO records more than 20,000 kilometres of Great Wall sections. They were built in different periods, from the third century BCE to the seventeenth century CE.",
+      "reflection": "",
+      "sourceLabel": "UNESCO World Heritage Centre: The Great Wall",
+      "sourceUrl": "https://whc.unesco.org/en/list/438/"
+    },
+    {
+      "id": "deep-070",
+      "title": "Who built Great Zimbabwe?",
+      "topic": "general-knowledge",
+      "fact": "Shona-speaking people built Great Zimbabwe. Work at the site began around the eleventh century. It became an important centre in southern Africa.",
+      "reflection": "",
+      "sourceLabel": "UNESCO World Heritage Centre: Great Zimbabwe",
+      "sourceUrl": "https://whc.unesco.org/en/list/364/"
+    },
+    {
+      "id": "deep-071",
+      "title": "What “Zimbabwe” means",
+      "topic": "general-knowledge",
+      "fact": "UNESCO gives the meaning of the Shona word “Zimbabwe” as “house in stone”. The walls of Great Zimbabwe help make sense of the name.",
+      "reflection": "",
+      "sourceLabel": "UNESCO World Heritage Centre: Great Zimbabwe",
+      "sourceUrl": "https://whc.unesco.org/en/list/364/"
+    },
+    {
+      "id": "deep-072",
+      "title": "Paper has ancient roots",
+      "topic": "general-knowledge",
+      "fact": "People in China learned to make paper from mashed plant fibres nearly 2,000 years ago. A wet layer of fibres can dry into a sheet.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Museum of Natural History: Nature of the Book",
+      "sourceUrl": "https://naturalhistory.si.edu/exhibit/nature-of-the-book"
+    },
+    {
+      "id": "deep-073",
+      "title": "A printed book with a date from 868",
+      "topic": "general-knowledge",
+      "fact": "The Diamond Sutra, a Chinese Buddhist scroll dated 868 CE, is the earliest known complete printed book that carries a date.",
+      "reflection": "",
+      "sourceLabel": "International Dunhuang Programme: Cave 17",
+      "sourceUrl": "https://idp.bl.uk/discover/learning/dunhuang/collection-items/cave-17-the-library-cave/"
+    },
+    {
+      "id": "deep-074",
+      "title": "A printed scroll about five metres long",
+      "topic": "general-knowledge",
+      "fact": "The dated copy of the Diamond Sutra is not a book you open at the middle. It is a scroll about five metres long.",
+      "reflection": "",
+      "sourceLabel": "International Dunhuang Programme: Printed Diamond Sutra",
+      "sourceUrl": "https://idp.bl.uk/wp-content/uploads/2025/01/BL.SR_.Large_.Print_.Guide_.V3.pdf"
+    },
+    {
+      "id": "deep-075",
+      "title": "The first emperor of a united China",
+      "topic": "general-knowledge",
+      "fact": "Qin Shihuangdi brought several states together under one rule in 221 BCE. He became the first emperor of the Qin dynasty.",
+      "reflection": "",
+      "sourceLabel": "Smithsonian National Museum of Asian Art: Chinese History Timeline",
+      "sourceUrl": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/interactives/timelines/timeline-of-chinese-history-art-and-culture/"
+    },
+    {
+      "id": "deep-076",
+      "title": "The first printed copies of a famous declaration",
+      "topic": "general-knowledge",
+      "fact": "John Dunlap printed the first copies of the United States Declaration of Independence in Philadelphia on 4 July 1776.",
+      "reflection": "",
+      "sourceLabel": "Library of Congress: Battle Joined",
+      "sourceUrl": "https://www.loc.gov/exhibits/creating-the-united-states/battle-joined.html"
+    },
+    {
+      "id": "fact-kenya-mountain-volcano",
+      "title": "Kenya’s highest mountain was a volcano",
+      "topic": "nature",
+      "fact": "Mount Kenya is an extinct volcano. Its highest peak is 5,199 metres above sea level, making it Africa’s second-highest peak. Its valleys also show signs that glaciers once shaped the land.",
+      "reflection": "Psalm 121 begins by looking toward the hills. Christians can enjoy the hills and remember that the psalm points beyond them to God for help.",
+      "sourceLabel": "UNESCO: Mount Kenya National Park and Natural Forest",
+      "sourceUrl": "https://whc.unesco.org/en/list/800/"
+    },
+    {
+      "id": "fact-kenya-flamingo-lakes",
+      "title": "Flamingos move between three Kenyan lakes",
+      "topic": "nature",
+      "fact": "Lake Bogoria, Lake Nakuru and Lake Elementaita form one protected lake system. Lesser flamingos move between the lakes, so protecting the network matters, not just protecting one shoreline.",
+      "reflection": "Paying attention to how habitats fit together can help us care for the living world.",
+      "sourceLabel": "UNESCO: Kenya Lake System in the Great Rift Valley",
+      "sourceUrl": "https://whc.unesco.org/en/list/1060/"
+    },
+    {
+      "id": "fact-lamu-living-town",
+      "title": "Lamu’s old town is still a living town",
+      "topic": "faith-cultures",
+      "fact": "Lamu Old Town is the oldest and best-preserved Swahili settlement in East Africa, according to UNESCO. Its people still use the town for everyday life. Lamu has also been an important centre for festivals and study in East African Islamic culture.",
+      "reflection": "Christians can learn about a neighbour’s history without pretending our beliefs are identical.",
+      "sourceLabel": "UNESCO: Lamu Old Town",
+      "sourceUrl": "https://whc.unesco.org/en/list/1055/"
+    },
+    {
+      "id": "fact-mijikenda-kaya-forests",
+      "title": "Sacred forests preserve the sites of old villages",
+      "topic": "faith-cultures",
+      "fact": "The Mijikenda Kaya Forests include ten forest sites along Kenya’s coast. Inside are remains of old villages called kayas. Mijikenda communities regard the sites as sacred and have helped protect the surrounding forests.",
+      "reflection": "Respect begins with learning what a place means to the people who care for it.",
+      "sourceLabel": "UNESCO: Sacred Mijikenda Kaya Forests",
+      "sourceUrl": "https://whc.unesco.org/en/list/1231/"
+    },
+    {
+      "id": "fact-stone-walls-mortar-free",
+      "title": "A Kenyan settlement used stone walls without mortar",
+      "topic": "general-knowledge",
+      "fact": "Thimlich Ohinga, near Lake Victoria, has large stone walls built without mortar, the paste that usually joins stones. UNESCO says the walls likely helped protect communities and their animals.",
+      "reflection": "A strong community is often built through many small acts that fit together.",
+      "sourceLabel": "UNESCO: Thimlich Ohinga Archaeological Site",
+      "sourceUrl": "https://whc.unesco.org/en/list/1450/"
+    },
+    {
+      "id": "fact-fort-jesus-mombasa",
+      "title": "Fort Jesus tells several chapters of Mombasa’s past",
+      "topic": "general-knowledge",
+      "fact": "The Portuguese built Fort Jesus in Mombasa between 1593 and 1596 to protect the port. Control changed several times, so one building holds clues to several periods of the city’s history.",
+      "reflection": "",
+      "sourceLabel": "UNESCO: Fort Jesus, Mombasa",
+      "sourceUrl": "https://whc.unesco.org/en/list/1295/"
+    },
+    {
+      "id": "fact-tigray-gospel-manuscript",
+      "title": "A Gospel book survived from early-1300s Ethiopia",
+      "topic": "bible-history",
+      "fact": "An illustrated book of the Gospels was written in Tigray, northern Ethiopia, early in the 1300s. The Library of Congress catalog identifies a church that once owned it and offers digital images of the book.",
+      "reflection": "This is one reminder that African Christians have long read, copied and passed on the Gospels.",
+      "sourceLabel": "Library of Congress: Ethiopian Gospels",
+      "sourceUrl": "https://www.loc.gov/item/2021667957/"
+    },
+    {
+      "id": "fact-lalibela-rock-churches",
+      "title": "Eleven churches were cut into rock",
+      "topic": "bible-history",
+      "fact": "At Lalibela in Ethiopia, eleven medieval churches were carved from rock. The buildings are part of a place of worship still important to the Ethiopian Orthodox Tewahedo Church.",
+      "reflection": "Faith is not always recorded in books. In this case, people also left a record in stone.",
+      "sourceLabel": "UNESCO: Rock-Hewn Churches, Lalibela",
+      "sourceUrl": "https://whc.unesco.org/en/list/18/"
+    }
+  ]
+}

@@ -19,6 +19,20 @@ CATEGORIES = {
         ("stories","Bible stories & events","The ark beneath a clearing storm"),
         ("places-objects","Places & objects","A clay lamp and a stone well"),
         ("teachings","Parables & teachings","Mustard sprouts beside a sunny footpath")],
+    "stories": [
+        ("kindness","Kindness","Gift with a warmly tied ribbon"),
+        ("courage","Courage","A lantern lighting a mountain trail"),
+        ("forgiveness","Forgiveness","A heart carefully mended with golden stitches"),
+        ("prayer-trust","Prayer & trust","A candle beside an open prayer book"),
+        ("honesty","Honesty","Clear water in a glass, with a reflection"),
+        ("family-community","Family & community","Three houses around a shared courtyard tree")],
+    "facts": [
+        ("nature","Nature","A fern and small mushroom beneath a waxing sun"),
+        ("space","Space","A gold-ringed planet against purple space"),
+        ("science","Everyday science","A flask with rising bubbles"),
+        ("bible-history","Bible & Christian history","An ancient rolled scroll and clay vessel"),
+        ("faith-cultures","Faiths & cultures","An arched entrance with geometric colored glass"),
+        ("general-knowledge","General knowledge","An open book and gold compass")],
     "jokes": [
         ("curious-johnny","Curious Johnny","A classroom chalkboard and an open book"),
         ("church-leaders","Pastors & priests","A church with a glowing doorway"),
@@ -30,7 +44,7 @@ CATEGORIES = {
         ("music-worship","Music & worship","A tambourine and a harp in warm light")],
 }
 JOKE_SVG_TOPICS = {"curious-johnny", "church-leaders", "lawyers", "heaven-and-hell"}
-LABELS = {"hymns":"hymns", "riddles":"riddles", "jokes":"jokes"}
+LABELS = {tab:tab for tab in CATEGORIES}
 BASE_RIDDLES = {
     "riddle_1":("people","Genesis 5:21–27"),
     "riddle_2":("stories","Judges 14:5–14"),
@@ -51,7 +65,7 @@ def safe_link(x):
     return bool(x and isinstance(x,str) and not any(ch.isspace() for ch in x)
                 and (p:=urlparse(x)).scheme=="https" and p.hostname and not p.username and not p.password)
 def text_key(tab):
-    return {"hymns":"title","riddles":"question","jokes":"text"}[tab]
+    return {"riddles":"question","jokes":"text"}.get(tab, "title")
 def adapt_base(tab, items):
     records=[]
     for item in items:
@@ -77,7 +91,9 @@ def adapt_base(tab, items):
 def website_items(root,tab,base):
     items=adapt_base(tab,base)
     path=root/"data"/"website"/f"{tab}.json"
-    if not path.is_file(): return items
+    if not path.is_file():
+        if tab in {"stories", "facts"}: raise ValueError(f"Missing site collection: {tab}")
+        return items
     payload=json.loads(path.read_text(encoding="utf-8"))
     rows=payload[tab]
     if not isinstance(rows,list):raise ValueError(f"{tab}: site entries must be a list")
@@ -92,6 +108,14 @@ def website_items(root,tab,base):
             raise ValueError(f"{tab}: missing title or unknown topic for {rid}")
         if tab=="riddles" and (not item.get("answer") or not item.get("reference") or item.get("difficulty") not in {"easy","medium","hard"}):
             raise ValueError(f"riddles: review answer, reference and difficulty for {rid}")
+        def required(keys):
+            return all(isinstance(item.get(key), str) and item[key].strip() for key in keys)
+        if tab == "stories":
+            body = item.get("paragraphs")
+            if not required(("title", "summary", "takeaway", "reference")) or not isinstance(body,list) or len(body)<2 or not all(isinstance(t,str) and t.strip() for t in body) or len(" ".join(body).split())<55:
+                raise ValueError(f"stories: incomplete narrative at {rid}")
+        if tab == "facts" and (not required(("title", "fact", "sourceLabel")) or not safe_link(item.get("sourceUrl"))):
+            raise ValueError(f"facts: missing content or source at {rid}")
         if tab=="hymns":
             if item.get("language") not in {"en","sw"} or item.get("rights") not in {"catalog-only","public-domain-text"}:
                 raise ValueError(f"hymns: missing language/rights status for {rid}")
@@ -156,6 +180,23 @@ def rendered_card(tab,item):
         body=('<div class="riddle-interaction" data-riddle-interaction></div>'
               f'<div class="resource-detail riddle-solution" data-riddle-solution hidden><p class="resource-note">Official answer</p>'
               f'<strong class="feed-answer">{esc(item["answer"])}</strong>{ref}{explanation}</div>')
+    elif tab == "stories":
+        filter_key="story"
+        head=f'<span class="feed-title">{esc(item["title"])}</span><span class="feed-meta">{esc(item["summary"])}</span>'
+        story_kind = "Bible-inspired retelling" if item.get("kind") == "retelling" else "Original fiction"
+        paragraphs="".join(f"<p>{esc(part)}</p>" for part in item["paragraphs"])
+        body=(f'<div class="resource-detail collection-reading"><p class="resource-note">{story_kind}</p>{paragraphs}'
+              f'<div class="collection-reflection"><h4>Think about it</h4><p>{esc(item["takeaway"])}</p>'
+              f'<p><strong>Read together:</strong> {esc(item["reference"])}</p></div></div>')
+    elif tab == "facts":
+        filter_key="fact"
+        head=f'<span class="feed-title">{esc(item["title"])}</span>'
+        reflection=item.get("reflection", "").strip()
+        body=(f'<div class="resource-detail collection-reading"><p>{esc(item["fact"])}</p>'
+              f'<p><strong>Source:</strong> <a href="{esc(item["sourceUrl"])}" target="_blank" rel="noopener">{esc(item["sourceLabel"])}</a></p>')
+        if reflection:
+            body+=f'<div class="collection-reflection"><h4>Christian reflection</h4><p>{esc(reflection)}</p></div>'
+        body+='</div>'
     else:
         filter_key="clean"
         head=f'<span class="feed-title">{esc(item["text"])}</span>'
@@ -201,11 +242,12 @@ def html_library(tab,items):
                 '<p>Short setups, simple words and jokes the whole family can share.</p>',
                 f'<ul>{links}</ul></section>',
             ])
+    browse_start=len(controls)
     controls+=['<nav class="resource-topics" aria-label="Browse by topic">']
     for key,(label,alt) in categories(tab).items():
         rows=used[key]
         if not rows: continue
-        extension = "svg" if tab == "jokes" and key in JOKE_SVG_TOPICS else "webp"
+        extension = "svg" if tab in {"stories","facts"} or (tab == "jokes" and key in JOKE_SVG_TOPICS) else "webp"
         controls.append(f'<a class="resource-topic" href="#{sr}-{key}"><img src="../assets/resources/{tab}-{key}.{extension}" width="512" height="512" loading="lazy" decoding="async" alt="{esc(alt)}"><span>{esc(label)}<small>{len(rows)} {noun}</small></span></a>')
     if tab=="riddles":
         controls+=['</nav>',
@@ -219,8 +261,11 @@ def html_library(tab,items):
                    '</div><p class="riddle-storage-note" data-riddle-storage hidden></p></section>',
                    '<noscript><p>Turn on JavaScript to type an answer, reveal the solution and track your score.</p></noscript>',
                    '<p class="resource-note">Correct answers earn points and incorrect answers subtract points. Easy ±1, Medium ±3, Hard ±5. Each riddle counts once per round. Your score stays in this browser.</p>']
-    nav_end="" if tab=="riddles" else "</nav>"
-    controls+=[f'{nav_end}<div class="resource-controls" data-library-controls hidden>',
+    if tab != "riddles": controls.append("</nav>")
+    browse=controls[browse_start:]
+    del controls[browse_start:]
+    search_start=len(controls)
+    controls+=[f'<div class="resource-controls" data-library-controls hidden>',
                f'<label for="{sr}-search">Search {noun}</label><input type="search" id="{sr}-search" autocomplete="off" data-library-search placeholder="Search this collection">',
                f'<label for="{sr}-topic">Topic</label><select id="{sr}-topic" data-library-topic><option value="">All topics</option>']
     controls+=[f'<option value="{key}">{esc(label)}</option>' for key,(label,_) in categories(tab).items() if used[key]]
@@ -234,6 +279,10 @@ def html_library(tab,items):
     if tab=="hymns":
         controls += ['<label class="lyrics-only-toggle"><input type="checkbox" data-library-lyrics-only> Full lyrics only</label>']
     controls+=[f'</div><p class="resource-count" data-library-count role="status">{len(items)} {noun}</p>']
+    search=controls[search_start:]
+    del controls[search_start:]
+    controls[1:1]=search
+    controls+=browse
     for key,(label,_alt) in categories(tab).items():
         rows=used[key]
         if not rows: continue

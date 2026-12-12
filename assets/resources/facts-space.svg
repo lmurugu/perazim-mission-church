@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>A gold-ringed planet against purple space</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#422451"/><stop offset="1" stop-color="#CE9284"/></linearGradient><radialGradient id="glow"><stop stop-color="#FBE0A8" stop-opacity=".56"/><stop offset="1" stop-color="#FFCA8D" stop-opacity="0"/></radialGradient></defs>
+<rect width="512" height="512" rx="42" fill="url(#sky)"/><circle cx="256" cy="240" r="218" fill="url(#glow)"/>
+<path d="M0 438q120-47 250-18 137 30 262-9v59q0 42-42 42H42q-42 0-42-42z" fill="#5C385D" opacity=".35"/>
+<ellipse cx="256" cy="444" rx="163" ry="18" fill="#533357" opacity=".28"/>
+<g fill="#FDE1AF" opacity=".7"><circle cx="117" cy="154" r="4"/><circle cx="395" cy="171" r="5"/><circle cx="103" cy="223" r="3"/><circle cx="405" cy="234" r="3"/></g>
+<circle cx="257" cy="273" r="94" fill="#B786A0" stroke="#82648C" stroke-width="8"/>
+<path d="M179 223q55-28 139-20m-154 56q77-23 183-19m-177 66q89-24 176-20m-154 49q67-13 124-13" fill="none" stroke="#D89999" stroke-width="13" opacity=".69"/>
+<ellipse transform="rotate(-24 257 273)" cx="257" cy="273" rx="159" ry="37" fill="none" stroke="#9C6B85" stroke-width="12"/>
+<path d="M401 211c9 19-46 62-125 97s-148 48-156 29" fill="none" stroke="#F2C182" stroke-width="13" stroke-linecap="round"/>
+<path d="M115 183v22m-11-11h22m245-32v25m-12-12h24m-26 195v21m-11-10h22" stroke="#F9DAA9" stroke-width="5" stroke-linecap="round"/>
+</svg>
