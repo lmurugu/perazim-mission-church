@@ -1,4 +1,25 @@
 {
   "schema_version": 1,
-  "events": []
+  "events": [
+    {
+      "id": "evt-christmas-2026",
+      "title": "Christmas Day Service",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-25 10:00",
+      "venue": "Breakthrough Cathedral, Siakago Road",
+      "campus": "campus_embu",
+      "description": "Same time as our Sunday service.",
+      "active": true
+    },
+    {
+      "id": "evt-crossover-2026",
+      "title": "Crossover Night",
+      "start": "2026-12-31 21:00",
+      "end": "2027-01-01 06:00",
+      "venue": "Breakthrough Cathedral, Siakago Road",
+      "campus": "campus_embu",
+      "description": "An overnight service as we cross into the New Year.",
+      "active": true
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "events": {
       "json": "data/events.json",
       "csv": "data/csv/events.csv",
-      "count": 0
+      "count": 2
     },
     "hymns": {
       "json": "data/hymns.json",
