@@ -21,6 +21,7 @@ import csv
 import html
 import re
 import json
+from datetime import datetime
 import sys
 from pathlib import Path
 from resource_library import CATEGORIES, html_library, website_items
@@ -136,10 +137,35 @@ def html_jokes(items):
     return [f'<blockquote class="feed-card feed-joke">{esc(j["text"])}</blockquote>' for j in items]
 
 
+def event_when(start, end):
+    """Plain-language time for an event card, e.g. "Friday 25 December, 9:00 AM to 10:00 AM"."""
+    def parse(value):
+        try:
+            return datetime.strptime(value, "%Y-%m-%d %H:%M")
+        except (TypeError, ValueError):
+            return None
+
+    def day(d):
+        return f"{d:%A} {d.day} {d:%B}"
+
+    def clock(d):
+        return f"{d.hour % 12 or 12}:{d:%M} {'AM' if d.hour < 12 else 'PM'}"
+
+    s, e = parse(start), parse(end)
+    if not s:
+        return start or ""
+    when = f"{day(s)}, {clock(s)}"
+    if e:
+        when += f" to {clock(e)}" if e.date() == s.date() else f" to {day(e)}, {clock(e)}"
+    return when
+
+
 def html_events(items):
     return [
-        f'<article class="feed-card"><span class="feed-meta">{" · ".join(esc(x) for x in (e["start"], e["venue"]) if x)}</span>'
-        f'<h3 class="feed-title">{esc(e["title"])}</h3><p class="message-sub">{esc(e["description"])}</p></article>'
+        f'<article class="feed-card"><span class="feed-meta">{esc(e["venue"])}</span>'
+        f'<h3 class="feed-title">{esc(e["title"])}</h3>'
+        f'<p class="event-when"><strong>{esc(event_when(e["start"], e["end"]))}</strong></p>'
+        f'<p class="message-sub">{esc(e["description"])}</p></article>'
         for e in items
     ]
 
